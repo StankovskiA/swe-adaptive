@@ -1,7 +1,7 @@
 # multimeric_PandasSchema
 
 **Task:** migration-or-reconstruction
-**Repository:** multimeric/PandasSchema
+**Repository:** https://github.com/multimeric/PandasSchema
 **Commit:** `a38895ccd5b4e6d5c0279ca20389387128cdca4d`
 **Licence:** 
 **Baseline:** Python 3.10

@@ -1,6 +1,6 @@
 {
  "instance_id": "socialpoint-labs_sqlbucket",
- "status": "pending-3.15",
+ "status": "pending-verify",
  "target_python": "3.13",
  "problem": "AttributeError: 'build_ext' object has no attribute 'cython_sources'",
  "failure_modes": [
@@ -9,5 +9,7 @@
  ],
  "from_env": {
   "python": "3.10"
- }
+ },
+ "repo_url": "https://github.com/socialpoint-labs/sqlbucket",
+ "commit": "72aa1d8eb627d8822e629aeed531367b5ae41ca0"
 }

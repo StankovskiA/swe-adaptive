@@ -1,7 +1,7 @@
 # snok_drf-openapi-tester
 
 **Task:** migration-or-reconstruction
-**Repository:** snok/drf-openapi-tester
+**Repository:** https://github.com/snok/drf-openapi-tester
 **Commit:** `8cc933c54620142ef3fadae003d7adba5645fc1e`
 **Licence:** 
 **Baseline:** Python 3.10

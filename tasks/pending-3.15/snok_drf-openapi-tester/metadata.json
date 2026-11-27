@@ -1,6 +1,6 @@
 {
  "instance_id": "snok_drf-openapi-tester",
- "status": "pending-3.15",
+ "status": "pending-verify",
  "target_python": "3.13",
  "problem": "ModuleNotFoundError: No module named 'cgi'",
  "failure_modes": [
@@ -10,5 +10,7 @@
  ],
  "from_env": {
   "python": "3.10"
- }
+ },
+ "repo_url": "https://github.com/snok/drf-openapi-tester",
+ "commit": "8cc933c54620142ef3fadae003d7adba5645fc1e"
 }

@@ -1,6 +1,6 @@
 {
  "instance_id": "iterative_mlem",
- "status": "pending-3.15",
+ "status": "pending-verify",
  "target_python": "3.13",
  "problem": "ModuleNotFoundError: No module named 'isort.deprecated'",
  "failure_modes": [
@@ -8,5 +8,7 @@
  ],
  "from_env": {
   "python": "3.8"
- }
+ },
+ "repo_url": "https://github.com/iterative/mlem",
+ "commit": "9aa89423f6f0f38dba50c3dc04fc7674738f1260"
 }

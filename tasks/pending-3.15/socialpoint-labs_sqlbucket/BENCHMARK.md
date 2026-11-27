@@ -1,7 +1,7 @@
 # socialpoint-labs_sqlbucket
 
 **Task:** migration-or-reconstruction
-**Repository:** socialpoint-labs/sqlbucket
+**Repository:** https://github.com/socialpoint-labs/sqlbucket
 **Commit:** `72aa1d8eb627d8822e629aeed531367b5ae41ca0`
 **Licence:** 
 **Baseline:** Python 3.10

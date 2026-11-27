@@ -6,29 +6,28 @@
   "migration": 33,
   "reconstruction": 76,
   "ready": 109,
-  "pending": 8,
-  "excluded": 8,
-  "total": 117
+  "pending": 7,
+  "excluded": 9,
+  "total": 116
  },
  "pending": [
   "blue-oil_blueoil",
   "dstl_YAWNING-TITAN",
   "iterative_mlem",
-  "microsoft_mysqltoolsservice",
   "multimeric_PandasSchema",
   "python-consul_python-consul",
   "snok_drf-openapi-tester",
   "socialpoint-labs_sqlbucket"
  ],
  "excluded_already_pass_315": [
+  "SebRut_pygrocy",
   "interdotlink_ripe-updater",
   "jordaneremieff_djantic",
   "litl_backoff",
   "lwinterface_panini",
   "natelandau_obsidian-metadata",
   "python-acoustics_python-acoustics",
-  "sassoftware_epdb",
-  "SebRut_pygrocy"
+  "sassoftware_epdb"
  ],
  "tasks": [
   {
@@ -3099,5 +3098,8 @@
    "problem": "ERROR: Package 'autograder' requires a different Python: 3.15.0 not in '<3.12,>=3.8'",
    "baseline": "13 passed**, 2 failed, 1 deselected"
   }
+ ],
+ "removed_unavailable": [
+  "microsoft_mysqltoolsservice"
  ]
 }

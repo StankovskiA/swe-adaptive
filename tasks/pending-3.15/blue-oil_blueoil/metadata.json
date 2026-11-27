@@ -1,6 +1,6 @@
 {
  "instance_id": "blue-oil_blueoil",
- "status": "pending-3.15",
+ "status": "pending-verify",
  "target_python": "3.13",
  "problem": "Expected: AttributeError: module 'configparser' has no attribute 'SafeConfigParser'",
  "failure_modes": [
@@ -8,5 +8,7 @@
  ],
  "from_env": {
   "python": "3.8"
- }
+ },
+ "repo_url": "https://github.com/blue-oil/blueoil",
+ "commit": "0c9160b524b17482d59ae48a0c11384f1d26dccc"
 }

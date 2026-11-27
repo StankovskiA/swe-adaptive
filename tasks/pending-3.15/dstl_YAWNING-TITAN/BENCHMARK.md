@@ -1,7 +1,7 @@
 # dstl_YAWNING-TITAN
 
 **Task:** migration-or-reconstruction
-**Repository:** dstl/YAWNING-TITAN
+**Repository:** https://github.com/dstl/YAWNING-TITAN
 **Commit:** `db25f45309dd37f61c157283fa459151a2afa465`
 **Licence:** 
 **Baseline:** Python 3.10.14

@@ -1,7 +1,7 @@
 # python-consul_python-consul
 
 **Task:** migration-or-reconstruction
-**Repository:** python-consul/python-consul
+**Repository:** https://github.com/python-consul/python-consul
 **Commit:** `a91daae20c72625e764c10b5a98010df6b442238`
 **Licence:** 
 **Baseline:** Python 3.10

@@ -1,7 +1,7 @@
 # iterative_mlem
 
 **Task:** migration-or-reconstruction
-**Repository:** iterative/mlem
+**Repository:** https://github.com/iterative/mlem
 **Commit:** `9aa89423f6f0f38dba50c3dc04fc7674738f1260`
 **Licence:** 
 **Baseline:** Python 3.8

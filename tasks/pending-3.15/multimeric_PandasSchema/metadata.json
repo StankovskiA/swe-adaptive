@@ -1,6 +1,6 @@
 {
  "instance_id": "multimeric_PandasSchema",
- "status": "pending-3.15",
+ "status": "pending-verify",
  "target_python": "3.13",
  "problem": "FAILED test/test_validation.py::Dtype::test_invalid_items - TypeError: Cannot interpret '<U7' as a data type",
  "failure_modes": [
@@ -8,5 +8,7 @@
  ],
  "from_env": {
   "python": "3.10"
- }
+ },
+ "repo_url": "https://github.com/multimeric/PandasSchema",
+ "commit": "a38895ccd5b4e6d5c0279ca20389387128cdca4d"
 }
