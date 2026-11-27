@@ -1,20 +1,20 @@
-# iotaledger-archive_iota.py
+# fcakyon_pywhisper
 
-**Task:** reconstruction
-**Repository:** https://github.com/iotaledger-archive/iota.py.git
-**Commit:** `f596c1ac0d9bcbceda1cf6109cd921943a6599b3`
+**Task:** migration
+**Repository:** https://github.com/fcakyon/pywhisper.git
+**Commit:** `eff71e539198f44a36edb309d5b80fae0fe8ebc9`
 **Licence:** MIT
-**Baseline:** Python 3.10
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 
 ## Problem
 
-error: subprocess-exited-with-error
+ERROR: No matching distribution found for torch
 
 ## Baseline
 
-826 passed**, 4 warnings
+4 passed
 
 ## Reproduction
 

@@ -3,8 +3,8 @@
  "generated_at": "2026-11-27",
  "target_python": "3.15",
  "counts": {
-  "migration": 39,
-  "reconstruction": 75,
+  "migration": 47,
+  "reconstruction": 67,
   "ready": 114,
   "pending": 0,
   "excluded": 11,
@@ -345,6 +345,62 @@
    "baseline": "36 passed, 0 failed"
   },
   {
+   "instance_id": "erik_alexandra",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "erik/alexandra",
+   "repo_url": "https://github.com/erik/alexandra",
+   "commit": "54d5c0b617c4f7dbd26e06128655fa05f850ac1c",
+   "license": "ISC",
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 17,
+    "n_baseline_pass": 17
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "17 passed, 1 skipped, 1 deselected"
+  },
+  {
+   "instance_id": "fcakyon_pywhisper",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "fcakyon/pywhisper",
+   "repo_url": "https://github.com/fcakyon/pywhisper.git",
+   "commit": "eff71e539198f44a36edb309d5b80fae0fe8ebc9",
+   "license": "MIT",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 4,
+    "n_baseline_pass": 4
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "ERROR: No matching distribution found for torch",
+   "baseline": "4 passed"
+  },
+  {
    "instance_id": "FeatureBaseDB_python-pilosa",
    "task": "migration",
    "status": "ready",
@@ -371,6 +427,34 @@
    ],
    "problem": "ModuleNotFoundError: No module named 'pkg_resources'",
    "baseline": "113 passed, 0 failed"
+  },
+  {
+   "instance_id": "gmr_tredis",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "gmr/tredis",
+   "repo_url": "https://github.com/gmr/tredis",
+   "commit": "2e91c6a58a35460be0525c51ac6a98fde3b506ad",
+   "license": "BSD-3-Clause",
+   "from_env": {
+    "python": "3.11",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 192,
+    "n_baseline_pass": 192
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "192 passed, 5 deselected"
   },
   {
    "instance_id": "google_pinject",
@@ -455,6 +539,34 @@
    ],
    "problem": "ERROR: No matching distribution found for aries-cloudagent<0.8.0,>=0.7.4",
    "baseline": "48 passed, 0 failed"
+  },
+  {
+   "instance_id": "iotaledger-archive_iota.py",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "iotaledger-archive/iota.py",
+   "repo_url": "https://github.com/iotaledger-archive/iota.py.git",
+   "commit": "f596c1ac0d9bcbceda1cf6109cd921943a6599b3",
+   "license": "MIT",
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "unittest",
+    "command": "python -m unittest",
+    "n_total": 826,
+    "n_baseline_pass": 826
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "826 passed**, 4 warnings"
   },
   {
    "instance_id": "iterative_mlem",
@@ -645,6 +757,34 @@
    "baseline": "22 passed, 0 failed"
   },
   {
+   "instance_id": "metachris_logzero",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "metachris/logzero",
+   "repo_url": "https://github.com/metachris/logzero",
+   "commit": "bc19173105561650bfdd0ae22d1bb0d9dcb1be99",
+   "license": "MIT",
+   "from_env": {
+    "python": "3.11",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 25,
+    "n_baseline_pass": 25
+   },
+   "failure_modes": [
+    "stdlib_removed"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "25 passed, 0 failed"
+  },
+  {
    "instance_id": "multimeric_PandasSchema",
    "status": "ready",
    "target_python": "3.15",
@@ -662,6 +802,34 @@
     "python": "3.15"
    },
    "license": "GPL-3.0"
+  },
+  {
+   "instance_id": "openwisp_django-netjsongraph",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "openwisp/django-netjsongraph",
+   "repo_url": "https://github.com/openwisp/django-netjsongraph",
+   "commit": "1f6f5a90dd82892d301c29e5bdcc05bcce4ffbcd",
+   "license": "MIT",
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 82,
+    "n_baseline_pass": 82
+   },
+   "failure_modes": [
+    "no_wheel"
+   ],
+   "problem": "ERROR: No matching distribution found for openwisp-utils~=0.5.0",
+   "baseline": "82 passed"
   },
   {
    "instance_id": "OpenXbox_xbox-smartglass-core-python",
@@ -917,6 +1085,34 @@
    "baseline": "8 passed, 0 failed"
   },
   {
+   "instance_id": "target_matrixprofile-ts",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "target/matrixprofile-ts",
+   "repo_url": "https://github.com/target/matrixprofile-ts.git",
+   "commit": "6a6f62b72d351f958118a127e81b20469f13b0e7",
+   "license": "Apache-2.0",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 96,
+    "n_baseline_pass": 96
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "96 passed**, 0 failed, 2 warnings"
+  },
+  {
    "instance_id": "thiagokokada_i3pyblocks",
    "task": "migration",
    "status": "ready",
@@ -1055,6 +1251,34 @@
    ],
    "problem": "error: subprocess-exited-with-error",
    "baseline": "55 passed, 0 failed"
+  },
+  {
+   "instance_id": "YelpArchive_clusterman",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "YelpArchive/clusterman",
+   "repo_url": "https://github.com/YelpArchive/clusterman.git",
+   "commit": "55d0831d80d809b1b1d1a9120712fa6c076cac50",
+   "license": "Apache-2.0",
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 489,
+    "n_baseline_pass": 489
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "489 passed**, 95 warnings"
   },
   {
    "instance_id": "aesara-devs_aemcmc",
@@ -1679,34 +1903,6 @@
    "baseline": "11 passed**, 0 failed"
   },
   {
-   "instance_id": "erik_alexandra",
-   "task": "reconstruction",
-   "status": "ready",
-   "target_python": "3.15",
-   "repo": "erik/alexandra",
-   "repo_url": "https://github.com/erik/alexandra",
-   "commit": "54d5c0b617c4f7dbd26e06128655fa05f850ac1c",
-   "license": "ISC",
-   "from_env": {
-    "python": "3.7",
-    "resolution": "manifest_pins"
-   },
-   "to_env": {
-    "python": "3.15"
-   },
-   "tests": {
-    "framework": "pytest",
-    "command": "pytest",
-    "n_total": 17,
-    "n_baseline_pass": 17
-   },
-   "failure_modes": [
-    "c_extension"
-   ],
-   "problem": "error: subprocess-exited-with-error",
-   "baseline": "17 passed, 1 skipped, 1 deselected"
-  },
-  {
    "instance_id": "facebookresearch_higher",
    "task": "reconstruction",
    "status": "ready",
@@ -1762,34 +1958,6 @@
    ],
    "problem": "ImportError while importing test module '/root/code/tests/test_average_checkpoints.py'.",
    "baseline": "79 passed**, 11 skipped, 6 warnings"
-  },
-  {
-   "instance_id": "fcakyon_pywhisper",
-   "task": "reconstruction",
-   "status": "ready",
-   "target_python": "3.15",
-   "repo": "fcakyon/pywhisper",
-   "repo_url": "https://github.com/fcakyon/pywhisper.git",
-   "commit": "eff71e539198f44a36edb309d5b80fae0fe8ebc9",
-   "license": "MIT",
-   "from_env": {
-    "python": "3.8",
-    "resolution": "manifest_pins"
-   },
-   "to_env": {
-    "python": "3.15"
-   },
-   "tests": {
-    "framework": "pytest",
-    "command": "pytest",
-    "n_total": 4,
-    "n_baseline_pass": 4
-   },
-   "failure_modes": [
-    "setuptools_legacy"
-   ],
-   "problem": "ERROR: No matching distribution found for torch",
-   "baseline": "4 passed"
   },
   {
    "instance_id": "FederalLab_OpenFed",
@@ -1875,34 +2043,6 @@
    ],
    "problem": "E   AttributeError: 'dict' object has no attribute 'iteritems'",
    "baseline": "17 passed**, 0 failed"
-  },
-  {
-   "instance_id": "gmr_tredis",
-   "task": "reconstruction",
-   "status": "ready",
-   "target_python": "3.15",
-   "repo": "gmr/tredis",
-   "repo_url": "https://github.com/gmr/tredis",
-   "commit": "2e91c6a58a35460be0525c51ac6a98fde3b506ad",
-   "license": "BSD-3-Clause",
-   "from_env": {
-    "python": "3.11",
-    "resolution": "manifest_pins"
-   },
-   "to_env": {
-    "python": "3.15"
-   },
-   "tests": {
-    "framework": "pytest",
-    "command": "pytest",
-    "n_total": 192,
-    "n_baseline_pass": 192
-   },
-   "failure_modes": [
-    "c_extension"
-   ],
-   "problem": "error: subprocess-exited-with-error",
-   "baseline": "192 passed, 5 deselected"
   },
   {
    "instance_id": "horazont_aioxmpp",
@@ -2015,34 +2155,6 @@
    ],
    "problem": "ERROR: No matching distribution found for torch",
    "baseline": "10 passed**, 0 failures"
-  },
-  {
-   "instance_id": "iotaledger-archive_iota.py",
-   "task": "reconstruction",
-   "status": "ready",
-   "target_python": "3.15",
-   "repo": "iotaledger-archive/iota.py",
-   "repo_url": "https://github.com/iotaledger-archive/iota.py.git",
-   "commit": "f596c1ac0d9bcbceda1cf6109cd921943a6599b3",
-   "license": "MIT",
-   "from_env": {
-    "python": "3.10",
-    "resolution": "manifest_pins"
-   },
-   "to_env": {
-    "python": "3.15"
-   },
-   "tests": {
-    "framework": "unittest",
-    "command": "python -m unittest",
-    "n_total": 826,
-    "n_baseline_pass": 826
-   },
-   "failure_modes": [
-    "c_extension"
-   ],
-   "problem": "error: subprocess-exited-with-error",
-   "baseline": "826 passed**, 4 warnings"
   },
   {
    "instance_id": "istresearch_traptor",
@@ -2239,34 +2351,6 @@
    ],
    "problem": "error: subprocess-exited-with-error",
    "baseline": "59 passed**, 1 failed"
-  },
-  {
-   "instance_id": "metachris_logzero",
-   "task": "reconstruction",
-   "status": "ready",
-   "target_python": "3.15",
-   "repo": "metachris/logzero",
-   "repo_url": "https://github.com/metachris/logzero",
-   "commit": "bc19173105561650bfdd0ae22d1bb0d9dcb1be99",
-   "license": "MIT",
-   "from_env": {
-    "python": "3.11",
-    "resolution": "manifest_pins"
-   },
-   "to_env": {
-    "python": "3.15"
-   },
-   "tests": {
-    "framework": "pytest",
-    "command": "pytest",
-    "n_total": 25,
-    "n_baseline_pass": 25
-   },
-   "failure_modes": [
-    "stdlib_removed"
-   ],
-   "problem": "error: subprocess-exited-with-error",
-   "baseline": "25 passed, 0 failed"
   },
   {
    "instance_id": "microsoft_AdaMix",
@@ -2551,34 +2635,6 @@
    "baseline": "69 passed"
   },
   {
-   "instance_id": "openwisp_django-netjsongraph",
-   "task": "reconstruction",
-   "status": "ready",
-   "target_python": "3.15",
-   "repo": "openwisp/django-netjsongraph",
-   "repo_url": "https://github.com/openwisp/django-netjsongraph",
-   "commit": "1f6f5a90dd82892d301c29e5bdcc05bcce4ffbcd",
-   "license": "MIT",
-   "from_env": {
-    "python": "3.7",
-    "resolution": "manifest_pins"
-   },
-   "to_env": {
-    "python": "3.15"
-   },
-   "tests": {
-    "framework": "pytest",
-    "command": "pytest",
-    "n_total": 82,
-    "n_baseline_pass": 82
-   },
-   "failure_modes": [
-    "no_wheel"
-   ],
-   "problem": "ERROR: No matching distribution found for openwisp-utils~=0.5.0",
-   "baseline": "82 passed"
-  },
-  {
    "instance_id": "Orange-OpenSource_pyDcop",
    "task": "reconstruction",
    "status": "ready",
@@ -2803,34 +2859,6 @@
    ],
    "problem": "E   FileNotFoundError: [Errno 2] No such file or directory: 'git'",
    "baseline": "14 passed**, 31 failed (data-dependent), 1 warning"
-  },
-  {
-   "instance_id": "target_matrixprofile-ts",
-   "task": "reconstruction",
-   "status": "ready",
-   "target_python": "3.15",
-   "repo": "target/matrixprofile-ts",
-   "repo_url": "https://github.com/target/matrixprofile-ts.git",
-   "commit": "6a6f62b72d351f958118a127e81b20469f13b0e7",
-   "license": "Apache-2.0",
-   "from_env": {
-    "python": "3.8",
-    "resolution": "manifest_pins"
-   },
-   "to_env": {
-    "python": "3.15"
-   },
-   "tests": {
-    "framework": "pytest",
-    "command": "pytest",
-    "n_total": 96,
-    "n_baseline_pass": 96
-   },
-   "failure_modes": [
-    "c_extension"
-   ],
-   "problem": "error: subprocess-exited-with-error",
-   "baseline": "96 passed**, 0 failed, 2 warnings"
   },
   {
    "instance_id": "thanethomson_statik",
@@ -3087,34 +3115,6 @@
    "baseline": "264 passed**, 0 failed, 3 warnings"
   },
   {
-   "instance_id": "YelpArchive_clusterman",
-   "task": "reconstruction",
-   "status": "ready",
-   "target_python": "3.15",
-   "repo": "YelpArchive/clusterman",
-   "repo_url": "https://github.com/YelpArchive/clusterman.git",
-   "commit": "55d0831d80d809b1b1d1a9120712fa6c076cac50",
-   "license": "Apache-2.0",
-   "from_env": {
-    "python": "3.7",
-    "resolution": "manifest_pins"
-   },
-   "to_env": {
-    "python": "3.15"
-   },
-   "tests": {
-    "framework": "other",
-    "command": "python -m unittest",
-    "n_total": 489,
-    "n_baseline_pass": 489
-   },
-   "failure_modes": [
-    "c_extension"
-   ],
-   "problem": "error: subprocess-exited-with-error",
-   "baseline": "489 passed**, 95 warnings"
-  },
-  {
    "instance_id": "YelpArchive_send_nsca",
    "task": "reconstruction",
    "status": "ready",
@@ -3170,5 +3170,15 @@
    "problem": "ERROR: Package 'autograder' requires a different Python: 3.15.0 not in '<3.12,>=3.8'",
    "baseline": "13 passed**, 2 failed, 1 deselected"
   }
- ]
+ ],
+ "verification": {
+  "timestamp_utc": "2026-11-27T16:57:20Z",
+  "docker": "29.2.0",
+  "tasks": 114,
+  "migration": 47,
+  "reconstruction": 67,
+  "status": "ok",
+  "report": "verification/reproduction_report.json",
+  "report_sha256": "ff66e5dc1d4311a9a6fcb14fe9e482b94920fda72d52612011126e3aed563666"
+ }
 }

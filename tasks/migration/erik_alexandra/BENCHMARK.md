@@ -1,10 +1,10 @@
-# target_matrixprofile-ts
+# erik_alexandra
 
-**Task:** reconstruction
-**Repository:** https://github.com/target/matrixprofile-ts.git
-**Commit:** `6a6f62b72d351f958118a127e81b20469f13b0e7`
-**Licence:** Apache-2.0
-**Baseline:** Python 3.8
+**Task:** migration
+**Repository:** https://github.com/erik/alexandra
+**Commit:** `54d5c0b617c4f7dbd26e06128655fa05f850ac1c`
+**Licence:** ISC
+**Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 
@@ -14,7 +14,7 @@ error: subprocess-exited-with-error
 
 ## Baseline
 
-96 passed**, 0 failed, 2 warnings
+17 passed, 1 skipped, 1 deselected
 
 ## Reproduction
 

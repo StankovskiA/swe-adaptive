@@ -4,13 +4,18 @@
 [![DOI](https://img.shields.io/badge/DOI-pending-lightgrey.svg)](#citation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+**Status:** v2.0.0 (2026-11-27). **114/114 tasks reproduced** — see [VERIFICATION.md](VERIFICATION.md). Usage: [USAGE.md](USAGE.md).
+
 ## Overview
 
 SWE-Adaptive is a repository-level benchmark for adaptive maintenance of Python projects. A task
 starts from an archived project and asks for it to be brought to **Python 3.15**, the current latest
 bugfix release.
 
-- **114 verified instances**: **39 migration failure pairs** and **75 baseline-reconstruction tasks**.
+- **114 tasks**: **47 migration failure pairs** (baseline passes, 3.15 target fails) and
+  **67 reconstruction tasks** (starting suite fails, 3.15 target fails).
+- Reconstruction starting states are verified for all 67; solvability is demonstrated for the ten
+  recipes used in the study (R1/R2), not for all.
 - Historical baselines span Python 3.7--3.12; every target is Python 3.15.
 - Each task ships a baseline Dockerfile, a 3.15 target Dockerfile, a benchmark card and per-task
   metadata.
@@ -44,7 +49,7 @@ primary-cause level; an instance may involve several contributing causes. Percen
 | Packaging metadata incompatible with 3.15 (`packaging_metadata`) | 5 | 4% |
 | Standard-library module removed (`stdlib_removed`) | 4 | 4% |
 | Missing test dependency (`missing_test_dependency`) | 3 | 3% |
-| **Total** | **114** | **101%** |
+| **Total** | **114** | **100%** |
 
 ## Repository layout
 

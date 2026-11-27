@@ -1,0 +1,12 @@
+{
+ "timestamp_utc": "2026-11-27T16:57:20Z",
+ "docker_version": "29.2.0",
+ "docker_build": "0b9d198",
+ "host": "Windows, Docker Desktop, Linux containers",
+ "tasks": 114,
+ "migration": 47,
+ "reconstruction": 67,
+ "status": "ok",
+ "report": "verification/reproduction_report.json",
+ "report_sha256": "ff66e5dc1d4311a9a6fcb14fe9e482b94920fda72d52612011126e3aed563666"
+}

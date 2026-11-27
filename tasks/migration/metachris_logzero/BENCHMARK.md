@@ -1,10 +1,10 @@
-# YelpArchive_clusterman
+# metachris_logzero
 
-**Task:** reconstruction
-**Repository:** https://github.com/YelpArchive/clusterman.git
-**Commit:** `55d0831d80d809b1b1d1a9120712fa6c076cac50`
-**Licence:** Apache-2.0
-**Baseline:** Python 3.7
+**Task:** migration
+**Repository:** https://github.com/metachris/logzero
+**Commit:** `bc19173105561650bfdd0ae22d1bb0d9dcb1be99`
+**Licence:** MIT
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 
@@ -14,7 +14,7 @@ error: subprocess-exited-with-error
 
 ## Baseline
 
-489 passed**, 95 warnings
+25 passed, 0 failed
 
 ## Reproduction
 

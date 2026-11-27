@@ -1,6 +1,6 @@
 {
  "instance_id": "gmr_tredis",
- "task": "reconstruction",
+ "task": "migration",
  "status": "ready",
  "target_python": "3.15",
  "repo": "gmr/tredis",

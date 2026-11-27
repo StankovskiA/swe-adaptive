@@ -1,10 +1,10 @@
-# gmr_tredis
+# YelpArchive_clusterman
 
-**Task:** reconstruction
-**Repository:** https://github.com/gmr/tredis
-**Commit:** `2e91c6a58a35460be0525c51ac6a98fde3b506ad`
-**Licence:** BSD-3-Clause
-**Baseline:** Python 3.11
+**Task:** migration
+**Repository:** https://github.com/YelpArchive/clusterman.git
+**Commit:** `55d0831d80d809b1b1d1a9120712fa6c076cac50`
+**Licence:** Apache-2.0
+**Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 
@@ -14,7 +14,7 @@ error: subprocess-exited-with-error
 
 ## Baseline
 
-192 passed, 5 deselected
+489 passed**, 95 warnings
 
 ## Reproduction
 

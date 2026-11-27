@@ -1,20 +1,20 @@
-# erik_alexandra
+# openwisp_django-netjsongraph
 
-**Task:** reconstruction
-**Repository:** https://github.com/erik/alexandra
-**Commit:** `54d5c0b617c4f7dbd26e06128655fa05f850ac1c`
-**Licence:** ISC
+**Task:** migration
+**Repository:** https://github.com/openwisp/django-netjsongraph
+**Commit:** `1f6f5a90dd82892d301c29e5bdcc05bcce4ffbcd`
+**Licence:** MIT
 **Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 
 ## Problem
 
-error: subprocess-exited-with-error
+ERROR: No matching distribution found for openwisp-utils~=0.5.0
 
 ## Baseline
 
-17 passed, 1 skipped, 1 deselected
+82 passed
 
 ## Reproduction
 

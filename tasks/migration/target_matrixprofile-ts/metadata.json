@@ -1,6 +1,6 @@
 {
  "instance_id": "target_matrixprofile-ts",
- "task": "reconstruction",
+ "task": "migration",
  "status": "ready",
  "target_python": "3.15",
  "repo": "target/matrixprofile-ts",

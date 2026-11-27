@@ -1,6 +1,6 @@
 {
  "instance_id": "fcakyon_pywhisper",
- "task": "reconstruction",
+ "task": "migration",
  "status": "ready",
  "target_python": "3.15",
  "repo": "fcakyon/pywhisper",

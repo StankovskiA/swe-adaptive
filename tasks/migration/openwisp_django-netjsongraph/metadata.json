@@ -1,6 +1,6 @@
 {
  "instance_id": "openwisp_django-netjsongraph",
- "task": "reconstruction",
+ "task": "migration",
  "status": "ready",
  "target_python": "3.15",
  "repo": "openwisp/django-netjsongraph",

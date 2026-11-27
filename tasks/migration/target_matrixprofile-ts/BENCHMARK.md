@@ -1,20 +1,20 @@
-# openwisp_django-netjsongraph
+# target_matrixprofile-ts
 
-**Task:** reconstruction
-**Repository:** https://github.com/openwisp/django-netjsongraph
-**Commit:** `1f6f5a90dd82892d301c29e5bdcc05bcce4ffbcd`
-**Licence:** MIT
-**Baseline:** Python 3.7
+**Task:** migration
+**Repository:** https://github.com/target/matrixprofile-ts.git
+**Commit:** `6a6f62b72d351f958118a127e81b20469f13b0e7`
+**Licence:** Apache-2.0
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 
 ## Problem
 
-ERROR: No matching distribution found for openwisp-utils~=0.5.0
+error: subprocess-exited-with-error
 
 ## Baseline
 
-82 passed
+96 passed**, 0 failed, 2 warnings
 
 ## Reproduction
 

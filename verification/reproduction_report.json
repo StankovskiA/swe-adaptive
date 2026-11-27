@@ -1,0 +1,1381 @@
+[
+ {
+  "task": "migration",
+  "instance": "Autodesk_aomi",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "COALAIP_pycoalaip",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "DarkCat09_python-aternos",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "Detrous_darksky",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "FeatureBaseDB_python-pilosa",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "FederalLab_OpenFed",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "Gsllchb_Handright",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "IBM_spacetech-kubesat",
+  "status": "ok",
+  "baseline_run_rc": 4,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=4",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "InseeFrLab_torch-fastText",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "JetBrains_projector-installer",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "LuminosoInsight_exquisite-corpus",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "MaibornWolff_dcos-deploy",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "MantisAI_hugie",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "NCAR_PyReshaper",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "NimbleBoxAI_ChainFury",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "OpenXbox_xbox-smartglass-core-python",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "Orange-OpenSource_pyDcop",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "Protean-Labs_subgrounds",
+  "status": "ok",
+  "baseline_run_rc": 4,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=4",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "SpikeInterface_spikeextractors",
+  "status": "ok",
+  "baseline_run_rc": 3,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=3",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "YelpArchive_clusterman",
+  "status": "ok"
+ },
+ {
+  "task": "reconstruction",
+  "instance": "YelpArchive_send_nsca",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "achimoraites_Python-Image-Converter",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "aesara-devs_aemcmc",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "aesara-devs_aeppl",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "alan-turing-institute_CROP",
+  "status": "ok",
+  "baseline_run_rc": 4,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=4",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "alisaifee_jira-cli",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "amazon-archives_aws-serverlessrepo-python",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "arjunaskykok_mamba",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "babylonhealth_hmrb",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "blockworks-foundation_mango-explorer",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "blue-oil_blueoil",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "caltechlibrary_handprint",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "cloudant_python-cloudant",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "comtravo_ctparse",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "coreofscience_python-wostools",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "criteo_biggraphite",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "cuducos_calculadora-do-cidadao",
+  "status": "ok",
+  "baseline_run_rc": 3,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=3",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "danielgafni_dagster-polars",
+  "status": "ok",
+  "baseline_run_rc": 3,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=3",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "datamole-ai_edvart",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "datarobot_batch-scoring",
+  "status": "ok",
+  "baseline_run_rc": 127,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=127",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "dephell_dephell",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "dhruvmanila_remove-print-statements",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "dimaqq_awaitwhat",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "diogobaeder_pycket",
+  "status": "ok",
+  "baseline_run_rc": 5,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=5",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "douban_dpark",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "dschep_lambda-decorators",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "dstl_YAWNING-TITAN",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "dungdm93_sqlalchemy-trino",
+  "status": "ok",
+  "baseline_run_rc": 4,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=4",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "eabglobal_juniper",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "encode_databases",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "engnadeau_pybotics",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "erik_alexandra",
+  "status": "ok"
+ },
+ {
+  "task": "reconstruction",
+  "instance": "facebookresearch_higher",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "facebookresearch_mega",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "fcakyon_pywhisper",
+  "status": "ok"
+ },
+ {
+  "task": "reconstruction",
+  "instance": "femueller_python-n26",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "gak_pycallgraph",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "gmr_tredis",
+  "status": "ok"
+ },
+ {
+  "task": "migration",
+  "instance": "google_pinject",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "horazont_aioxmpp",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "hyperledger-aries_aries-acapy-plugin-toolbox",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "icon-project_loopchain",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "iotaledger-archive_iota.py",
+  "status": "ok"
+ },
+ {
+  "task": "reconstruction",
+  "instance": "istresearch_traptor",
+  "status": "ok",
+  "baseline_run_rc": 127,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=127",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "iterative_mlem",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "jdowner_gist",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "jkwill87_stonky",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "jspahrsummers_adt",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "keusuanl-sec_Ciphey",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "koaning_whatlies",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "lyz-code_pydo",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "makew0rld_md2gemini",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "mbroton_chatgpt-api",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "metachris_logzero",
+  "status": "ok"
+ },
+ {
+  "task": "reconstruction",
+  "instance": "microsoft_AdaMix",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "mopidy_mopidy-gmusic",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "moshi4_GBKviz",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "multimeric_PandasSchema",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "nums-project_nums",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "openedx-unsupported_bok-choy",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "openedx-unsupported_xblock-utils",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "openredact_nerwhal",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "openwisp_django-ipam",
+  "status": "ok",
+  "baseline_run_rc": 5,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=5",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "openwisp_django-netjsongraph",
+  "status": "ok"
+ },
+ {
+  "task": "migration",
+  "instance": "platers_unitunes",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "poliastro_poliastro",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "python-consul_python-consul",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "rhasspy_gruut",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "rhasspy_gruut-ipa",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "rjagerman_shoelace",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "roniemartinez_dude",
+  "status": "ok",
+  "baseline_run_rc": 4,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=4",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "seandstewart_typical",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "snok_drf-openapi-tester",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "socialpoint-labs_sqlbucket",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "spotify_cassandra-medusa",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "staticdev_irpf-cei",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "subdownloader_subdownloader",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "swimlane_pyews",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "target_matrixprofile-ts",
+  "status": "ok"
+ },
+ {
+  "task": "reconstruction",
+  "instance": "thanethomson_statik",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "thiagokokada_i3pyblocks",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "thomasgermain_pymultiMATIC",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "thriftrw_thriftrw-python",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "tiangolo_typer-cli",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "tox-dev_tox-travis",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "transferwise_pipelinewise-tap-postgres",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "treethought_flask-assistant",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "tudorelu_pyjuque",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "migration",
+  "instance": "uvacw_osd2f",
+  "status": "ok",
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=0",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "verilab_veripress",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "vicariousinc_PGMax",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "what-studio_profiling",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "wkeeling_selenium-wire",
+  "status": "ok",
+  "baseline_run_rc": 2,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=2",
+   "target build rc=1"
+  ]
+ },
+ {
+  "task": "reconstruction",
+  "instance": "zmievsa_autograder",
+  "status": "ok",
+  "baseline_run_rc": 1,
+  "log": [
+   "clone rc=0",
+   "checkout rc=0",
+   "baseline build rc=0",
+   "baseline run rc=1",
+   "target build rc=1"
+  ]
+ }
+]

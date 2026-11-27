@@ -1,9 +1,9 @@
-# metachris_logzero
+# gmr_tredis
 
-**Task:** reconstruction
-**Repository:** https://github.com/metachris/logzero
-**Commit:** `bc19173105561650bfdd0ae22d1bb0d9dcb1be99`
-**Licence:** MIT
+**Task:** migration
+**Repository:** https://github.com/gmr/tredis
+**Commit:** `2e91c6a58a35460be0525c51ac6a98fde3b506ad`
+**Licence:** BSD-3-Clause
 **Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
@@ -14,7 +14,7 @@ error: subprocess-exited-with-error
 
 ## Baseline
 
-25 passed, 0 failed
+192 passed, 5 deselected
 
 ## Reproduction
 
