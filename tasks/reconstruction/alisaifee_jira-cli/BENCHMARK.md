@@ -1,7 +1,7 @@
 # alisaifee_jira-cli
 
 **Task:** reconstruction
-**Repository:** alisaifee/jira-cli
+**Repository:** https://github.com/alisaifee/jira-cli.git
 **Commit:** `1287f860f58a58d4aec69f8b02c55545258d9f25`
 **Licence:** MIT
 **Baseline:** Python 3.7

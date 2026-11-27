@@ -1,7 +1,7 @@
 # tudorelu_pyjuque
 
 **Task:** reconstruction
-**Repository:** tudorelu/pyjuque
+**Repository:** https://github.com/tudorelu/pyjuque.git
 **Commit:** `100fb4fdbdac7d0e9ce9284de877714595a8b119`
 **Licence:** MIT
 **Baseline:** Python 3.9

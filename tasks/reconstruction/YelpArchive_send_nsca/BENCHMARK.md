@@ -1,7 +1,7 @@
 # YelpArchive_send_nsca
 
 **Task:** reconstruction
-**Repository:** YelpArchive/send_nsca
+**Repository:** https://github.com/YelpArchive/send_nsca.git
 **Commit:** `8ad96b069c2bc200ca38dcc6fad0c7a8b3e47475`
 **Licence:** GPL-2.0
 **Baseline:** Python 3.7

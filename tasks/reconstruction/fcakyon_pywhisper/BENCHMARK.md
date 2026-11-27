@@ -1,7 +1,7 @@
 # fcakyon_pywhisper
 
 **Task:** reconstruction
-**Repository:** fcakyon/pywhisper
+**Repository:** https://github.com/fcakyon/pywhisper.git
 **Commit:** `eff71e539198f44a36edb309d5b80fae0fe8ebc9`
 **Licence:** MIT
 **Baseline:** Python 3.8

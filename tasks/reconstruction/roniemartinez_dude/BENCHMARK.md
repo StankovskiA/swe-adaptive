@@ -1,7 +1,7 @@
 # roniemartinez_dude
 
 **Task:** reconstruction
-**Repository:** roniemartinez/dude
+**Repository:** https://github.com/roniemartinez/dude.git
 **Commit:** `85a5fddbe0b55df9e6d6d2376094b46e3fea54f4`
 **Licence:** GPL-3.0
 **Baseline:** Python 3.11

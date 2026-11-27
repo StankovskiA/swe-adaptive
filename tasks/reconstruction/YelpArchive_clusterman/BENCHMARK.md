@@ -1,7 +1,7 @@
 # YelpArchive_clusterman
 
 **Task:** reconstruction
-**Repository:** YelpArchive/clusterman
+**Repository:** https://github.com/YelpArchive/clusterman.git
 **Commit:** `55d0831d80d809b1b1d1a9120712fa6c076cac50`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.7

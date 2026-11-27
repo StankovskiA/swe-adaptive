@@ -1,7 +1,7 @@
 # keusuanl-sec_Ciphey
 
 **Task:** migration
-**Repository:** keusuanl-sec/Ciphey
+**Repository:** https://github.com/keusuanl-sec/Ciphey.git
 **Commit:** `a131f6ea97e9f2618e55593c009d9bc01c1e3bd8`
 **Licence:** MIT
 **Baseline:** Python 3.9

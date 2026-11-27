@@ -1,7 +1,7 @@
 # vicariousinc_PGMax
 
 **Task:** reconstruction
-**Repository:** vicariousinc/PGMax
+**Repository:** https://github.com/vicariousinc/PGMax.git
 **Commit:** `78a498f619e6294859f765a2b5d79a67ab86e74a`
 **Licence:** MIT
 **Baseline:** Python 3.10

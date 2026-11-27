@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "cloudant/python-cloudant",
- "repo_url": "",
+ "repo_url": "https://github.com/cloudant/python-cloudant.git",
  "commit": "1fb0bb577e8fba6dbf95919d1e5f6326057e0b01",
  "license": "Apache-2.0",
  "from_env": {

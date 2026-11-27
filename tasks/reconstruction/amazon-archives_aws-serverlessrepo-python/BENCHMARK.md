@@ -1,7 +1,7 @@
 # amazon-archives_aws-serverlessrepo-python
 
 **Task:** reconstruction
-**Repository:** amazon-archives/aws-serverlessrepo-python
+**Repository:** https://github.com/amazon-archives/aws-serverlessrepo-python.git
 **Commit:** `b08cb944d93519e05087fa51993a778623b69ec0`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.9

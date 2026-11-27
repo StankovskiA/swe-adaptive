@@ -1,7 +1,7 @@
 # facebookresearch_higher
 
 **Task:** reconstruction
-**Repository:** facebookresearch/higher
+**Repository:** https://github.com/facebookresearch/higher.git
 **Commit:** `15a247ac06cac0d22601322677daff0dcfff062e`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.7

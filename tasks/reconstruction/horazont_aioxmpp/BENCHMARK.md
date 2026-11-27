@@ -1,7 +1,7 @@
 # horazont_aioxmpp
 
 **Task:** reconstruction
-**Repository:** horazont/aioxmpp
+**Repository:** https://github.com/horazont/aioxmpp.git
 **Commit:** `c17303c1df82ef0940e60fc2f5fffbf613d6a542`
 **Licence:** GPL-3.0
 **Baseline:** Python 3.12

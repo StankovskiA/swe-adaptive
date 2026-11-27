@@ -1,7 +1,7 @@
 # koaning_whatlies
 
 **Task:** reconstruction
-**Repository:** koaning/whatlies
+**Repository:** https://github.com/koaning/whatlies.git
 **Commit:** `b7672db9661bf68e9c46b5f06745e051a4f30c3c`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.8

@@ -1,7 +1,7 @@
 # dschep_lambda-decorators
 
 **Task:** reconstruction
-**Repository:** dschep/lambda-decorators
+**Repository:** https://github.com/dschep/lambda-decorators.git
 **Commit:** `29e89c68b6b66a0730d9879d654fd36638d3120e`
 **Licence:** MIT
 **Baseline:** Python 3.8

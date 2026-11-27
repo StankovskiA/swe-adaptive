@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "thanethomson/statik",
- "repo_url": "",
+ "repo_url": "https://github.com/thanethomson/statik.git",
  "commit": "5d30c646b0190fa6ce13c739739a3c2b94e85775",
  "license": "MIT",
  "from_env": {

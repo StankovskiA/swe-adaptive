@@ -1,7 +1,7 @@
 # alan-turing-institute_CROP
 
 **Task:** reconstruction
-**Repository:** alan-turing-institute/CROP
+**Repository:** https://github.com/alan-turing-institute/CROP.git
 **Commit:** `649fdc62e61568d1ee7f9b0d931077288993c0ab`
 **Licence:** MIT
 **Baseline:** Python 3.10

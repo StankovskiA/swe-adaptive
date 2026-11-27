@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "tudorelu/pyjuque",
- "repo_url": "",
+ "repo_url": "https://github.com/tudorelu/pyjuque.git",
  "commit": "100fb4fdbdac7d0e9ce9284de877714595a8b119",
  "license": "MIT",
  "from_env": {

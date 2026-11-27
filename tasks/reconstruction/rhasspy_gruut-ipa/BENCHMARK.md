@@ -1,7 +1,7 @@
 # rhasspy_gruut-ipa
 
 **Task:** reconstruction
-**Repository:** rhasspy/gruut-ipa
+**Repository:** https://github.com/rhasspy/gruut-ipa.git
 **Commit:** `ec9ae6ce7cca0103d9a563fcde3352f805a8e27e`
 **Licence:** MIT
 **Baseline:** Python 3.12

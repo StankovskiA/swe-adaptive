@@ -1,7 +1,7 @@
 # wkeeling_selenium-wire
 
 **Task:** reconstruction
-**Repository:** wkeeling/selenium-wire
+**Repository:** https://github.com/wkeeling/selenium-wire.git
 **Commit:** `da1b675fe2cc6dae2e3bb959c1ce95eb1c41830b`
 **Licence:** MIT
 **Baseline:** Python 3.12

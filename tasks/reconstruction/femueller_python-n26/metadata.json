@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "femueller/python-n26",
- "repo_url": "",
+ "repo_url": "https://github.com/femueller/python-n26.git",
  "commit": "b988aa021f89fa2d37764e3f01bd7e9980d4834d",
  "license": "MIT",
  "from_env": {

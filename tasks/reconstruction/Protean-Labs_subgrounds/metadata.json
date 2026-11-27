@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "Protean-Labs/subgrounds",
- "repo_url": "",
+ "repo_url": "https://github.com/Protean-Labs/subgrounds.git",
  "commit": "d22cfd74ccb10b54352544d82febd9bdbce289c4",
  "license": "Apache-2.0",
  "from_env": {

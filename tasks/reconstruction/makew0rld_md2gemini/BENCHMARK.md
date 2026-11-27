@@ -1,7 +1,7 @@
 # makew0rld_md2gemini
 
 **Task:** reconstruction
-**Repository:** makew0rld/md2gemini
+**Repository:** https://github.com/makew0rld/md2gemini.git
 **Commit:** `eaa6634d5c0e7c8911e669376eecbadb38124476`
 **Licence:** LGPL
 **Baseline:** Python 3.8

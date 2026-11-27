@@ -1,7 +1,7 @@
 # Protean-Labs_subgrounds
 
 **Task:** reconstruction
-**Repository:** Protean-Labs/subgrounds
+**Repository:** https://github.com/Protean-Labs/subgrounds.git
 **Commit:** `d22cfd74ccb10b54352544d82febd9bdbce289c4`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.11

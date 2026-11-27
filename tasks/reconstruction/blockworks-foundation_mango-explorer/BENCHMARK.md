@@ -1,7 +1,7 @@
 # blockworks-foundation_mango-explorer
 
 **Task:** reconstruction
-**Repository:** blockworks-foundation/mango-explorer
+**Repository:** https://github.com/blockworks-foundation/mango-explorer.git
 **Commit:** `38deab45e2ae96dc68926973957cb0fb6ea643e5`
 **Licence:** MIT
 **Baseline:** Python 3.10

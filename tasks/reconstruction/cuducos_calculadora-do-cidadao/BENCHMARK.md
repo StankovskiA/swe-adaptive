@@ -1,7 +1,7 @@
 # cuducos_calculadora-do-cidadao
 
 **Task:** reconstruction
-**Repository:** cuducos/calculadora-do-cidadao
+**Repository:** https://github.com/cuducos/calculadora-do-cidadao.git
 **Commit:** `dbd15353c1b45159fbf9c80b10e58736e69a1b01`
 **Licence:** GPL-3.0
 **Baseline:** Python 3.12

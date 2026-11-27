@@ -1,7 +1,7 @@
 # target_matrixprofile-ts
 
 **Task:** reconstruction
-**Repository:** target/matrixprofile-ts
+**Repository:** https://github.com/target/matrixprofile-ts.git
 **Commit:** `6a6f62b72d351f958118a127e81b20469f13b0e7`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.8

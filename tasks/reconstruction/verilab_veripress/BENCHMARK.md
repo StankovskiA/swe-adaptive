@@ -1,7 +1,7 @@
 # verilab_veripress
 
 **Task:** reconstruction
-**Repository:** verilab/veripress
+**Repository:** https://github.com/verilab/veripress.git
 **Commit:** `5cb555c037904855e0c9a94fce0eaf867c2e4639`
 **Licence:** MIT
 **Baseline:** Python 3.9

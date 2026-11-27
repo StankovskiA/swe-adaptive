@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "LuminosoInsight/exquisite-corpus",
- "repo_url": "",
+ "repo_url": "https://github.com/LuminosoInsight/exquisite-corpus.git",
  "commit": "3a6201583f40e4f29edb1d913eeb35f164511d78",
  "license": "MIT",
  "from_env": {

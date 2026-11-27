@@ -1,7 +1,7 @@
 # istresearch_traptor
 
 **Task:** reconstruction
-**Repository:** istresearch/traptor
+**Repository:** https://github.com/istresearch/traptor.git
 **Commit:** `1dbc9faa7b98bc3ef3cd5a21acb7d8ab7b75652e`
 **Licence:** MIT
 **Baseline:** Python 3.8

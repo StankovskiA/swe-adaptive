@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "verilab/veripress",
- "repo_url": "",
+ "repo_url": "https://github.com/verilab/veripress.git",
  "commit": "5cb555c037904855e0c9a94fce0eaf867c2e4639",
  "license": "MIT",
  "from_env": {

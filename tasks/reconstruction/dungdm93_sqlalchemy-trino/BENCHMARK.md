@@ -1,7 +1,7 @@
 # dungdm93_sqlalchemy-trino
 
 **Task:** reconstruction
-**Repository:** dungdm93/sqlalchemy-trino
+**Repository:** https://github.com/dungdm93/sqlalchemy-trino.git
 **Commit:** `b96e43c7745bb56e73e779e7b84c4456ac7047d9`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.8

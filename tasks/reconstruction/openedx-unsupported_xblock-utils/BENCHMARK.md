@@ -1,7 +1,7 @@
 # openedx-unsupported_xblock-utils
 
 **Task:** reconstruction
-**Repository:** openedx-unsupported/xblock-utils
+**Repository:** https://github.com/openedx-unsupported/xblock-utils.git
 **Commit:** `7a88cb9b5cc56ff6b23f6ffcb320667b1ea27e92`
 **Licence:** GPL-3.0
 **Baseline:** Python 3.12

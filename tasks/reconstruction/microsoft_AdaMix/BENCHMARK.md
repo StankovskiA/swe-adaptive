@@ -1,7 +1,7 @@
 # microsoft_AdaMix
 
 **Task:** reconstruction
-**Repository:** microsoft/AdaMix
+**Repository:** https://github.com/microsoft/AdaMix.git
 **Commit:** `d361e9d6a24cb44d6d6169337128a0cf6feb6e1d`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.9

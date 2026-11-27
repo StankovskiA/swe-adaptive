@@ -1,7 +1,7 @@
 # what-studio_profiling
 
 **Task:** reconstruction
-**Repository:** what-studio/profiling
+**Repository:** https://github.com/what-studio/profiling.git
 **Commit:** `824ae554b35909ecbb8aead8853429573e70aeee`
 **Licence:** BSD-3-Clause
 **Baseline:** Python 3.10

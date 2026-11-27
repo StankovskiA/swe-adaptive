@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "horazont/aioxmpp",
- "repo_url": "",
+ "repo_url": "https://github.com/horazont/aioxmpp.git",
  "commit": "c17303c1df82ef0940e60fc2f5fffbf613d6a542",
  "license": "GPL-3.0",
  "from_env": {

@@ -1,7 +1,7 @@
 # SpikeInterface_spikeextractors
 
 **Task:** reconstruction
-**Repository:** SpikeInterface/spikeextractors
+**Repository:** https://github.com/SpikeInterface/spikeextractors.git
 **Commit:** `d24335cc2fa6e407469b790dc8fea2fdadb2b2a3`
 **Licence:** MIT
 **Baseline:** Python 3.11

@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "lyz-code/pydo",
- "repo_url": "",
+ "repo_url": "https://github.com/lyz-code/pydo.git",
  "commit": "d974eafe8db4adb6dbb1e47d273b7cbbd24dbd7b",
  "license": "GPL-3.0",
  "from_env": {

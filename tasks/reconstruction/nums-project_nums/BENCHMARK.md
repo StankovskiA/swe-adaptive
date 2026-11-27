@@ -1,7 +1,7 @@
 # nums-project_nums
 
 **Task:** reconstruction
-**Repository:** nums-project/nums
+**Repository:** https://github.com/nums-project/nums.git
 **Commit:** `f22b157c98c90e2794b7ff53917668d6db4dd448`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.8

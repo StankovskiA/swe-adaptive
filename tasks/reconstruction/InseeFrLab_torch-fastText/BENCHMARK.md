@@ -1,7 +1,7 @@
 # InseeFrLab_torch-fastText
 
 **Task:** reconstruction
-**Repository:** InseeFrLab/torch-fastText
+**Repository:** https://github.com/InseeFrLab/torch-fastText.git
 **Commit:** `7c4c827eaa0aacf2c43c951e5d35a52fd3ed2c0d`
 **Licence:** MIT
 **Baseline:** Python 3.12

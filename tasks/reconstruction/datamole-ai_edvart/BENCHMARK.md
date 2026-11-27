@@ -1,7 +1,7 @@
 # datamole-ai_edvart
 
 **Task:** reconstruction
-**Repository:** datamole-ai/edvart
+**Repository:** https://github.com/datamole-ai/edvart.git
 **Commit:** `5733bf36868806cf2c09dd5ae6a98cbd3101b0ff`
 **Licence:** MIT
 **Baseline:** Python 3.12

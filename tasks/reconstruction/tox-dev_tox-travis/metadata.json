@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "tox-dev/tox-travis",
- "repo_url": "",
+ "repo_url": "https://github.com/tox-dev/tox-travis.git",
  "commit": "fd98366ef28b44e2001f4b491573290f1908be91",
  "license": "MIT",
  "from_env": {

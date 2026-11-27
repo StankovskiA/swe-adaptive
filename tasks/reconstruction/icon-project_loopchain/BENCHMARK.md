@@ -1,7 +1,7 @@
 # icon-project_loopchain
 
 **Task:** reconstruction
-**Repository:** icon-project/loopchain
+**Repository:** https://github.com/icon-project/loopchain.git
 **Commit:** `41b940e762f8abbffcfdea0da3317c64e6b78ced`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.7

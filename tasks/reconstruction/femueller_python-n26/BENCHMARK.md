@@ -1,7 +1,7 @@
 # femueller_python-n26
 
 **Task:** reconstruction
-**Repository:** femueller/python-n26
+**Repository:** https://github.com/femueller/python-n26.git
 **Commit:** `b988aa021f89fa2d37764e3f01bd7e9980d4834d`
 **Licence:** MIT
 **Baseline:** Python 3.11

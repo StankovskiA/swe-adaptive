@@ -1,7 +1,7 @@
 # FederalLab_OpenFed
 
 **Task:** reconstruction
-**Repository:** FederalLab/OpenFed
+**Repository:** https://github.com/FederalLab/OpenFed.git
 **Commit:** `d8ae0799da9fdb3449fe1fcd7ed22d88bebe0e5e`
 **Licence:** MIT
 **Baseline:** Python 3.8

@@ -1,7 +1,7 @@
 # jkwill87_stonky
 
 **Task:** reconstruction
-**Repository:** jkwill87/stonky
+**Repository:** https://github.com/jkwill87/stonky.git
 **Commit:** `ec757097b1079b939f26b878ce48447fefcb7f53`
 **Licence:** MIT
 **Baseline:** Python 3.11

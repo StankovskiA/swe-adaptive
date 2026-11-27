@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "makew0rld/md2gemini",
- "repo_url": "",
+ "repo_url": "https://github.com/makew0rld/md2gemini.git",
  "commit": "eaa6634d5c0e7c8911e669376eecbadb38124476",
  "license": "LGPL",
  "from_env": {

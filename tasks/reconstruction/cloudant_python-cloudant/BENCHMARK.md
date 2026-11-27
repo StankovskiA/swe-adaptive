@@ -1,7 +1,7 @@
 # cloudant_python-cloudant
 
 **Task:** reconstruction
-**Repository:** cloudant/python-cloudant
+**Repository:** https://github.com/cloudant/python-cloudant.git
 **Commit:** `1fb0bb577e8fba6dbf95919d1e5f6326057e0b01`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.7

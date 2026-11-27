@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "facebookresearch/mega",
- "repo_url": "",
+ "repo_url": "https://github.com/facebookresearch/mega.git",
  "commit": "aeaa4b44592cd1d60a9a34554e359eda2a62b03b",
  "license": "MIT",
  "from_env": {

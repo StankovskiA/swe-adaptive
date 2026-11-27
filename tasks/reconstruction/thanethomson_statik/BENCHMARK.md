@@ -1,7 +1,7 @@
 # thanethomson_statik
 
 **Task:** reconstruction
-**Repository:** thanethomson/statik
+**Repository:** https://github.com/thanethomson/statik.git
 **Commit:** `5d30c646b0190fa6ce13c739739a3c2b94e85775`
 **Licence:** MIT
 **Baseline:** Python 3.7

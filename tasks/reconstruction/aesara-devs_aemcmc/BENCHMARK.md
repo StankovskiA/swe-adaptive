@@ -1,7 +1,7 @@
 # aesara-devs_aemcmc
 
 **Task:** reconstruction
-**Repository:** aesara-devs/aemcmc
+**Repository:** https://github.com/aesara-devs/aemcmc.git
 **Commit:** `549406fa090d3e5613e6ed615c7f3902fd444e4e`
 **Licence:** MIT
 **Baseline:** Python 3.12

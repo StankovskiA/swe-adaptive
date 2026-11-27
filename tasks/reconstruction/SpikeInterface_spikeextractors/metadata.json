@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "SpikeInterface/spikeextractors",
- "repo_url": "",
+ "repo_url": "https://github.com/SpikeInterface/spikeextractors.git",
  "commit": "d24335cc2fa6e407469b790dc8fea2fdadb2b2a3",
  "license": "MIT",
  "from_env": {

@@ -1,7 +1,7 @@
 # NimbleBoxAI_ChainFury
 
 **Task:** reconstruction
-**Repository:** NimbleBoxAI/ChainFury
+**Repository:** https://github.com/NimbleBoxAI/ChainFury.git
 **Commit:** `866bfb03bba723c4f885a5e59ff08a739c5461c3`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.11

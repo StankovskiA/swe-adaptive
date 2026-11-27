@@ -1,7 +1,7 @@
 # gak_pycallgraph
 
 **Task:** reconstruction
-**Repository:** gak/pycallgraph
+**Repository:** https://github.com/gak/pycallgraph.git
 **Commit:** `0fc5e7aef839d92d525e481e547402dcc0b296d5`
 **Licence:** GPL-2.0
 **Baseline:** Python 3.8

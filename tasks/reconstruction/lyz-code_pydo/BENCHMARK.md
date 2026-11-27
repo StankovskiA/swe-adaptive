@@ -1,7 +1,7 @@
 # lyz-code_pydo
 
 **Task:** reconstruction
-**Repository:** lyz-code/pydo
+**Repository:** https://github.com/lyz-code/pydo.git
 **Commit:** `d974eafe8db4adb6dbb1e47d273b7cbbd24dbd7b`
 **Licence:** GPL-3.0
 **Baseline:** Python 3.8

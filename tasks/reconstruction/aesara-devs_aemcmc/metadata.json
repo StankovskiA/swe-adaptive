@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "aesara-devs/aemcmc",
- "repo_url": "",
+ "repo_url": "https://github.com/aesara-devs/aemcmc.git",
  "commit": "549406fa090d3e5613e6ed615c7f3902fd444e4e",
  "license": "MIT",
  "from_env": {

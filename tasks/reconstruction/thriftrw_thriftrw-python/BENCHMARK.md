@@ -1,7 +1,7 @@
 # thriftrw_thriftrw-python
 
 **Task:** reconstruction
-**Repository:** thriftrw/thriftrw-python
+**Repository:** https://github.com/thriftrw/thriftrw-python.git
 **Commit:** `7afc446a3f474912e79bd1679b6440640c8d4dcf`
 **Licence:** MIT
 **Baseline:** Python 3.7

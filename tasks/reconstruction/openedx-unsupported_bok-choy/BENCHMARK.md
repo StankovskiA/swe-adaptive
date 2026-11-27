@@ -1,7 +1,7 @@
 # openedx-unsupported_bok-choy
 
 **Task:** reconstruction
-**Repository:** openedx-unsupported/bok-choy
+**Repository:** https://github.com/openedx-unsupported/bok-choy.git
 **Commit:** `8de7fd12ae290dce1b2638b4b470e80a90a88499`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.11

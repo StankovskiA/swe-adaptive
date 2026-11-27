@@ -1,7 +1,7 @@
 # COALAIP_pycoalaip
 
 **Task:** reconstruction
-**Repository:** COALAIP/pycoalaip
+**Repository:** https://github.com/COALAIP/pycoalaip.git
 **Commit:** `cecc8f6ff4733f0525fafcee63647753e832f0be`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.8

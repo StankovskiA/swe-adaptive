@@ -1,7 +1,7 @@
 # NCAR_PyReshaper
 
 **Task:** reconstruction
-**Repository:** NCAR/PyReshaper
+**Repository:** https://github.com/NCAR/PyReshaper.git
 **Commit:** `913bc93a07420dadd5ce80d345e39cbe288dddf5`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.11

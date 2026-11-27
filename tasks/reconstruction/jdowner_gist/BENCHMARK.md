@@ -1,7 +1,7 @@
 # jdowner_gist
 
 **Task:** reconstruction
-**Repository:** jdowner/gist
+**Repository:** https://github.com/jdowner/gist.git
 **Commit:** `b967010044f89b366cc7f2ebe981d81d6a3a0c1a`
 **Licence:** MIT
 **Baseline:** Python 3.9

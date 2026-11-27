@@ -1,7 +1,7 @@
 # tox-dev_tox-travis
 
 **Task:** reconstruction
-**Repository:** tox-dev/tox-travis
+**Repository:** https://github.com/tox-dev/tox-travis.git
 **Commit:** `fd98366ef28b44e2001f4b491573290f1908be91`
 **Licence:** MIT
 **Baseline:** Python 3.8

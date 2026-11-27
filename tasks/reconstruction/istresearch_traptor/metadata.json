@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "istresearch/traptor",
- "repo_url": "",
+ "repo_url": "https://github.com/istresearch/traptor.git",
  "commit": "1dbc9faa7b98bc3ef3cd5a21acb7d8ab7b75652e",
  "license": "MIT",
  "from_env": {

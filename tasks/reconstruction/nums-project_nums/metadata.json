@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "nums-project/nums",
- "repo_url": "",
+ "repo_url": "https://github.com/nums-project/nums.git",
  "commit": "f22b157c98c90e2794b7ff53917668d6db4dd448",
  "license": "Apache-2.0",
  "from_env": {

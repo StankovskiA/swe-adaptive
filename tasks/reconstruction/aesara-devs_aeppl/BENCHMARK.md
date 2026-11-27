@@ -1,7 +1,7 @@
 # aesara-devs_aeppl
 
 **Task:** reconstruction
-**Repository:** aesara-devs/aeppl
+**Repository:** https://github.com/aesara-devs/aeppl.git
 **Commit:** `e50360c4501b5757e46f60ecc6620806b11b4f9c`
 **Licence:** MIT
 **Baseline:** Python 3.12

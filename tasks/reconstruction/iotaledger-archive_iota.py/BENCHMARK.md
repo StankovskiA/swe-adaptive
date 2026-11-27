@@ -1,7 +1,7 @@
 # iotaledger-archive_iota.py
 
 **Task:** reconstruction
-**Repository:** iotaledger-archive/iota.py
+**Repository:** https://github.com/iotaledger-archive/iota.py.git
 **Commit:** `f596c1ac0d9bcbceda1cf6109cd921943a6599b3`
 **Licence:** MIT
 **Baseline:** Python 3.10

@@ -1,4 +1,4 @@
-# SWE-Adaptive: A Benchmark Dataset for Agentic Adaptive Maintenance of Python Projects
+﻿# SWE-Adaptive: A Benchmark Dataset for Agentic Adaptive Maintenance of Python Projects
 
 [![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 [![DOI](https://img.shields.io/badge/DOI-pending-lightgrey.svg)](#citation)
@@ -10,12 +10,11 @@ SWE-Adaptive is a repository-level benchmark for adaptive maintenance of Python 
 starts from an archived project and asks for it to be brought to **Python 3.15**, the current latest
 bugfix release.
 
-- **116 verified instances**: **40 migration failure pairs** and **76 baseline-reconstruction tasks**.
+- **114 verified instances**: **39 migration failure pairs** and **75 baseline-reconstruction tasks**.
 - Historical baselines span Python 3.7--3.12; every target is Python 3.15.
 - Each task ships a baseline Dockerfile, a 3.15 target Dockerfile, a benchmark card and per-task
   metadata.
-- Constructed from 13,469 queried archived Python repositories; 9 constructed instances are excluded
-  (8 already pass at 3.15 and 1 is no longer publicly available).
+- Constructed from 13,469 queried archived Python repositories.
 - Evaluation is patch-only: the agent never supplies the Dockerfile used to judge it.
 
 ## Two tasks
@@ -32,26 +31,26 @@ accepted units, so their figures are reported separately.
 
 ## Breaking change categories
 
-Primary cause of the 3.15 failure for the 116 tasks. Categories are mutually exclusive at the
+Primary cause of the 3.15 failure for the 114 tasks. Categories are mutually exclusive at the
 primary-cause level; an instance may involve several contributing causes. Percentages are rounded.
 
 | Category | Count | Share |
 |---|---:|---:|
-| C extension / binary build failure (`c_extension`) | 48 | 41% |
-| Legacy setuptools or packaging patterns (`setuptools_legacy`) | 20 | 17% |
+| C extension / binary build failure (`c_extension`) | 47 | 41% |
+| Legacy setuptools or packaging patterns (`setuptools_legacy`) | 19 | 17% |
 | Dependency API removed or changed (`dependency_api`) | 17 | 15% |
 | Build backend or tooling failure (`build_tool`) | 12 | 10% |
 | No binary wheel for Python 3.15 (`no_wheel`) | 7 | 6% |
 | Packaging metadata incompatible with 3.15 (`packaging_metadata`) | 5 | 4% |
-| Standard-library module removed (`stdlib_removed`) | 4 | 3% |
+| Standard-library module removed (`stdlib_removed`) | 4 | 4% |
 | Missing test dependency (`missing_test_dependency`) | 3 | 3% |
-| **Total** | **116** | **100%** |
+| **Total** | **114** | **101%** |
 
 ## Repository layout
 
 ```
 tasks/
-  index.json                    release index (116 tasks, schema 2.1)
+  index.json                    release index (114 tasks, schema 2.1)
   migration/<instance>/         Dockerfile.baseline
                                 Dockerfile.target      # python:3.15
                                 BENCHMARK.md
@@ -59,21 +58,24 @@ tasks/
   reconstruction/<instance>/    same four files, oracle R1/R2/R3
 schema/instances.schema.json    index schema
 construction/                   construction pipeline and source metadata
-harness/                        patch-only runner and immutable scorer   (pending)
 docs/                           data card, scoring, positioning          (pending)
 ```
 
 ## Reproducing a task
 
+The build context is the repository checkout at the recorded commit, not the task directory.
+Keep `.git` in the checkout: some projects use `setuptools-scm` and cannot build without it.
+
 ```bash
-git clone <repository> && cd <repository> && git checkout <commit>
+BENCH=/path/to/swe-adaptive
+git clone <repository> repo && cd repo && git checkout <commit>
 
 # baseline: must build and pass
-docker build -f tasks/<task>/<instance>/Dockerfile.baseline .
-docker run --rm <image>
+docker build -f "$BENCH/tasks/migration/<instance>/Dockerfile.baseline" -t <instance>:base .
+docker run --rm <instance>:base
 
 # target: must fail on the pristine tree
-docker build -f tasks/<task>/<instance>/Dockerfile.target .
+docker build -f "$BENCH/tasks/migration/<instance>/Dockerfile.target" -t <instance>:target .
 ```
 
 `metadata.json` records the baseline interpreter, the commit, the licence, the test command, the
@@ -91,8 +93,8 @@ performed outside the agent's control:
 5. reject a patch that edits, skips or deletes tests.
 
 The agent never writes the Dockerfile that decides acceptance, and cannot report its own success.
-The immutable scorer is part of the v2 work; until it is added, `harness/` is empty and the
-reproduction commands above are the reference procedure.
+The scoring implementation is distributed in the companion evaluation repository; this benchmark
+defines the tasks, their Dockerfiles and their oracles.
 
 ## Data and provenance
 
@@ -101,10 +103,6 @@ reproduction commands above are the reference procedure.
   `construction/instances_v2.json`.
 - Licences are recorded per task and were read from each upstream repository's `LICENSE` file.
 - The dataset is released under MIT; each benchmarked repository keeps its own licence.
-
-## Known limitations
-
-- The immutable scorer is not yet implemented (see Evaluation protocol).
 
 ## Citation
 

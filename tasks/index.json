@@ -3,12 +3,12 @@
  "generated_at": "2026-11-27",
  "target_python": "3.15",
  "counts": {
-  "migration": 40,
-  "reconstruction": 76,
-  "ready": 116,
+  "migration": 39,
+  "reconstruction": 75,
+  "ready": 114,
   "pending": 0,
-  "excluded": 9,
-  "total": 116
+  "excluded": 11,
+  "total": 114
  },
  "excluded_already_pass_315": [
   "SebRut_pygrocy",
@@ -21,6 +21,8 @@
   "sassoftware_epdb"
  ],
  "removed_unavailable": [
+  "datafold_sqeleton",
+  "markhoerth_dremio_client",
   "microsoft_mysqltoolsservice"
  ],
  "tasks": [
@@ -535,7 +537,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "keusuanl-sec/Ciphey",
-   "repo_url": "",
+   "repo_url": "https://github.com/keusuanl-sec/Ciphey.git",
    "commit": "a131f6ea97e9f2618e55593c009d9bc01c1e3bd8",
    "license": "MIT",
    "from_env": {
@@ -613,35 +615,6 @@
    ],
    "problem": "error: subprocess-exited-with-error",
    "baseline": "27 passed, 0 failed"
-  },
-  {
-   "instance_id": "markhoerth_dremio_client",
-   "task": "migration",
-   "status": "ready",
-   "target_python": "3.15",
-   "repo": "markhoerth/dremio_client",
-   "repo_url": "https://github.com/markhoerth/dremio_client",
-   "commit": "10e9b22f2cade17d25671b615a04b1c13752593f",
-   "license": "Apache-2.0",
-   "from_env": {
-    "python": "3.8",
-    "resolution": "manifest_pins"
-   },
-   "to_env": {
-    "python": "3.15"
-   },
-   "tests": {
-    "framework": "pytest",
-    "command": "pytest",
-    "n_total": 12,
-    "n_baseline_pass": 12
-   },
-   "failure_modes": [
-    "setuptools_legacy",
-    "dependency_api"
-   ],
-   "problem": "| ? | Unknown error \u2014 see raw output above | Investigate manually |",
-   "baseline": "12 passed, 0 failed"
   },
   {
    "instance_id": "mbroton_chatgpt-api",
@@ -1089,7 +1062,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "aesara-devs/aemcmc",
-   "repo_url": "",
+   "repo_url": "https://github.com/aesara-devs/aemcmc.git",
    "commit": "549406fa090d3e5613e6ed615c7f3902fd444e4e",
    "license": "MIT",
    "from_env": {
@@ -1117,7 +1090,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "aesara-devs/aeppl",
-   "repo_url": "",
+   "repo_url": "https://github.com/aesara-devs/aeppl.git",
    "commit": "e50360c4501b5757e46f60ecc6620806b11b4f9c",
    "license": "MIT",
    "from_env": {
@@ -1146,7 +1119,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "alan-turing-institute/CROP",
-   "repo_url": "",
+   "repo_url": "https://github.com/alan-turing-institute/CROP.git",
    "commit": "649fdc62e61568d1ee7f9b0d931077288993c0ab",
    "license": "MIT",
    "from_env": {
@@ -1174,7 +1147,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "alisaifee/jira-cli",
-   "repo_url": "",
+   "repo_url": "https://github.com/alisaifee/jira-cli.git",
    "commit": "1287f860f58a58d4aec69f8b02c55545258d9f25",
    "license": "MIT",
    "from_env": {
@@ -1203,7 +1176,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "amazon-archives/aws-serverlessrepo-python",
-   "repo_url": "",
+   "repo_url": "https://github.com/amazon-archives/aws-serverlessrepo-python.git",
    "commit": "b08cb944d93519e05087fa51993a778623b69ec0",
    "license": "Apache-2.0",
    "from_env": {
@@ -1261,7 +1234,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "blockworks-foundation/mango-explorer",
-   "repo_url": "",
+   "repo_url": "https://github.com/blockworks-foundation/mango-explorer.git",
    "commit": "38deab45e2ae96dc68926973957cb0fb6ea643e5",
    "license": "MIT",
    "from_env": {
@@ -1289,7 +1262,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "cloudant/python-cloudant",
-   "repo_url": "",
+   "repo_url": "https://github.com/cloudant/python-cloudant.git",
    "commit": "1fb0bb577e8fba6dbf95919d1e5f6326057e0b01",
    "license": "Apache-2.0",
    "from_env": {
@@ -1317,7 +1290,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "COALAIP/pycoalaip",
-   "repo_url": "",
+   "repo_url": "https://github.com/COALAIP/pycoalaip.git",
    "commit": "cecc8f6ff4733f0525fafcee63647753e832f0be",
    "license": "Apache-2.0",
    "from_env": {
@@ -1345,7 +1318,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "criteo/biggraphite",
-   "repo_url": "",
+   "repo_url": "https://github.com/criteo/biggraphite.git",
    "commit": "1f647ada6b3f2b2f3fb4e59d326f73a2c891fc30",
    "license": "Apache-2.0",
    "from_env": {
@@ -1373,7 +1346,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "cuducos/calculadora-do-cidadao",
-   "repo_url": "",
+   "repo_url": "https://github.com/cuducos/calculadora-do-cidadao.git",
    "commit": "dbd15353c1b45159fbf9c80b10e58736e69a1b01",
    "license": "GPL-3.0",
    "from_env": {
@@ -1401,7 +1374,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "danielgafni/dagster-polars",
-   "repo_url": "",
+   "repo_url": "https://github.com/danielgafni/dagster-polars.git",
    "commit": "535596e85038db9138a621c54ce2147189c49072",
    "license": "Apache-2.0",
    "from_env": {
@@ -1453,40 +1426,12 @@
    "baseline": "7 passed, 4 skipped"
   },
   {
-   "instance_id": "datafold_sqeleton",
-   "task": "reconstruction",
-   "status": "ready",
-   "target_python": "3.15",
-   "repo": "datafold/sqeleton",
-   "repo_url": "",
-   "commit": "4fc9d366a7b8399ba50d55e419a203f5cc5f27ef",
-   "license": "MIT",
-   "from_env": {
-    "python": "3.7",
-    "resolution": "manifest_pins"
-   },
-   "to_env": {
-    "python": "3.15"
-   },
-   "tests": {
-    "framework": "other",
-    "command": "python -m unittest",
-    "n_total": 45,
-    "n_baseline_pass": 28
-   },
-   "failure_modes": [
-    "c_extension"
-   ],
-   "problem": "ImportError while importing test module '/root/code/tests/test_database.py'.",
-   "baseline": "28 passed**, 17 failed, 1 skipped, 2 errors"
-  },
-  {
    "instance_id": "datamole-ai_edvart",
    "task": "reconstruction",
    "status": "ready",
    "target_python": "3.15",
    "repo": "datamole-ai/edvart",
-   "repo_url": "",
+   "repo_url": "https://github.com/datamole-ai/edvart.git",
    "commit": "5733bf36868806cf2c09dd5ae6a98cbd3101b0ff",
    "license": "MIT",
    "from_env": {
@@ -1655,7 +1600,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "dschep/lambda-decorators",
-   "repo_url": "",
+   "repo_url": "https://github.com/dschep/lambda-decorators.git",
    "commit": "29e89c68b6b66a0730d9879d654fd36638d3120e",
    "license": "MIT",
    "from_env": {
@@ -1683,7 +1628,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "dungdm93/sqlalchemy-trino",
-   "repo_url": "",
+   "repo_url": "https://github.com/dungdm93/sqlalchemy-trino.git",
    "commit": "b96e43c7745bb56e73e779e7b84c4456ac7047d9",
    "license": "Apache-2.0",
    "from_env": {
@@ -1711,7 +1656,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "encode/databases",
-   "repo_url": "",
+   "repo_url": "https://github.com/encode/databases.git",
    "commit": "ae3fb16f40201d9ed0ed31bea31a289127169568",
    "license": "BSD-3-Clause",
    "from_env": {
@@ -1767,7 +1712,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "facebookresearch/higher",
-   "repo_url": "",
+   "repo_url": "https://github.com/facebookresearch/higher.git",
    "commit": "15a247ac06cac0d22601322677daff0dcfff062e",
    "license": "Apache-2.0",
    "from_env": {
@@ -1795,7 +1740,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "facebookresearch/mega",
-   "repo_url": "",
+   "repo_url": "https://github.com/facebookresearch/mega.git",
    "commit": "aeaa4b44592cd1d60a9a34554e359eda2a62b03b",
    "license": "MIT",
    "from_env": {
@@ -1824,7 +1769,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "fcakyon/pywhisper",
-   "repo_url": "",
+   "repo_url": "https://github.com/fcakyon/pywhisper.git",
    "commit": "eff71e539198f44a36edb309d5b80fae0fe8ebc9",
    "license": "MIT",
    "from_env": {
@@ -1852,7 +1797,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "FederalLab/OpenFed",
-   "repo_url": "",
+   "repo_url": "https://github.com/FederalLab/OpenFed.git",
    "commit": "d8ae0799da9fdb3449fe1fcd7ed22d88bebe0e5e",
    "license": "MIT",
    "from_env": {
@@ -1881,7 +1826,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "femueller/python-n26",
-   "repo_url": "",
+   "repo_url": "https://github.com/femueller/python-n26.git",
    "commit": "b988aa021f89fa2d37764e3f01bd7e9980d4834d",
    "license": "MIT",
    "from_env": {
@@ -1909,7 +1854,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "gak/pycallgraph",
-   "repo_url": "",
+   "repo_url": "https://github.com/gak/pycallgraph.git",
    "commit": "0fc5e7aef839d92d525e481e547402dcc0b296d5",
    "license": "GPL-2.0",
    "from_env": {
@@ -1965,7 +1910,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "horazont/aioxmpp",
-   "repo_url": "",
+   "repo_url": "https://github.com/horazont/aioxmpp.git",
    "commit": "c17303c1df82ef0940e60fc2f5fffbf613d6a542",
    "license": "GPL-3.0",
    "from_env": {
@@ -2021,7 +1966,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "icon-project/loopchain",
-   "repo_url": "",
+   "repo_url": "https://github.com/icon-project/loopchain.git",
    "commit": "41b940e762f8abbffcfdea0da3317c64e6b78ced",
    "license": "Apache-2.0",
    "from_env": {
@@ -2049,7 +1994,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "InseeFrLab/torch-fastText",
-   "repo_url": "",
+   "repo_url": "https://github.com/InseeFrLab/torch-fastText.git",
    "commit": "7c4c827eaa0aacf2c43c951e5d35a52fd3ed2c0d",
    "license": "MIT",
    "from_env": {
@@ -2077,7 +2022,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "iotaledger-archive/iota.py",
-   "repo_url": "",
+   "repo_url": "https://github.com/iotaledger-archive/iota.py.git",
    "commit": "f596c1ac0d9bcbceda1cf6109cd921943a6599b3",
    "license": "MIT",
    "from_env": {
@@ -2105,7 +2050,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "istresearch/traptor",
-   "repo_url": "",
+   "repo_url": "https://github.com/istresearch/traptor.git",
    "commit": "1dbc9faa7b98bc3ef3cd5a21acb7d8ab7b75652e",
    "license": "MIT",
    "from_env": {
@@ -2133,7 +2078,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "jdowner/gist",
-   "repo_url": "",
+   "repo_url": "https://github.com/jdowner/gist.git",
    "commit": "b967010044f89b366cc7f2ebe981d81d6a3a0c1a",
    "license": "MIT",
    "from_env": {
@@ -2161,7 +2106,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "jkwill87/stonky",
-   "repo_url": "",
+   "repo_url": "https://github.com/jkwill87/stonky.git",
    "commit": "ec757097b1079b939f26b878ce48447fefcb7f53",
    "license": "MIT",
    "from_env": {
@@ -2189,7 +2134,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "koaning/whatlies",
-   "repo_url": "",
+   "repo_url": "https://github.com/koaning/whatlies.git",
    "commit": "b7672db9661bf68e9c46b5f06745e051a4f30c3c",
    "license": "Apache-2.0",
    "from_env": {
@@ -2217,7 +2162,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "LuminosoInsight/exquisite-corpus",
-   "repo_url": "",
+   "repo_url": "https://github.com/LuminosoInsight/exquisite-corpus.git",
    "commit": "3a6201583f40e4f29edb1d913eeb35f164511d78",
    "license": "MIT",
    "from_env": {
@@ -2245,7 +2190,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "lyz-code/pydo",
-   "repo_url": "",
+   "repo_url": "https://github.com/lyz-code/pydo.git",
    "commit": "d974eafe8db4adb6dbb1e47d273b7cbbd24dbd7b",
    "license": "GPL-3.0",
    "from_env": {
@@ -2273,7 +2218,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "makew0rld/md2gemini",
-   "repo_url": "",
+   "repo_url": "https://github.com/makew0rld/md2gemini.git",
    "commit": "eaa6634d5c0e7c8911e669376eecbadb38124476",
    "license": "LGPL",
    "from_env": {
@@ -2329,7 +2274,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "microsoft/AdaMix",
-   "repo_url": "",
+   "repo_url": "https://github.com/microsoft/AdaMix.git",
    "commit": "d361e9d6a24cb44d6d6169337128a0cf6feb6e1d",
    "license": "Apache-2.0",
    "from_env": {
@@ -2386,7 +2331,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "moshi4/GBKviz",
-   "repo_url": "",
+   "repo_url": "https://github.com/moshi4/GBKviz.git",
    "commit": "c6ca1b99c27dc4966a45536d462aa98a514ea70c",
    "license": "MIT",
    "from_env": {
@@ -2414,7 +2359,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "NCAR/PyReshaper",
-   "repo_url": "",
+   "repo_url": "https://github.com/NCAR/PyReshaper.git",
    "commit": "913bc93a07420dadd5ce80d345e39cbe288dddf5",
    "license": "Apache-2.0",
    "from_env": {
@@ -2442,7 +2387,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "NimbleBoxAI/ChainFury",
-   "repo_url": "",
+   "repo_url": "https://github.com/NimbleBoxAI/ChainFury.git",
    "commit": "866bfb03bba723c4f885a5e59ff08a739c5461c3",
    "license": "Apache-2.0",
    "from_env": {
@@ -2470,7 +2415,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "nums-project/nums",
-   "repo_url": "",
+   "repo_url": "https://github.com/nums-project/nums.git",
    "commit": "f22b157c98c90e2794b7ff53917668d6db4dd448",
    "license": "Apache-2.0",
    "from_env": {
@@ -2498,7 +2443,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "openedx-unsupported/bok-choy",
-   "repo_url": "",
+   "repo_url": "https://github.com/openedx-unsupported/bok-choy.git",
    "commit": "8de7fd12ae290dce1b2638b4b470e80a90a88499",
    "license": "Apache-2.0",
    "from_env": {
@@ -2527,7 +2472,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "openedx-unsupported/xblock-utils",
-   "repo_url": "",
+   "repo_url": "https://github.com/openedx-unsupported/xblock-utils.git",
    "commit": "7a88cb9b5cc56ff6b23f6ffcb320667b1ea27e92",
    "license": "GPL-3.0",
    "from_env": {
@@ -2555,7 +2500,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "openredact/nerwhal",
-   "repo_url": "",
+   "repo_url": "https://github.com/openredact/nerwhal.git",
    "commit": "7e3f297eca0928ecfcc189496081dd78cec0ac07",
    "license": "MIT",
    "from_env": {
@@ -2639,7 +2584,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "Orange-OpenSource/pyDcop",
-   "repo_url": "",
+   "repo_url": "https://github.com/Orange-OpenSource/pyDcop.git",
    "commit": "a51cc3f7d8ef9ee1f863beeca4ad60490862d2ed",
    "license": "BSD-3-Clause",
    "from_env": {
@@ -2667,7 +2612,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "poliastro/poliastro",
-   "repo_url": "",
+   "repo_url": "https://github.com/poliastro/poliastro.git",
    "commit": "21fd7719e89a7d22b4eac63141a60a7f1b01768c",
    "license": "MIT",
    "from_env": {
@@ -2695,7 +2640,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "Protean-Labs/subgrounds",
-   "repo_url": "",
+   "repo_url": "https://github.com/Protean-Labs/subgrounds.git",
    "commit": "d22cfd74ccb10b54352544d82febd9bdbce289c4",
    "license": "Apache-2.0",
    "from_env": {
@@ -2724,7 +2669,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "rhasspy/gruut",
-   "repo_url": "",
+   "repo_url": "https://github.com/rhasspy/gruut.git",
    "commit": "a2187f9dfe472e4aafffcf043bd1a220c057ee9d",
    "license": "MIT",
    "from_env": {
@@ -2752,7 +2697,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "rhasspy/gruut-ipa",
-   "repo_url": "",
+   "repo_url": "https://github.com/rhasspy/gruut-ipa.git",
    "commit": "ec9ae6ce7cca0103d9a563fcde3352f805a8e27e",
    "license": "MIT",
    "from_env": {
@@ -2808,7 +2753,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "roniemartinez/dude",
-   "repo_url": "",
+   "repo_url": "https://github.com/roniemartinez/dude.git",
    "commit": "85a5fddbe0b55df9e6d6d2376094b46e3fea54f4",
    "license": "GPL-3.0",
    "from_env": {
@@ -2837,7 +2782,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "SpikeInterface/spikeextractors",
-   "repo_url": "",
+   "repo_url": "https://github.com/SpikeInterface/spikeextractors.git",
    "commit": "d24335cc2fa6e407469b790dc8fea2fdadb2b2a3",
    "license": "MIT",
    "from_env": {
@@ -2865,7 +2810,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "target/matrixprofile-ts",
-   "repo_url": "",
+   "repo_url": "https://github.com/target/matrixprofile-ts.git",
    "commit": "6a6f62b72d351f958118a127e81b20469f13b0e7",
    "license": "Apache-2.0",
    "from_env": {
@@ -2893,7 +2838,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "thanethomson/statik",
-   "repo_url": "",
+   "repo_url": "https://github.com/thanethomson/statik.git",
    "commit": "5d30c646b0190fa6ce13c739739a3c2b94e85775",
    "license": "MIT",
    "from_env": {
@@ -2921,7 +2866,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "thriftrw/thriftrw-python",
-   "repo_url": "",
+   "repo_url": "https://github.com/thriftrw/thriftrw-python.git",
    "commit": "7afc446a3f474912e79bd1679b6440640c8d4dcf",
    "license": "MIT",
    "from_env": {
@@ -2949,7 +2894,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "tox-dev/tox-travis",
-   "repo_url": "",
+   "repo_url": "https://github.com/tox-dev/tox-travis.git",
    "commit": "fd98366ef28b44e2001f4b491573290f1908be91",
    "license": "MIT",
    "from_env": {
@@ -3005,7 +2950,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "tudorelu/pyjuque",
-   "repo_url": "",
+   "repo_url": "https://github.com/tudorelu/pyjuque.git",
    "commit": "100fb4fdbdac7d0e9ce9284de877714595a8b119",
    "license": "MIT",
    "from_env": {
@@ -3033,7 +2978,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "verilab/veripress",
-   "repo_url": "",
+   "repo_url": "https://github.com/verilab/veripress.git",
    "commit": "5cb555c037904855e0c9a94fce0eaf867c2e4639",
    "license": "MIT",
    "from_env": {
@@ -3061,7 +3006,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "vicariousinc/PGMax",
-   "repo_url": "",
+   "repo_url": "https://github.com/vicariousinc/PGMax.git",
    "commit": "78a498f619e6294859f765a2b5d79a67ab86e74a",
    "license": "MIT",
    "from_env": {
@@ -3089,7 +3034,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "what-studio/profiling",
-   "repo_url": "",
+   "repo_url": "https://github.com/what-studio/profiling.git",
    "commit": "824ae554b35909ecbb8aead8853429573e70aeee",
    "license": "BSD-3-Clause",
    "from_env": {
@@ -3118,7 +3063,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "wkeeling/selenium-wire",
-   "repo_url": "",
+   "repo_url": "https://github.com/wkeeling/selenium-wire.git",
    "commit": "da1b675fe2cc6dae2e3bb959c1ce95eb1c41830b",
    "license": "MIT",
    "from_env": {
@@ -3147,7 +3092,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "YelpArchive/clusterman",
-   "repo_url": "",
+   "repo_url": "https://github.com/YelpArchive/clusterman.git",
    "commit": "55d0831d80d809b1b1d1a9120712fa6c076cac50",
    "license": "Apache-2.0",
    "from_env": {
@@ -3175,7 +3120,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "YelpArchive/send_nsca",
-   "repo_url": "",
+   "repo_url": "https://github.com/YelpArchive/send_nsca.git",
    "commit": "8ad96b069c2bc200ca38dcc6fad0c7a8b3e47475",
    "license": "GPL-2.0",
    "from_env": {
@@ -3203,7 +3148,7 @@
    "status": "ready",
    "target_python": "3.15",
    "repo": "zmievsa/autograder",
-   "repo_url": "",
+   "repo_url": "https://github.com/zmievsa/autograder.git",
    "commit": "5936028ec5012f6c760eb45d3da2e46d695c5179",
    "license": "GPL-3.0",
    "from_env": {

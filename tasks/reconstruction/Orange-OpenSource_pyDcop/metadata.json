@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "Orange-OpenSource/pyDcop",
- "repo_url": "",
+ "repo_url": "https://github.com/Orange-OpenSource/pyDcop.git",
  "commit": "a51cc3f7d8ef9ee1f863beeca4ad60490862d2ed",
  "license": "BSD-3-Clause",
  "from_env": {

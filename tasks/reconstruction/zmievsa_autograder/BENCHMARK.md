@@ -1,7 +1,7 @@
 # zmievsa_autograder
 
 **Task:** reconstruction
-**Repository:** zmievsa/autograder
+**Repository:** https://github.com/zmievsa/autograder.git
 **Commit:** `5936028ec5012f6c760eb45d3da2e46d695c5179`
 **Licence:** GPL-3.0
 **Baseline:** Python 3.10

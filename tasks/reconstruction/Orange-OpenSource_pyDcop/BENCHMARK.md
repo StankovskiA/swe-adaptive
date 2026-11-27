@@ -1,7 +1,7 @@
 # Orange-OpenSource_pyDcop
 
 **Task:** reconstruction
-**Repository:** Orange-OpenSource/pyDcop
+**Repository:** https://github.com/Orange-OpenSource/pyDcop.git
 **Commit:** `a51cc3f7d8ef9ee1f863beeca4ad60490862d2ed`
 **Licence:** BSD-3-Clause
 **Baseline:** Python 3.8

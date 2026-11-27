@@ -1,7 +1,7 @@
 # rhasspy_gruut
 
 **Task:** reconstruction
-**Repository:** rhasspy/gruut
+**Repository:** https://github.com/rhasspy/gruut.git
 **Commit:** `a2187f9dfe472e4aafffcf043bd1a220c057ee9d`
 **Licence:** MIT
 **Baseline:** Python 3.8

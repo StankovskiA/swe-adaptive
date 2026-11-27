@@ -1,7 +1,7 @@
 # moshi4_GBKviz
 
 **Task:** reconstruction
-**Repository:** moshi4/GBKviz
+**Repository:** https://github.com/moshi4/GBKviz.git
 **Commit:** `c6ca1b99c27dc4966a45536d462aa98a514ea70c`
 **Licence:** MIT
 **Baseline:** Python 3.11

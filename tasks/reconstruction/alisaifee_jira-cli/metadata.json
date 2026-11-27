@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "alisaifee/jira-cli",
- "repo_url": "",
+ "repo_url": "https://github.com/alisaifee/jira-cli.git",
  "commit": "1287f860f58a58d4aec69f8b02c55545258d9f25",
  "license": "MIT",
  "from_env": {

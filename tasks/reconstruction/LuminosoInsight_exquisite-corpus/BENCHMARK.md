@@ -1,7 +1,7 @@
 # LuminosoInsight_exquisite-corpus
 
 **Task:** reconstruction
-**Repository:** LuminosoInsight/exquisite-corpus
+**Repository:** https://github.com/LuminosoInsight/exquisite-corpus.git
 **Commit:** `3a6201583f40e4f29edb1d913eeb35f164511d78`
 **Licence:** MIT
 **Baseline:** Python 3.8

@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "keusuanl-sec/Ciphey",
- "repo_url": "",
+ "repo_url": "https://github.com/keusuanl-sec/Ciphey.git",
  "commit": "a131f6ea97e9f2618e55593c009d9bc01c1e3bd8",
  "license": "MIT",
  "from_env": {

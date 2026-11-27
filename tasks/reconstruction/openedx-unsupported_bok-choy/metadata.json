@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "openedx-unsupported/bok-choy",
- "repo_url": "",
+ "repo_url": "https://github.com/openedx-unsupported/bok-choy.git",
  "commit": "8de7fd12ae290dce1b2638b4b470e80a90a88499",
  "license": "Apache-2.0",
  "from_env": {

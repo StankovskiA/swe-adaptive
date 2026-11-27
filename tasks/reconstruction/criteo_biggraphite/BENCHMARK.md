@@ -1,7 +1,7 @@
 # criteo_biggraphite
 
 **Task:** reconstruction
-**Repository:** criteo/biggraphite
+**Repository:** https://github.com/criteo/biggraphite.git
 **Commit:** `1f647ada6b3f2b2f3fb4e59d326f73a2c891fc30`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.7

@@ -1,7 +1,7 @@
 # encode_databases
 
 **Task:** reconstruction
-**Repository:** encode/databases
+**Repository:** https://github.com/encode/databases.git
 **Commit:** `ae3fb16f40201d9ed0ed31bea31a289127169568`
 **Licence:** BSD-3-Clause
 **Baseline:** Python 3.12

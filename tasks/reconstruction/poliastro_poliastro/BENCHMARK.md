@@ -1,7 +1,7 @@
 # poliastro_poliastro
 
 **Task:** reconstruction
-**Repository:** poliastro/poliastro
+**Repository:** https://github.com/poliastro/poliastro.git
 **Commit:** `21fd7719e89a7d22b4eac63141a60a7f1b01768c`
 **Licence:** MIT
 **Baseline:** Python 3.12

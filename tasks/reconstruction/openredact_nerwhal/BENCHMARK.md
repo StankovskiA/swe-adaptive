@@ -1,7 +1,7 @@
 # openredact_nerwhal
 
 **Task:** reconstruction
-**Repository:** openredact/nerwhal
+**Repository:** https://github.com/openredact/nerwhal.git
 **Commit:** `7e3f297eca0928ecfcc189496081dd78cec0ac07`
 **Licence:** MIT
 **Baseline:** Python 3.8

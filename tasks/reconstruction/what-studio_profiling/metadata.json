@@ -4,7 +4,7 @@
  "status": "ready",
  "target_python": "3.15",
  "repo": "what-studio/profiling",
- "repo_url": "",
+ "repo_url": "https://github.com/what-studio/profiling.git",
  "commit": "824ae554b35909ecbb8aead8853429573e70aeee",
  "license": "BSD-3-Clause",
  "from_env": {

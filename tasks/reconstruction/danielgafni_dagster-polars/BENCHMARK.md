@@ -1,7 +1,7 @@
 # danielgafni_dagster-polars
 
 **Task:** reconstruction
-**Repository:** danielgafni/dagster-polars
+**Repository:** https://github.com/danielgafni/dagster-polars.git
 **Commit:** `535596e85038db9138a621c54ce2147189c49072`
 **Licence:** Apache-2.0
 **Baseline:** Python 3.11
