@@ -3,8 +3,8 @@
 **Task:** migration
 **Repository:** https://github.com/comtravo/ctparse
 **Commit:** `6e7817565829a2875f839f7392f1b896376c2e24`
-**Licence:** 
-**Baseline:** Python 3.10
+**Licence:** MIT
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)
 

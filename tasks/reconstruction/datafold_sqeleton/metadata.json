@@ -6,9 +6,9 @@
  "repo": "datafold/sqeleton",
  "repo_url": "",
  "commit": "4fc9d366a7b8399ba50d55e419a203f5cc5f27ef",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.7",
   "resolution": "manifest_pins"
  },
  "to_env": {

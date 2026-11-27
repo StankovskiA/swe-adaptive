@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/google/pinject
 **Commit:** `93b7e7a0ef1cf61ae7e267b0ff269024352d0f07`
-**Licence:** 
+**Licence:** Apache-2.0
 **Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

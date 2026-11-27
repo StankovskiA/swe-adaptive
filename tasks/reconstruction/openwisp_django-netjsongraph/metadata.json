@@ -6,7 +6,7 @@
  "repo": "openwisp/django-netjsongraph",
  "repo_url": "https://github.com/openwisp/django-netjsongraph",
  "commit": "1f6f5a90dd82892d301c29e5bdcc05bcce4ffbcd",
- "license": "",
+ "license": "MIT",
  "from_env": {
   "python": "3.7",
   "resolution": "manifest_pins"

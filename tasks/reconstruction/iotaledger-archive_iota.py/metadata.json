@@ -6,9 +6,9 @@
  "repo": "iotaledger-archive/iota.py",
  "repo_url": "",
  "commit": "f596c1ac0d9bcbceda1cf6109cd921943a6599b3",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.10",
   "resolution": "manifest_pins"
  },
  "to_env": {

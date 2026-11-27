@@ -6,7 +6,7 @@
  "repo": "eabglobal/juniper",
  "repo_url": "https://github.com/eabglobal/juniper",
  "commit": "ea79195591ba7e919c2994f8d346d0646a22cf61",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
   "python": "3.8",
   "resolution": "manifest_pins"

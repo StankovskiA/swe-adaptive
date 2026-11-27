@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** rhasspy/gruut-ipa
 **Commit:** `ec9ae6ce7cca0103d9a563fcde3352f805a8e27e`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.12
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/treethought/flask-assistant
 **Commit:** `0cb4f20ca60f04e57b36d6eb127b10b403772c78`
-**Licence:** 
+**Licence:** Apache-2.0
 **Baseline:** Python 3.9
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** moshi4/GBKviz
 **Commit:** `c6ca1b99c27dc4966a45536d462aa98a514ea70c`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

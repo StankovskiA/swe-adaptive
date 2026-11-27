@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** openedx-unsupported/xblock-utils
 **Commit:** `7a88cb9b5cc56ff6b23f6ffcb320667b1ea27e92`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** GPL-3.0
+**Baseline:** Python 3.12
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

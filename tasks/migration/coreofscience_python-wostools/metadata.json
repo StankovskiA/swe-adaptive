@@ -6,7 +6,7 @@
  "repo": "coreofscience/python-wostools",
  "repo_url": "https://github.com/coreofscience/python-wostools",
  "commit": "ab38b6dd0c4bc742c9082d5e297ed7e3b53f6c12",
- "license": "",
+ "license": "MIT",
  "from_env": {
   "python": "3.7",
   "resolution": "manifest_pins"

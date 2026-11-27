@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** openredact/nerwhal
 **Commit:** `7e3f297eca0928ecfcc189496081dd78cec0ac07`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

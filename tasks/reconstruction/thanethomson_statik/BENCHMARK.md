@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** thanethomson/statik
 **Commit:** `5d30c646b0190fa6ce13c739739a3c2b94e85775`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

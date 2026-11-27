@@ -6,7 +6,7 @@
  "repo": "hyperledger-aries/aries-acapy-plugin-toolbox",
  "repo_url": "https://github.com/hyperledger-aries/aries-acapy-plugin-toolbox",
  "commit": "9da91c7fbee8dd30aa5807adff984f9b4236174f",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
   "python": "3.7",
   "resolution": "manifest_pins"

@@ -6,9 +6,9 @@
  "repo": "comtravo/ctparse",
  "repo_url": "https://github.com/comtravo/ctparse",
  "commit": "6e7817565829a2875f839f7392f1b896376c2e24",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "3.10",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/thiagokokada/i3pyblocks
 **Commit:** `f91c3972c015dbe59aff1495c8ad1dafa51b79a3`
-**Licence:** 
+**Licence:** MIT
 **Baseline:** Python 3.9
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

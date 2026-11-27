@@ -6,9 +6,9 @@
  "repo": "dephell/dephell",
  "repo_url": "https://github.com/dephell/dephell",
  "commit": "de96f01fcfd8dd620b049369a8ec30dde566c5de",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "3.10",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

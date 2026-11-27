@@ -6,9 +6,9 @@
  "repo": "dungdm93/sqlalchemy-trino",
  "repo_url": "",
  "commit": "b96e43c7745bb56e73e779e7b84c4456ac7047d9",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

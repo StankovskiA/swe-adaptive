@@ -6,9 +6,9 @@
  "repo": "alisaifee/jira-cli",
  "repo_url": "",
  "commit": "1287f860f58a58d4aec69f8b02c55545258d9f25",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.7",
   "resolution": "manifest_pins"
  },
  "to_env": {

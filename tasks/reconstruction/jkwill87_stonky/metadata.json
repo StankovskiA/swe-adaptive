@@ -6,9 +6,9 @@
  "repo": "jkwill87/stonky",
  "repo_url": "",
  "commit": "ec757097b1079b939f26b878ce48447fefcb7f53",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

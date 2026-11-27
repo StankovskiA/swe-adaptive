@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** koaning/whatlies
 **Commit:** `b7672db9661bf68e9c46b5f06745e051a4f30c3c`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

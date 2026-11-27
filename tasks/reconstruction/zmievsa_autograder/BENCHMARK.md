@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** zmievsa/autograder
 **Commit:** `5936028ec5012f6c760eb45d3da2e46d695c5179`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** GPL-3.0
+**Baseline:** Python 3.10
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

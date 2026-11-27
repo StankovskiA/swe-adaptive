@@ -6,9 +6,9 @@
  "repo": "DarkCat09/python-aternos",
  "repo_url": "https://github.com/DarkCat09/python-aternos",
  "commit": "04ba96108e723b2ef2229255d3be9ea99af1a412",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

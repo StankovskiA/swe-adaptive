@@ -1,9 +1,0 @@
-{
- "instance_id": "python-acoustics_python-acoustics",
- "status": "pending-3.15",
- "target_python": "3.13",
- "problem": "E   ImportError: cannot import name 'sph_harm' from 'scipy.special'",
- "failure_modes": [
-  "dependency_api"
- ]
-}

@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** alisaifee/jira-cli
 **Commit:** `1287f860f58a58d4aec69f8b02c55545258d9f25`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/mbroton/chatgpt-api
 **Commit:** `4f241e82d567b0d0b973e085d8ce2799e9a681f8`
-**Licence:** 
+**Licence:** MIT
 **Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

@@ -8,12 +8,14 @@ url: "https://github.com/StankovskiA/swe-adaptive"
 repository-code: "https://github.com/StankovskiA/swe-adaptive"
 license: MIT
 abstract: >
-  SWE-Adaptive is a benchmark dataset operationalising adaptive maintenance
-  as a reproducible, automatically scorable task. Given an archived Python
-  repository that fails under Python 3.13, the task is to restore it to a
-  fully passing state. The dataset contains 125 verified instances spanning
-  6 breaking-change categories, constructed from 13,469 queried
-  archived Python repositories.
+  SWE-Adaptive is a repository-level benchmark for adaptive maintenance of
+  Python projects. Given an archived project, the task is to restore it under
+  Python 3.15, the current latest bugfix release. The release contains 109 ready
+  tasks across two task types, migration (failure pairs) and baseline
+  reconstruction, plus 8 instances pending verification at 3.15. Tasks are
+  constructed from 13,469 queried archived Python repositories and are released
+  with a baseline Dockerfile, a Python 3.15 target Dockerfile, a benchmark card
+  and per-task metadata.
 keywords:
   - software maintenance
   - adaptive maintenance
@@ -24,20 +26,11 @@ keywords:
   - abandoned software
   - dependency management
 authors:
-  - family-names: "ANONYMOUS"
-    given-names: "ANONYMOUS"
-    orcid: "https://orcid.org/PLACEHOLDER"
-    affiliation: "ANONYMOUS University"
-  - family-names: "ANONYMOUS"
-    given-names: "ANONYMOUS"
-    orcid: "https://orcid.org/PLACEHOLDER"
-    affiliation: "ANONYMOUS University"
-preferred-citation:
-  type: conference-paper
-  title: "SWE-Adaptive: A Benchmark Dataset for Agentic Adaptive Maintenance of Python Projects"
-  authors:
-    - family-names: "ANONYMOUS"
-      given-names: "ANONYMOUS"
-  collection-title: "Proceedings of the International Conference on Software Engineering (ICSE)"
-  year: 2027
-  
+  - family-names: "Stankovski"
+    given-names: "Aleksandar"
+    affiliation: "Ontology Engineering Group, Universidad Politecnica de Madrid"
+    email: "aleksandar.stankovski@upm.es"
+  - family-names: "Garijo"
+    given-names: "Daniel"
+    affiliation: "Ontology Engineering Group, Universidad Politecnica de Madrid"
+    email: "daniel.garijo@upm.es"

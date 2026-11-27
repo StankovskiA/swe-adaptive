@@ -6,5 +6,8 @@
  "failure_modes": [
   "c_extension",
   "dependency_api"
- ]
+ ],
+ "from_env": {
+  "python": "3.8"
+ }
 }

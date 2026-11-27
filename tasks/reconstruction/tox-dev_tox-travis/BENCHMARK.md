@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** tox-dev/tox-travis
 **Commit:** `fd98366ef28b44e2001f4b491573290f1908be91`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

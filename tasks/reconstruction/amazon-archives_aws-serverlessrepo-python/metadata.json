@@ -6,9 +6,9 @@
  "repo": "amazon-archives/aws-serverlessrepo-python",
  "repo_url": "",
  "commit": "b08cb944d93519e05087fa51993a778623b69ec0",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.9",
   "resolution": "manifest_pins"
  },
  "to_env": {

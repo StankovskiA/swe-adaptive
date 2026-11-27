@@ -6,9 +6,9 @@
  "repo": "nums-project/nums",
  "repo_url": "",
  "commit": "f22b157c98c90e2794b7ff53917668d6db4dd448",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

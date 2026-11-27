@@ -6,9 +6,9 @@
  "repo": "alan-turing-institute/CROP",
  "repo_url": "",
  "commit": "649fdc62e61568d1ee7f9b0d931077288993c0ab",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.10",
   "resolution": "manifest_pins"
  },
  "to_env": {

@@ -6,7 +6,7 @@
  "repo": "subdownloader/subdownloader",
  "repo_url": "https://github.com/subdownloader/subdownloader",
  "commit": "a1b5f7827ebbcad8581377a1f0c263966ec859f3",
- "license": "",
+ "license": "GPL-3.0",
  "from_env": {
   "python": "3.7",
   "resolution": "manifest_pins"

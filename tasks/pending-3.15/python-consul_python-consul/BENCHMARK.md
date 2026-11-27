@@ -4,8 +4,8 @@
 **Repository:** python-consul/python-consul
 **Commit:** `a91daae20c72625e764c10b5a98010df6b442238`
 **Licence:** 
-**Baseline:** Python 
-**Target:** Python 3.13
+**Baseline:** Python 3.10
+**Target:** Python 3.15 (pending rebuild; current artefacts target 3.13)
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 
 ## Problem

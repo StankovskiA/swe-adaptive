@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** icon-project/loopchain
 **Commit:** `41b940e762f8abbffcfdea0da3317c64e6b78ced`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

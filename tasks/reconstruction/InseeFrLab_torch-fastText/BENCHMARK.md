@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** InseeFrLab/torch-fastText
 **Commit:** `7c4c827eaa0aacf2c43c951e5d35a52fd3ed2c0d`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.12
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

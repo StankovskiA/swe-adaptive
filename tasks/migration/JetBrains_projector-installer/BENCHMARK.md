@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/JetBrains/projector-installer
 **Commit:** `9d926fd75c5463585b900fa505f6b8e243331f46`
-**Licence:** 
+**Licence:** Apache-2.0
 **Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

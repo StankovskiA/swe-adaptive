@@ -6,7 +6,7 @@
  "repo": "douban/dpark",
  "repo_url": "https://github.com/douban/dpark",
  "commit": "02343b8a4f957711f6deda8ce80642878e28f1e3",
- "license": "",
+ "license": "BSD-3-Clause",
  "from_env": {
   "python": "3.7",
   "resolution": "manifest_pins"

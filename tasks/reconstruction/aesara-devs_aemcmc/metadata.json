@@ -6,9 +6,9 @@
  "repo": "aesara-devs/aemcmc",
  "repo_url": "",
  "commit": "549406fa090d3e5613e6ed615c7f3902fd444e4e",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.12",
   "resolution": "manifest_pins"
  },
  "to_env": {

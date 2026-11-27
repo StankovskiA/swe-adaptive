@@ -3,8 +3,8 @@
 **Task:** migration
 **Repository:** https://github.com/dhruvmanila/remove-print-statements
 **Commit:** `f6a1e2c32e0c63ca939146b942666ba939c237ce`
-**Licence:** 
-**Baseline:** Python 3.10
+**Licence:** MIT
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)
 

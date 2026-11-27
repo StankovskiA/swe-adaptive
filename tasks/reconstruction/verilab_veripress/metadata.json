@@ -6,9 +6,9 @@
  "repo": "verilab/veripress",
  "repo_url": "",
  "commit": "5cb555c037904855e0c9a94fce0eaf867c2e4639",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.9",
   "resolution": "manifest_pins"
  },
  "to_env": {

@@ -6,7 +6,7 @@
  "repo": "arjunaskykok/mamba",
  "repo_url": "https://github.com/arjunaskykok/mamba",
  "commit": "830bc3784d47d01d04be77d68ec594fec9aa4aa6",
- "license": "",
+ "license": "LGPL",
  "from_env": {
   "python": "3.9",
   "resolution": "manifest_pins"

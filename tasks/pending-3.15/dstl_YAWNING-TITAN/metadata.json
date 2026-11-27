@@ -5,5 +5,8 @@
  "problem": "This benchmark assesses an agent's ability to update a Python project's dependencies and source code to support a newer Python version.",
  "failure_modes": [
   "unclassified"
- ]
+ ],
+ "from_env": {
+  "python": "3.10.14"
+ }
 }

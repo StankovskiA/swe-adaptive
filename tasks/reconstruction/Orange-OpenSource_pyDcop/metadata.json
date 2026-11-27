@@ -6,9 +6,9 @@
  "repo": "Orange-OpenSource/pyDcop",
  "repo_url": "",
  "commit": "a51cc3f7d8ef9ee1f863beeca4ad60490862d2ed",
- "license": "",
+ "license": "BSD-3-Clause",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

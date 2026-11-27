@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** cuducos/calculadora-do-cidadao
 **Commit:** `dbd15353c1b45159fbf9c80b10e58736e69a1b01`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** GPL-3.0
+**Baseline:** Python 3.12
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

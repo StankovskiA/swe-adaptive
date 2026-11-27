@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** horazont/aioxmpp
 **Commit:** `c17303c1df82ef0940e60fc2f5fffbf613d6a542`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** GPL-3.0
+**Baseline:** Python 3.12
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

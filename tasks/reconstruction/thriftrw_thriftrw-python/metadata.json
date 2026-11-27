@@ -6,9 +6,9 @@
  "repo": "thriftrw/thriftrw-python",
  "repo_url": "",
  "commit": "7afc446a3f474912e79bd1679b6440640c8d4dcf",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.7",
   "resolution": "manifest_pins"
  },
  "to_env": {

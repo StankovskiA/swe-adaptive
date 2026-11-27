@@ -5,5 +5,8 @@
  "problem": "FAILED test/test_validation.py::Dtype::test_invalid_items - TypeError: Cannot interpret '<U7' as a data type",
  "failure_modes": [
   "dependency_api"
- ]
+ ],
+ "from_env": {
+  "python": "3.10"
+ }
 }

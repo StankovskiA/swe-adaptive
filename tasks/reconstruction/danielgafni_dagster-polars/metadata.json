@@ -6,9 +6,9 @@
  "repo": "danielgafni/dagster-polars",
  "repo_url": "",
  "commit": "535596e85038db9138a621c54ce2147189c49072",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

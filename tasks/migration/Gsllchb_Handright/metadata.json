@@ -6,7 +6,7 @@
  "repo": "Gsllchb/Handright",
  "repo_url": "https://github.com/Gsllchb/Handright",
  "commit": "7a52cb0ee8f3d333ab754dd94c0f2d8c3e364b75",
- "license": "",
+ "license": "BSD-3-Clause",
  "from_env": {
   "python": "3.8",
   "resolution": "manifest_pins"

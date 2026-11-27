@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** what-studio/profiling
 **Commit:** `824ae554b35909ecbb8aead8853429573e70aeee`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** BSD-3-Clause
+**Baseline:** Python 3.10
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** nums-project/nums
 **Commit:** `f22b157c98c90e2794b7ff53917668d6db4dd448`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

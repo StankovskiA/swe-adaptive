@@ -6,7 +6,7 @@
  "repo": "staticdev/irpf-cei",
  "repo_url": "https://github.com/staticdev/irpf-cei",
  "commit": "e2f3f793b2866f743207321eb73cc6f3a0a652a0",
- "license": "",
+ "license": "MIT",
  "from_env": {
   "python": "3.8",
   "resolution": "manifest_pins"

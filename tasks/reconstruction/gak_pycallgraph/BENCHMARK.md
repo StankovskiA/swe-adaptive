@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** gak/pycallgraph
 **Commit:** `0fc5e7aef839d92d525e481e547402dcc0b296d5`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** GPL-2.0
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

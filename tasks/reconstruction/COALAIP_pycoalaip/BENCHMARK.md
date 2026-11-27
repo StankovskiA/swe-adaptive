@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** COALAIP/pycoalaip
 **Commit:** `cecc8f6ff4733f0525fafcee63647753e832f0be`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

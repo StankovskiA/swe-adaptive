@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** danielgafni/dagster-polars
 **Commit:** `535596e85038db9138a621c54ce2147189c49072`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

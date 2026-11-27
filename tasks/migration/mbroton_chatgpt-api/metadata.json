@@ -6,7 +6,7 @@
  "repo": "mbroton/chatgpt-api",
  "repo_url": "https://github.com/mbroton/chatgpt-api",
  "commit": "4f241e82d567b0d0b973e085d8ce2799e9a681f8",
- "license": "",
+ "license": "MIT",
  "from_env": {
   "python": "3.7",
   "resolution": "manifest_pins"

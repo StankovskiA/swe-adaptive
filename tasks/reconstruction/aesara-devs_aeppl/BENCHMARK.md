@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** aesara-devs/aeppl
 **Commit:** `e50360c4501b5757e46f60ecc6620806b11b4f9c`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.12
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

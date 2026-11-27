@@ -6,9 +6,9 @@
  "repo": "jdowner/gist",
  "repo_url": "",
  "commit": "b967010044f89b366cc7f2ebe981d81d6a3a0c1a",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.9",
   "resolution": "manifest_pins"
  },
  "to_env": {
@@ -23,6 +23,6 @@
  "failure_modes": [
   "c_extension"
  ],
- "problem": "except ValueError:",
+ "problem": "Python 3.15 installation fails; the baseline suite also fails at the recorded interpreter. See NOTES.md for the captured output.",
  "baseline": "64 passed**, 0 failed"
 }

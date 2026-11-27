@@ -3,7 +3,7 @@
 **Task:** reconstruction
 **Repository:** https://github.com/datarobot/batch-scoring
 **Commit:** `37cc850036223adfd120b01c153b049bcbb2171c`
-**Licence:** 
+**Licence:** BSD-3-Clause
 **Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only

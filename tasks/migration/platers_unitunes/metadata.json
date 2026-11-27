@@ -6,9 +6,9 @@
  "repo": "platers/unitunes",
  "repo_url": "https://github.com/platers/unitunes",
  "commit": "c51139a96f1b7836c6bbcab5a4190b3b342da38c",
- "license": "",
+ "license": "GPL-3.0",
  "from_env": {
-  "python": "3.10",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

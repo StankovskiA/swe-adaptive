@@ -6,9 +6,9 @@
  "repo": "InseeFrLab/torch-fastText",
  "repo_url": "",
  "commit": "7c4c827eaa0aacf2c43c951e5d35a52fd3ed2c0d",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.12",
   "resolution": "manifest_pins"
  },
  "to_env": {

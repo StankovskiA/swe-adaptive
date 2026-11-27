@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** fcakyon/pywhisper
 **Commit:** `eff71e539198f44a36edb309d5b80fae0fe8ebc9`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

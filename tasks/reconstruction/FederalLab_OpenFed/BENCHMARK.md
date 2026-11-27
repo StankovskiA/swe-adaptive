@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** FederalLab/OpenFed
 **Commit:** `d8ae0799da9fdb3449fe1fcd7ed22d88bebe0e5e`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

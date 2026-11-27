@@ -6,9 +6,9 @@
  "repo": "openredact/nerwhal",
  "repo_url": "",
  "commit": "7e3f297eca0928ecfcc189496081dd78cec0ac07",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

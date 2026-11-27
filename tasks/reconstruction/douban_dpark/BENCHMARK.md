@@ -3,7 +3,7 @@
 **Task:** reconstruction
 **Repository:** https://github.com/douban/dpark
 **Commit:** `02343b8a4f957711f6deda8ce80642878e28f1e3`
-**Licence:** 
+**Licence:** BSD-3-Clause
 **Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only

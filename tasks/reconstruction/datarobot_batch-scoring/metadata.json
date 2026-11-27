@@ -6,7 +6,7 @@
  "repo": "datarobot/batch-scoring",
  "repo_url": "https://github.com/datarobot/batch-scoring",
  "commit": "37cc850036223adfd120b01c153b049bcbb2171c",
- "license": "",
+ "license": "BSD-3-Clause",
  "from_env": {
   "python": "3.7",
   "resolution": "manifest_pins"

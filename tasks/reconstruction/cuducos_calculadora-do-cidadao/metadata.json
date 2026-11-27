@@ -6,9 +6,9 @@
  "repo": "cuducos/calculadora-do-cidadao",
  "repo_url": "",
  "commit": "dbd15353c1b45159fbf9c80b10e58736e69a1b01",
- "license": "",
+ "license": "GPL-3.0",
  "from_env": {
-  "python": "",
+  "python": "3.12",
   "resolution": "manifest_pins"
  },
  "to_env": {

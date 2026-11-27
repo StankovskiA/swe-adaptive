@@ -4,8 +4,8 @@
 **Repository:** socialpoint-labs/sqlbucket
 **Commit:** `72aa1d8eb627d8822e629aeed531367b5ae41ca0`
 **Licence:** 
-**Baseline:** Python 
-**Target:** Python 3.13
+**Baseline:** Python 3.10
+**Target:** Python 3.15 (pending rebuild; current artefacts target 3.13)
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 
 ## Problem

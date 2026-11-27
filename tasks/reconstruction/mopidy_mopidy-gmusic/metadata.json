@@ -6,9 +6,9 @@
  "repo": "mopidy/mopidy-gmusic",
  "repo_url": "https://github.com/mopidy/mopidy-gmusic",
  "commit": "7d3df06e0d3be21a8581e26c2144c44db62084dd",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "3.10",
+  "python": "3.12",
   "resolution": "manifest_pins"
  },
  "to_env": {

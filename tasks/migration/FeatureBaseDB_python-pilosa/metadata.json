@@ -6,7 +6,7 @@
  "repo": "FeatureBaseDB/python-pilosa",
  "repo_url": "https://github.com/FeatureBaseDB/python-pilosa",
  "commit": "ce8945174dd96ad9427d6bf6db9d8b8b3750007c",
- "license": "",
+ "license": "BSD-3-Clause",
  "from_env": {
   "python": "3.7",
   "resolution": "manifest_pins"

@@ -3,7 +3,7 @@
 **Task:** reconstruction
 **Repository:** https://github.com/openwisp/django-ipam
 **Commit:** `4c739f16b52f7ff282201fa1585e7e42284f08e5`
-**Licence:** 
+**Licence:** BSD-3-Clause
 **Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only

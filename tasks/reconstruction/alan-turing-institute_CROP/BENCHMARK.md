@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** alan-turing-institute/CROP
 **Commit:** `649fdc62e61568d1ee7f9b0d931077288993c0ab`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.10
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

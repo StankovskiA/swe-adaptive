@@ -6,9 +6,9 @@
  "repo": "gak/pycallgraph",
  "repo_url": "",
  "commit": "0fc5e7aef839d92d525e481e547402dcc0b296d5",
- "license": "",
+ "license": "GPL-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

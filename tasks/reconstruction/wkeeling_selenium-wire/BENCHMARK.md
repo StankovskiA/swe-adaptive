@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** wkeeling/selenium-wire
 **Commit:** `da1b675fe2cc6dae2e3bb959c1ce95eb1c41830b`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.12
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

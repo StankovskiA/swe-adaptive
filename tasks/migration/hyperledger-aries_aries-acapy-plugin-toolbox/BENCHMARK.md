@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/hyperledger-aries/aries-acapy-plugin-toolbox
 **Commit:** `9da91c7fbee8dd30aa5807adff984f9b4236174f`
-**Licence:** 
+**Licence:** Apache-2.0
 **Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

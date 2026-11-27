@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** istresearch/traptor
 **Commit:** `1dbc9faa7b98bc3ef3cd5a21acb7d8ab7b75652e`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

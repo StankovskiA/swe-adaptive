@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** https://github.com/mopidy/mopidy-gmusic
 **Commit:** `7d3df06e0d3be21a8581e26c2144c44db62084dd`
-**Licence:** 
-**Baseline:** Python 3.10
+**Licence:** Apache-2.0
+**Baseline:** Python 3.12
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

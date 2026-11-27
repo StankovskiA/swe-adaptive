@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/swimlane/pyews
 **Commit:** `3492ee4e8db4d61cd949c551752276902c053d7f`
-**Licence:** 
+**Licence:** MIT
 **Baseline:** Python 3.10
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

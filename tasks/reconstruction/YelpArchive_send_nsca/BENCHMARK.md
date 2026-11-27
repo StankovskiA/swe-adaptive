@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** YelpArchive/send_nsca
 **Commit:** `8ad96b069c2bc200ca38dcc6fad0c7a8b3e47475`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** GPL-2.0
+**Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

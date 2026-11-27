@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** NimbleBoxAI/ChainFury
 **Commit:** `866bfb03bba723c4f885a5e59ff08a739c5461c3`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/MantisAI/hugie
 **Commit:** `41d36c93c8b9ea74a1b93883fefd5812e7535bca`
-**Licence:** 
+**Licence:** MIT
 **Baseline:** Python 3.9
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

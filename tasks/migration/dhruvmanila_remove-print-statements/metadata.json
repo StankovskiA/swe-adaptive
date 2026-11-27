@@ -6,9 +6,9 @@
  "repo": "dhruvmanila/remove-print-statements",
  "repo_url": "https://github.com/dhruvmanila/remove-print-statements",
  "commit": "f6a1e2c32e0c63ca939146b942666ba939c237ce",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "3.10",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

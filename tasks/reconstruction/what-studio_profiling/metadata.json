@@ -6,9 +6,9 @@
  "repo": "what-studio/profiling",
  "repo_url": "",
  "commit": "824ae554b35909ecbb8aead8853429573e70aeee",
- "license": "",
+ "license": "BSD-3-Clause",
  "from_env": {
-  "python": "",
+  "python": "3.10",
   "resolution": "manifest_pins"
  },
  "to_env": {

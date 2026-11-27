@@ -3,8 +3,8 @@
 **Task:** migration
 **Repository:** https://github.com/platers/unitunes
 **Commit:** `c51139a96f1b7836c6bbcab5a4190b3b342da38c`
-**Licence:** 
-**Baseline:** Python 3.10
+**Licence:** GPL-3.0
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)
 

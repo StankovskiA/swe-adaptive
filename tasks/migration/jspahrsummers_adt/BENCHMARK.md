@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/jspahrsummers/adt
 **Commit:** `32542dac040639c5323ebcb2b7c34560564b0757`
-**Licence:** 
+**Licence:** MIT
 **Baseline:** Python 3.9
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

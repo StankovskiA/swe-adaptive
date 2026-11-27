@@ -6,9 +6,9 @@
  "repo": "criteo/biggraphite",
  "repo_url": "",
  "commit": "1f647ada6b3f2b2f3fb4e59d326f73a2c891fc30",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.7",
   "resolution": "manifest_pins"
  },
  "to_env": {

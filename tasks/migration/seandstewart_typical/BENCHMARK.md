@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/seandstewart/typical
 **Commit:** `25873c57a2ae05c825b57fface21d05305480d85`
-**Licence:** 
+**Licence:** MIT
 **Baseline:** Python 3.10
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** cloudant/python-cloudant
 **Commit:** `1fb0bb577e8fba6dbf95919d1e5f6326057e0b01`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

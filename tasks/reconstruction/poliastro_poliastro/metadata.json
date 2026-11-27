@@ -6,9 +6,9 @@
  "repo": "poliastro/poliastro",
  "repo_url": "",
  "commit": "21fd7719e89a7d22b4eac63141a60a7f1b01768c",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.12",
   "resolution": "manifest_pins"
  },
  "to_env": {

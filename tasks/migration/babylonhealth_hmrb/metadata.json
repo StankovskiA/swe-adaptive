@@ -6,7 +6,7 @@
  "repo": "babylonhealth/hmrb",
  "repo_url": "https://github.com/babylonhealth/hmrb",
  "commit": "a8c5903ac0265e50ca3c4f626f1f7ef78cf07803",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
   "python": "3.8",
   "resolution": "manifest_pins"

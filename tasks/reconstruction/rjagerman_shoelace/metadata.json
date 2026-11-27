@@ -6,7 +6,7 @@
  "repo": "rjagerman/shoelace",
  "repo_url": "https://github.com/rjagerman/shoelace",
  "commit": "96480ab16a7bd396b77dac8a323865ac0a192637",
- "license": "",
+ "license": "MIT",
  "from_env": {
   "python": "3.8",
   "resolution": "manifest_pins"

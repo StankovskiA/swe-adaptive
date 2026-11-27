@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** Protean-Labs/subgrounds
 **Commit:** `d22cfd74ccb10b54352544d82febd9bdbce289c4`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

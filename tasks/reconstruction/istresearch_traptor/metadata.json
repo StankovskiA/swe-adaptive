@@ -6,9 +6,9 @@
  "repo": "istresearch/traptor",
  "repo_url": "",
  "commit": "1dbc9faa7b98bc3ef3cd5a21acb7d8ab7b75652e",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

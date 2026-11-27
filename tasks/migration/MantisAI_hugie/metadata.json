@@ -6,7 +6,7 @@
  "repo": "MantisAI/hugie",
  "repo_url": "https://github.com/MantisAI/hugie",
  "commit": "41d36c93c8b9ea74a1b93883fefd5812e7535bca",
- "license": "",
+ "license": "MIT",
  "from_env": {
   "python": "3.9",
   "resolution": "manifest_pins"

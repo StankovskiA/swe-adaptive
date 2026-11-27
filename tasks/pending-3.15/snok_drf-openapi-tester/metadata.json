@@ -7,5 +7,8 @@
   "c_extension",
   "stdlib_removed",
   "no_wheel"
- ]
+ ],
+ "from_env": {
+  "python": "3.10"
+ }
 }

@@ -6,7 +6,7 @@
  "repo": "jspahrsummers/adt",
  "repo_url": "https://github.com/jspahrsummers/adt",
  "commit": "32542dac040639c5323ebcb2b7c34560564b0757",
- "license": "",
+ "license": "MIT",
  "from_env": {
   "python": "3.9",
   "resolution": "manifest_pins"

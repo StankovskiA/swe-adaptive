@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** https://github.com/gmr/tredis
 **Commit:** `2e91c6a58a35460be0525c51ac6a98fde3b506ad`
-**Licence:** 
-**Baseline:** Python 3.7
+**Licence:** BSD-3-Clause
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

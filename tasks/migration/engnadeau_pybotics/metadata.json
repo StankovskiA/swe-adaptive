@@ -6,9 +6,9 @@
  "repo": "engnadeau/pybotics",
  "repo_url": "https://github.com/engnadeau/pybotics",
  "commit": "ab8e188a387447f9ce47aedcfacad487f4d0135a",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "3.10",
+  "python": "3.12",
   "resolution": "manifest_pins"
  },
  "to_env": {

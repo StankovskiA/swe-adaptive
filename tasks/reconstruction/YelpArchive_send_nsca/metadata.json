@@ -6,9 +6,9 @@
  "repo": "YelpArchive/send_nsca",
  "repo_url": "",
  "commit": "8ad96b069c2bc200ca38dcc6fad0c7a8b3e47475",
- "license": "",
+ "license": "GPL-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.7",
   "resolution": "manifest_pins"
  },
  "to_env": {

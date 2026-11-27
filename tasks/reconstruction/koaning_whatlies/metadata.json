@@ -6,9 +6,9 @@
  "repo": "koaning/whatlies",
  "repo_url": "",
  "commit": "b7672db9661bf68e9c46b5f06745e051a4f30c3c",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

@@ -6,9 +6,9 @@
  "repo": "NCAR/PyReshaper",
  "repo_url": "",
  "commit": "913bc93a07420dadd5ce80d345e39cbe288dddf5",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

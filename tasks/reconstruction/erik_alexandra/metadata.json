@@ -6,7 +6,7 @@
  "repo": "erik/alexandra",
  "repo_url": "https://github.com/erik/alexandra",
  "commit": "54d5c0b617c4f7dbd26e06128655fa05f850ac1c",
- "license": "",
+ "license": "ISC",
  "from_env": {
   "python": "3.7",
   "resolution": "manifest_pins"

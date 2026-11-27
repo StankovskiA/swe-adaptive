@@ -6,9 +6,9 @@
  "repo": "FederalLab/OpenFed",
  "repo_url": "",
  "commit": "d8ae0799da9fdb3449fe1fcd7ed22d88bebe0e5e",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

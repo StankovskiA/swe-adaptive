@@ -6,9 +6,9 @@
  "repo": "tudorelu/pyjuque",
  "repo_url": "",
  "commit": "100fb4fdbdac7d0e9ce9284de877714595a8b119",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.9",
   "resolution": "manifest_pins"
  },
  "to_env": {

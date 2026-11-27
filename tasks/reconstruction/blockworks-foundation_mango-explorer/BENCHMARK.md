@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** blockworks-foundation/mango-explorer
 **Commit:** `38deab45e2ae96dc68926973957cb0fb6ea643e5`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.10
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

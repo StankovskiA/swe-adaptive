@@ -6,9 +6,9 @@
  "repo": "keusuanl-sec/Ciphey",
  "repo_url": "",
  "commit": "a131f6ea97e9f2618e55593c009d9bc01c1e3bd8",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.9",
   "resolution": "manifest_pins"
  },
  "to_env": {

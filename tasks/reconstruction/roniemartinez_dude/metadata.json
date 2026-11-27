@@ -6,9 +6,9 @@
  "repo": "roniemartinez/dude",
  "repo_url": "",
  "commit": "85a5fddbe0b55df9e6d6d2376094b46e3fea54f4",
- "license": "",
+ "license": "GPL-3.0",
  "from_env": {
-  "python": "",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

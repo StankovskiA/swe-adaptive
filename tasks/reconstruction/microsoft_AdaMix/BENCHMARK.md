@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** microsoft/AdaMix
 **Commit:** `d361e9d6a24cb44d6d6169337128a0cf6feb6e1d`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.9
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

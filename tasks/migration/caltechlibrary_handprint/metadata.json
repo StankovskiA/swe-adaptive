@@ -6,7 +6,7 @@
  "repo": "caltechlibrary/handprint",
  "repo_url": "https://github.com/caltechlibrary/handprint",
  "commit": "1b84db7eeb40dfaa5e4ced9b2cfdb021c1a1ba68",
- "license": "",
+ "license": "BSD-3-Clause",
  "from_env": {
   "python": "3.10",
   "resolution": "manifest_pins"

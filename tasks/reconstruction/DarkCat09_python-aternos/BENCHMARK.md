@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** https://github.com/DarkCat09/python-aternos
 **Commit:** `04ba96108e723b2ef2229255d3be9ea99af1a412`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

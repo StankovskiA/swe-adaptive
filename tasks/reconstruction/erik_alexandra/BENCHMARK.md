@@ -3,7 +3,7 @@
 **Task:** reconstruction
 **Repository:** https://github.com/erik/alexandra
 **Commit:** `54d5c0b617c4f7dbd26e06128655fa05f850ac1c`
-**Licence:** 
+**Licence:** ISC
 **Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only

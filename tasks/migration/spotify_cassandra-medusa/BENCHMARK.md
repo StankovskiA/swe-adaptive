@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/spotify/cassandra-medusa
 **Commit:** `d286ec420bde09f05d4f0c14b2968ff482067604`
-**Licence:** 
+**Licence:** Apache-2.0
 **Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

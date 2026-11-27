@@ -6,7 +6,7 @@
  "repo": "google/pinject",
  "repo_url": "https://github.com/google/pinject",
  "commit": "93b7e7a0ef1cf61ae7e267b0ff269024352d0f07",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
   "python": "3.8",
   "resolution": "manifest_pins"

@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** https://github.com/Detrous/darksky
 **Commit:** `70c918e45e559aaed3ba1132c873825bed27a792`
-**Licence:** 
-**Baseline:** Python 3.10
+**Licence:** MIT
+**Baseline:** Python 3.12
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

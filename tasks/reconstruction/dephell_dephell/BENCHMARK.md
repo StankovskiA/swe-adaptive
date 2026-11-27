@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** https://github.com/dephell/dephell
 **Commit:** `de96f01fcfd8dd620b049369a8ec30dde566c5de`
-**Licence:** 
-**Baseline:** Python 3.10
+**Licence:** MIT
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

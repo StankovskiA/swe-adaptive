@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** poliastro/poliastro
 **Commit:** `21fd7719e89a7d22b4eac63141a60a7f1b01768c`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.12
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

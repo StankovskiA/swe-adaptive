@@ -6,7 +6,7 @@
  "repo": "diogobaeder/pycket",
  "repo_url": "https://github.com/diogobaeder/pycket",
  "commit": "7c8ff4f8b788f4c51ca7a462f7fb41fe1845b080",
- "license": "",
+ "license": "BSD-3-Clause",
  "from_env": {
   "python": "3.8",
   "resolution": "manifest_pins"

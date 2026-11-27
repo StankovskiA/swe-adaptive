@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** jkwill87/stonky
 **Commit:** `ec757097b1079b939f26b878ce48447fefcb7f53`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

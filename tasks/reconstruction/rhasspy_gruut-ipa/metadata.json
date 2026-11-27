@@ -6,9 +6,9 @@
  "repo": "rhasspy/gruut-ipa",
  "repo_url": "",
  "commit": "ec9ae6ce7cca0103d9a563fcde3352f805a8e27e",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.12",
   "resolution": "manifest_pins"
  },
  "to_env": {

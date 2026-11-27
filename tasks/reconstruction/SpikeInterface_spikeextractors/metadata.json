@@ -6,9 +6,9 @@
  "repo": "SpikeInterface/spikeextractors",
  "repo_url": "",
  "commit": "d24335cc2fa6e407469b790dc8fea2fdadb2b2a3",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/Gsllchb/Handright
 **Commit:** `7a52cb0ee8f3d333ab754dd94c0f2d8c3e364b75`
-**Licence:** 
+**Licence:** BSD-3-Clause
 **Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

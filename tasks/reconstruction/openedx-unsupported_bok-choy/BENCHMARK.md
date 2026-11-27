@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** openedx-unsupported/bok-choy
 **Commit:** `8de7fd12ae290dce1b2638b4b470e80a90a88499`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

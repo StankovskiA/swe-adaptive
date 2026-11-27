@@ -6,9 +6,9 @@
  "repo": "openedx-unsupported/bok-choy",
  "repo_url": "",
  "commit": "8de7fd12ae290dce1b2638b4b470e80a90a88499",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

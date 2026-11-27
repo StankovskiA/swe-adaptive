@@ -3,7 +3,7 @@
 **Task:** reconstruction
 **Repository:** https://github.com/transferwise/pipelinewise-tap-postgres
 **Commit:** `fa3b75bfb1add98f7c7905e6bcff9ac0b4f779a1`
-**Licence:** 
+**Licence:** GPL-3.0
 **Baseline:** Python 3.9
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only

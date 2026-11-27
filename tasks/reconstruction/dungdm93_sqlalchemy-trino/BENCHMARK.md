@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** dungdm93/sqlalchemy-trino
 **Commit:** `b96e43c7745bb56e73e779e7b84c4456ac7047d9`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

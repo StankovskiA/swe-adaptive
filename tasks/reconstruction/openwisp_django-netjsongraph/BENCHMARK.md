@@ -3,7 +3,7 @@
 **Task:** reconstruction
 **Repository:** https://github.com/openwisp/django-netjsongraph
 **Commit:** `1f6f5a90dd82892d301c29e5bdcc05bcce4ffbcd`
-**Licence:** 
+**Licence:** MIT
 **Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only

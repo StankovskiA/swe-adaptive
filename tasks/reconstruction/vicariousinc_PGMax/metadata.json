@@ -6,9 +6,9 @@
  "repo": "vicariousinc/PGMax",
  "repo_url": "",
  "commit": "78a498f619e6294859f765a2b5d79a67ab86e74a",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.10",
   "resolution": "manifest_pins"
  },
  "to_env": {

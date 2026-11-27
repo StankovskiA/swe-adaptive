@@ -6,9 +6,9 @@
  "repo": "icon-project/loopchain",
  "repo_url": "",
  "commit": "41b940e762f8abbffcfdea0da3317c64e6b78ced",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.7",
   "resolution": "manifest_pins"
  },
  "to_env": {

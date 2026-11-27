@@ -6,7 +6,7 @@
  "repo": "MaibornWolff/dcos-deploy",
  "repo_url": "https://github.com/MaibornWolff/dcos-deploy",
  "commit": "8a512644673abb6781ceae7c895b6bcbbce1ac15",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
   "python": "3.8",
   "resolution": "manifest_pins"

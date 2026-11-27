@@ -6,9 +6,9 @@
  "repo": "encode/databases",
  "repo_url": "",
  "commit": "ae3fb16f40201d9ed0ed31bea31a289127169568",
- "license": "",
+ "license": "BSD-3-Clause",
  "from_env": {
-  "python": "",
+  "python": "3.12",
   "resolution": "manifest_pins"
  },
  "to_env": {

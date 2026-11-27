@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** femueller/python-n26
 **Commit:** `b988aa021f89fa2d37764e3f01bd7e9980d4834d`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

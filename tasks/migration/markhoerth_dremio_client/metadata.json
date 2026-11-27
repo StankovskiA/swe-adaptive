@@ -6,7 +6,7 @@
  "repo": "markhoerth/dremio_client",
  "repo_url": "https://github.com/markhoerth/dremio_client",
  "commit": "10e9b22f2cade17d25671b615a04b1c13752593f",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
   "python": "3.8",
   "resolution": "manifest_pins"

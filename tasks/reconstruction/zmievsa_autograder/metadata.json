@@ -6,9 +6,9 @@
  "repo": "zmievsa/autograder",
  "repo_url": "",
  "commit": "5936028ec5012f6c760eb45d3da2e46d695c5179",
- "license": "",
+ "license": "GPL-3.0",
  "from_env": {
-  "python": "",
+  "python": "3.10",
   "resolution": "manifest_pins"
  },
  "to_env": {

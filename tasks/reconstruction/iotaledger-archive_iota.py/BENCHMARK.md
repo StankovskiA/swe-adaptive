@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** iotaledger-archive/iota.py
 **Commit:** `f596c1ac0d9bcbceda1cf6109cd921943a6599b3`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.10
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

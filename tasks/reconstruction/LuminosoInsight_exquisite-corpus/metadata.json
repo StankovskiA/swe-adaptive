@@ -6,9 +6,9 @@
  "repo": "LuminosoInsight/exquisite-corpus",
  "repo_url": "",
  "commit": "3a6201583f40e4f29edb1d913eeb35f164511d78",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

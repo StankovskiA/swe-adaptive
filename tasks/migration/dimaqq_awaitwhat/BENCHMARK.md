@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/dimaqq/awaitwhat
 **Commit:** `66f6f1ca8a124391c8f43efa87e5bd8df6ba7091`
-**Licence:** 
+**Licence:** MIT
 **Baseline:** Python 3.9
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

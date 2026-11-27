@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** LuminosoInsight/exquisite-corpus
 **Commit:** `3a6201583f40e4f29edb1d913eeb35f164511d78`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

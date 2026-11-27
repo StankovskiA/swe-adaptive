@@ -6,9 +6,9 @@
  "repo": "femueller/python-n26",
  "repo_url": "",
  "commit": "b988aa021f89fa2d37764e3f01bd7e9980d4834d",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

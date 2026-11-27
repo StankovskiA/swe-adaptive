@@ -6,9 +6,9 @@
  "repo": "dschep/lambda-decorators",
  "repo_url": "",
  "commit": "29e89c68b6b66a0730d9879d654fd36638d3120e",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

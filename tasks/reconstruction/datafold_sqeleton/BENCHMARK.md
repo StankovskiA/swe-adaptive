@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** datafold/sqeleton
 **Commit:** `4fc9d366a7b8399ba50d55e419a203f5cc5f27ef`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

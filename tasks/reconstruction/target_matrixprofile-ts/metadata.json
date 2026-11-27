@@ -6,9 +6,9 @@
  "repo": "target/matrixprofile-ts",
  "repo_url": "",
  "commit": "6a6f62b72d351f958118a127e81b20469f13b0e7",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

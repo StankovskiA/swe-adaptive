@@ -6,9 +6,9 @@
  "repo": "metachris/logzero",
  "repo_url": "https://github.com/metachris/logzero",
  "commit": "bc19173105561650bfdd0ae22d1bb0d9dcb1be99",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "3.9",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

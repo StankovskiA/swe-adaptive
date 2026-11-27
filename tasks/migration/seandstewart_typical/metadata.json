@@ -6,7 +6,7 @@
  "repo": "seandstewart/typical",
  "repo_url": "https://github.com/seandstewart/typical",
  "commit": "25873c57a2ae05c825b57fface21d05305480d85",
- "license": "",
+ "license": "MIT",
  "from_env": {
   "python": "3.10",
   "resolution": "manifest_pins"

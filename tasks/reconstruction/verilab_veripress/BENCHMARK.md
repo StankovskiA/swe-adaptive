@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** verilab/veripress
 **Commit:** `5cb555c037904855e0c9a94fce0eaf867c2e4639`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.9
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

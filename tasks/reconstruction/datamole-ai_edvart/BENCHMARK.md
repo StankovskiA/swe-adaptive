@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** datamole-ai/edvart
 **Commit:** `5733bf36868806cf2c09dd5ae6a98cbd3101b0ff`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.12
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

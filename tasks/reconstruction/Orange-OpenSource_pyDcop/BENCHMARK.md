@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** Orange-OpenSource/pyDcop
 **Commit:** `a51cc3f7d8ef9ee1f863beeca4ad60490862d2ed`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** BSD-3-Clause
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

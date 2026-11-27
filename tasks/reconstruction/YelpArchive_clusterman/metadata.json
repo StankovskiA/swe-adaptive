@@ -6,9 +6,9 @@
  "repo": "YelpArchive/clusterman",
  "repo_url": "",
  "commit": "55d0831d80d809b1b1d1a9120712fa6c076cac50",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.7",
   "resolution": "manifest_pins"
  },
  "to_env": {

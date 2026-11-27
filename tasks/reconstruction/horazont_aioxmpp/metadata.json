@@ -6,9 +6,9 @@
  "repo": "horazont/aioxmpp",
  "repo_url": "",
  "commit": "c17303c1df82ef0940e60fc2f5fffbf613d6a542",
- "license": "",
+ "license": "GPL-3.0",
  "from_env": {
-  "python": "",
+  "python": "3.12",
   "resolution": "manifest_pins"
  },
  "to_env": {

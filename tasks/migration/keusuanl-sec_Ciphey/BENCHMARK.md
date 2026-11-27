@@ -3,8 +3,8 @@
 **Task:** migration
 **Repository:** keusuanl-sec/Ciphey
 **Commit:** `a131f6ea97e9f2618e55593c009d9bc01c1e3bd8`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.9
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)
 

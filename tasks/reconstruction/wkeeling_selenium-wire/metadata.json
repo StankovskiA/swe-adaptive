@@ -6,9 +6,9 @@
  "repo": "wkeeling/selenium-wire",
  "repo_url": "",
  "commit": "da1b675fe2cc6dae2e3bb959c1ce95eb1c41830b",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.12",
   "resolution": "manifest_pins"
  },
  "to_env": {

@@ -6,7 +6,7 @@
  "repo": "uvacw/osd2f",
  "repo_url": "https://github.com/uvacw/osd2f",
  "commit": "90fc2882bb386a9d00fd4dfc802aeaabb6371148",
- "license": "",
+ "license": "GPL-3.0",
  "from_env": {
   "python": "3.9",
   "resolution": "manifest_pins"

@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** tudorelu/pyjuque
 **Commit:** `100fb4fdbdac7d0e9ce9284de877714595a8b119`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.9
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/tiangolo/typer-cli
 **Commit:** `36a49a4ec532bc3d6ad138aa46d7e6ac8c092940`
-**Licence:** 
+**Licence:** MIT
 **Baseline:** Python 3.9
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

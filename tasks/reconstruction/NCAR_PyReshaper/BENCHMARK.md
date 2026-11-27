@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** NCAR/PyReshaper
 **Commit:** `913bc93a07420dadd5ce80d345e39cbe288dddf5`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

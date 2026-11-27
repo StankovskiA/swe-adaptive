@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/OpenXbox/xbox-smartglass-core-python
 **Commit:** `96e1e0a45db347f66101c3df5eec3f7cb92d1236`
-**Licence:** 
+**Licence:** MIT
 **Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

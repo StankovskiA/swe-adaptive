@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** vicariousinc/PGMax
 **Commit:** `78a498f619e6294859f765a2b5d79a67ab86e74a`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.10
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** dschep/lambda-decorators
 **Commit:** `29e89c68b6b66a0730d9879d654fd36638d3120e`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

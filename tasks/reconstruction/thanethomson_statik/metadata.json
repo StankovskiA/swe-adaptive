@@ -6,9 +6,9 @@
  "repo": "thanethomson/statik",
  "repo_url": "",
  "commit": "5d30c646b0190fa6ce13c739739a3c2b94e85775",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.7",
   "resolution": "manifest_pins"
  },
  "to_env": {

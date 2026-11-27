@@ -6,7 +6,7 @@
  "repo": "openwisp/django-ipam",
  "repo_url": "https://github.com/openwisp/django-ipam",
  "commit": "4c739f16b52f7ff282201fa1585e7e42284f08e5",
- "license": "",
+ "license": "BSD-3-Clause",
  "from_env": {
   "python": "3.8",
   "resolution": "manifest_pins"

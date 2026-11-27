@@ -3,7 +3,7 @@
 **Task:** reconstruction
 **Repository:** https://github.com/rjagerman/shoelace
 **Commit:** `96480ab16a7bd396b77dac8a323865ac0a192637`
-**Licence:** 
+**Licence:** MIT
 **Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only

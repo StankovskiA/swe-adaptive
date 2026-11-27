@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** https://github.com/metachris/logzero
 **Commit:** `bc19173105561650bfdd0ae22d1bb0d9dcb1be99`
-**Licence:** 
-**Baseline:** Python 3.9
+**Licence:** MIT
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

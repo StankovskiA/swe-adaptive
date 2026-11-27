@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** YelpArchive/clusterman
 **Commit:** `55d0831d80d809b1b1d1a9120712fa6c076cac50`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

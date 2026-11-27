@@ -6,9 +6,9 @@
  "repo": "blockworks-foundation/mango-explorer",
  "repo_url": "",
  "commit": "38deab45e2ae96dc68926973957cb0fb6ea643e5",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.10",
   "resolution": "manifest_pins"
  },
  "to_env": {

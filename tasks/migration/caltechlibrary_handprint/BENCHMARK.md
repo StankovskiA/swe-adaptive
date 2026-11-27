@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/caltechlibrary/handprint
 **Commit:** `1b84db7eeb40dfaa5e4ced9b2cfdb021c1a1ba68`
-**Licence:** 
+**Licence:** BSD-3-Clause
 **Baseline:** Python 3.10
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

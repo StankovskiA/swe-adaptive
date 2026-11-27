@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** SpikeInterface/spikeextractors
 **Commit:** `d24335cc2fa6e407469b790dc8fea2fdadb2b2a3`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

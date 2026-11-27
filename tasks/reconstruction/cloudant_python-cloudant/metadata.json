@@ -6,9 +6,9 @@
  "repo": "cloudant/python-cloudant",
  "repo_url": "",
  "commit": "1fb0bb577e8fba6dbf95919d1e5f6326057e0b01",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.7",
   "resolution": "manifest_pins"
  },
  "to_env": {

@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** amazon-archives/aws-serverlessrepo-python
 **Commit:** `b08cb944d93519e05087fa51993a778623b69ec0`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.9
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

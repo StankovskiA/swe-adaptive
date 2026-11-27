@@ -6,9 +6,9 @@
  "repo": "NimbleBoxAI/ChainFury",
  "repo_url": "",
  "commit": "866bfb03bba723c4f885a5e59ff08a739c5461c3",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

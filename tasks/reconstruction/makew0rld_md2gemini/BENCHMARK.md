@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** makew0rld/md2gemini
 **Commit:** `eaa6634d5c0e7c8911e669376eecbadb38124476`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** LGPL
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

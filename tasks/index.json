@@ -5,8 +5,31 @@
  "counts": {
   "migration": 33,
   "reconstruction": 76,
-  "total": 109
+  "ready": 109,
+  "pending": 8,
+  "excluded": 8,
+  "total": 117
  },
+ "pending": [
+  "blue-oil_blueoil",
+  "dstl_YAWNING-TITAN",
+  "iterative_mlem",
+  "microsoft_mysqltoolsservice",
+  "multimeric_PandasSchema",
+  "python-consul_python-consul",
+  "snok_drf-openapi-tester",
+  "socialpoint-labs_sqlbucket"
+ ],
+ "excluded_already_pass_315": [
+  "interdotlink_ripe-updater",
+  "jordaneremieff_djantic",
+  "litl_backoff",
+  "lwinterface_panini",
+  "natelandau_obsidian-metadata",
+  "python-acoustics_python-acoustics",
+  "sassoftware_epdb",
+  "SebRut_pygrocy"
+ ],
  "tasks": [
   {
    "instance_id": "achimoraites_Python-Image-Converter",
@@ -16,9 +39,9 @@
    "repo": "achimoraites/Python-Image-Converter",
    "repo_url": "https://github.com/achimoraites/Python-Image-Converter",
    "commit": "745e51d24abb13adcda9cc5b63d1c50f1c307308",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "3.10",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -44,7 +67,7 @@
    "repo": "Autodesk/aomi",
    "repo_url": "https://github.com/Autodesk/aomi",
    "commit": "84da2dfb0424837adf9c4ddc1aa352e942bb7a4a",
-   "license": "",
+   "license": "MIT",
    "from_env": {
     "python": "3.8",
     "resolution": "manifest_pins"
@@ -72,7 +95,7 @@
    "repo": "babylonhealth/hmrb",
    "repo_url": "https://github.com/babylonhealth/hmrb",
    "commit": "a8c5903ac0265e50ca3c4f626f1f7ef78cf07803",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
     "python": "3.8",
     "resolution": "manifest_pins"
@@ -100,7 +123,7 @@
    "repo": "caltechlibrary/handprint",
    "repo_url": "https://github.com/caltechlibrary/handprint",
    "commit": "1b84db7eeb40dfaa5e4ced9b2cfdb021c1a1ba68",
-   "license": "",
+   "license": "BSD-3-Clause",
    "from_env": {
     "python": "3.10",
     "resolution": "manifest_pins"
@@ -128,9 +151,9 @@
    "repo": "comtravo/ctparse",
    "repo_url": "https://github.com/comtravo/ctparse",
    "commit": "6e7817565829a2875f839f7392f1b896376c2e24",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "3.10",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -156,7 +179,7 @@
    "repo": "coreofscience/python-wostools",
    "repo_url": "https://github.com/coreofscience/python-wostools",
    "commit": "ab38b6dd0c4bc742c9082d5e297ed7e3b53f6c12",
-   "license": "",
+   "license": "MIT",
    "from_env": {
     "python": "3.7",
     "resolution": "manifest_pins"
@@ -184,9 +207,9 @@
    "repo": "dhruvmanila/remove-print-statements",
    "repo_url": "https://github.com/dhruvmanila/remove-print-statements",
    "commit": "f6a1e2c32e0c63ca939146b942666ba939c237ce",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "3.10",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -212,7 +235,7 @@
    "repo": "dimaqq/awaitwhat",
    "repo_url": "https://github.com/dimaqq/awaitwhat",
    "commit": "66f6f1ca8a124391c8f43efa87e5bd8df6ba7091",
-   "license": "",
+   "license": "MIT",
    "from_env": {
     "python": "3.9",
     "resolution": "manifest_pins"
@@ -240,7 +263,7 @@
    "repo": "eabglobal/juniper",
    "repo_url": "https://github.com/eabglobal/juniper",
    "commit": "ea79195591ba7e919c2994f8d346d0646a22cf61",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
     "python": "3.8",
     "resolution": "manifest_pins"
@@ -268,9 +291,9 @@
    "repo": "engnadeau/pybotics",
    "repo_url": "https://github.com/engnadeau/pybotics",
    "commit": "ab8e188a387447f9ce47aedcfacad487f4d0135a",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "3.10",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -296,7 +319,7 @@
    "repo": "FeatureBaseDB/python-pilosa",
    "repo_url": "https://github.com/FeatureBaseDB/python-pilosa",
    "commit": "ce8945174dd96ad9427d6bf6db9d8b8b3750007c",
-   "license": "",
+   "license": "BSD-3-Clause",
    "from_env": {
     "python": "3.7",
     "resolution": "manifest_pins"
@@ -324,7 +347,7 @@
    "repo": "google/pinject",
    "repo_url": "https://github.com/google/pinject",
    "commit": "93b7e7a0ef1cf61ae7e267b0ff269024352d0f07",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
     "python": "3.8",
     "resolution": "manifest_pins"
@@ -352,7 +375,7 @@
    "repo": "Gsllchb/Handright",
    "repo_url": "https://github.com/Gsllchb/Handright",
    "commit": "7a52cb0ee8f3d333ab754dd94c0f2d8c3e364b75",
-   "license": "",
+   "license": "BSD-3-Clause",
    "from_env": {
     "python": "3.8",
     "resolution": "manifest_pins"
@@ -380,7 +403,7 @@
    "repo": "hyperledger-aries/aries-acapy-plugin-toolbox",
    "repo_url": "https://github.com/hyperledger-aries/aries-acapy-plugin-toolbox",
    "commit": "9da91c7fbee8dd30aa5807adff984f9b4236174f",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
     "python": "3.7",
     "resolution": "manifest_pins"
@@ -408,7 +431,7 @@
    "repo": "JetBrains/projector-installer",
    "repo_url": "https://github.com/JetBrains/projector-installer",
    "commit": "9d926fd75c5463585b900fa505f6b8e243331f46",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
     "python": "3.8",
     "resolution": "manifest_pins"
@@ -436,7 +459,7 @@
    "repo": "jspahrsummers/adt",
    "repo_url": "https://github.com/jspahrsummers/adt",
    "commit": "32542dac040639c5323ebcb2b7c34560564b0757",
-   "license": "",
+   "license": "MIT",
    "from_env": {
     "python": "3.9",
     "resolution": "manifest_pins"
@@ -464,9 +487,9 @@
    "repo": "keusuanl-sec/Ciphey",
    "repo_url": "",
    "commit": "a131f6ea97e9f2618e55593c009d9bc01c1e3bd8",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.9",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -493,7 +516,7 @@
    "repo": "MaibornWolff/dcos-deploy",
    "repo_url": "https://github.com/MaibornWolff/dcos-deploy",
    "commit": "8a512644673abb6781ceae7c895b6bcbbce1ac15",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
     "python": "3.8",
     "resolution": "manifest_pins"
@@ -521,7 +544,7 @@
    "repo": "MantisAI/hugie",
    "repo_url": "https://github.com/MantisAI/hugie",
    "commit": "41d36c93c8b9ea74a1b93883fefd5812e7535bca",
-   "license": "",
+   "license": "MIT",
    "from_env": {
     "python": "3.9",
     "resolution": "manifest_pins"
@@ -549,7 +572,7 @@
    "repo": "markhoerth/dremio_client",
    "repo_url": "https://github.com/markhoerth/dremio_client",
    "commit": "10e9b22f2cade17d25671b615a04b1c13752593f",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
     "python": "3.8",
     "resolution": "manifest_pins"
@@ -578,7 +601,7 @@
    "repo": "mbroton/chatgpt-api",
    "repo_url": "https://github.com/mbroton/chatgpt-api",
    "commit": "4f241e82d567b0d0b973e085d8ce2799e9a681f8",
-   "license": "",
+   "license": "MIT",
    "from_env": {
     "python": "3.7",
     "resolution": "manifest_pins"
@@ -606,7 +629,7 @@
    "repo": "OpenXbox/xbox-smartglass-core-python",
    "repo_url": "https://github.com/OpenXbox/xbox-smartglass-core-python",
    "commit": "96e1e0a45db347f66101c3df5eec3f7cb92d1236",
-   "license": "",
+   "license": "MIT",
    "from_env": {
     "python": "3.7",
     "resolution": "manifest_pins"
@@ -634,9 +657,9 @@
    "repo": "platers/unitunes",
    "repo_url": "https://github.com/platers/unitunes",
    "commit": "c51139a96f1b7836c6bbcab5a4190b3b342da38c",
-   "license": "",
+   "license": "GPL-3.0",
    "from_env": {
-    "python": "3.10",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -662,7 +685,7 @@
    "repo": "seandstewart/typical",
    "repo_url": "https://github.com/seandstewart/typical",
    "commit": "25873c57a2ae05c825b57fface21d05305480d85",
-   "license": "",
+   "license": "MIT",
    "from_env": {
     "python": "3.10",
     "resolution": "manifest_pins"
@@ -690,7 +713,7 @@
    "repo": "spotify/cassandra-medusa",
    "repo_url": "https://github.com/spotify/cassandra-medusa",
    "commit": "d286ec420bde09f05d4f0c14b2968ff482067604",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
     "python": "3.8",
     "resolution": "manifest_pins"
@@ -718,7 +741,7 @@
    "repo": "staticdev/irpf-cei",
    "repo_url": "https://github.com/staticdev/irpf-cei",
    "commit": "e2f3f793b2866f743207321eb73cc6f3a0a652a0",
-   "license": "",
+   "license": "MIT",
    "from_env": {
     "python": "3.8",
     "resolution": "manifest_pins"
@@ -746,7 +769,7 @@
    "repo": "subdownloader/subdownloader",
    "repo_url": "https://github.com/subdownloader/subdownloader",
    "commit": "a1b5f7827ebbcad8581377a1f0c263966ec859f3",
-   "license": "",
+   "license": "GPL-3.0",
    "from_env": {
     "python": "3.7",
     "resolution": "manifest_pins"
@@ -774,7 +797,7 @@
    "repo": "swimlane/pyews",
    "repo_url": "https://github.com/swimlane/pyews",
    "commit": "3492ee4e8db4d61cd949c551752276902c053d7f",
-   "license": "",
+   "license": "MIT",
    "from_env": {
     "python": "3.10",
     "resolution": "manifest_pins"
@@ -802,7 +825,7 @@
    "repo": "thiagokokada/i3pyblocks",
    "repo_url": "https://github.com/thiagokokada/i3pyblocks",
    "commit": "f91c3972c015dbe59aff1495c8ad1dafa51b79a3",
-   "license": "",
+   "license": "MIT",
    "from_env": {
     "python": "3.9",
     "resolution": "manifest_pins"
@@ -830,9 +853,9 @@
    "repo": "thomasgermain/pymultiMATIC",
    "repo_url": "https://github.com/thomasgermain/pymultiMATIC",
    "commit": "b9afe9dbc8d0e22ee2b48952ea52975ac79b6d12",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "3.10",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -858,7 +881,7 @@
    "repo": "tiangolo/typer-cli",
    "repo_url": "https://github.com/tiangolo/typer-cli",
    "commit": "36a49a4ec532bc3d6ad138aa46d7e6ac8c092940",
-   "license": "",
+   "license": "MIT",
    "from_env": {
     "python": "3.9",
     "resolution": "manifest_pins"
@@ -886,7 +909,7 @@
    "repo": "treethought/flask-assistant",
    "repo_url": "https://github.com/treethought/flask-assistant",
    "commit": "0cb4f20ca60f04e57b36d6eb127b10b403772c78",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
     "python": "3.9",
     "resolution": "manifest_pins"
@@ -914,7 +937,7 @@
    "repo": "uvacw/osd2f",
    "repo_url": "https://github.com/uvacw/osd2f",
    "commit": "90fc2882bb386a9d00fd4dfc802aeaabb6371148",
-   "license": "",
+   "license": "GPL-3.0",
    "from_env": {
     "python": "3.9",
     "resolution": "manifest_pins"
@@ -942,9 +965,9 @@
    "repo": "aesara-devs/aemcmc",
    "repo_url": "",
    "commit": "549406fa090d3e5613e6ed615c7f3902fd444e4e",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -970,9 +993,9 @@
    "repo": "aesara-devs/aeppl",
    "repo_url": "",
    "commit": "e50360c4501b5757e46f60ecc6620806b11b4f9c",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -999,9 +1022,9 @@
    "repo": "alan-turing-institute/CROP",
    "repo_url": "",
    "commit": "649fdc62e61568d1ee7f9b0d931077288993c0ab",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.10",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1027,9 +1050,9 @@
    "repo": "alisaifee/jira-cli",
    "repo_url": "",
    "commit": "1287f860f58a58d4aec69f8b02c55545258d9f25",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.7",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1056,9 +1079,9 @@
    "repo": "amazon-archives/aws-serverlessrepo-python",
    "repo_url": "",
    "commit": "b08cb944d93519e05087fa51993a778623b69ec0",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.9",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1085,7 +1108,7 @@
    "repo": "arjunaskykok/mamba",
    "repo_url": "https://github.com/arjunaskykok/mamba",
    "commit": "830bc3784d47d01d04be77d68ec594fec9aa4aa6",
-   "license": "",
+   "license": "LGPL",
    "from_env": {
     "python": "3.9",
     "resolution": "manifest_pins"
@@ -1114,9 +1137,9 @@
    "repo": "blockworks-foundation/mango-explorer",
    "repo_url": "",
    "commit": "38deab45e2ae96dc68926973957cb0fb6ea643e5",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.10",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1142,9 +1165,9 @@
    "repo": "cloudant/python-cloudant",
    "repo_url": "",
    "commit": "1fb0bb577e8fba6dbf95919d1e5f6326057e0b01",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.7",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1170,9 +1193,9 @@
    "repo": "COALAIP/pycoalaip",
    "repo_url": "",
    "commit": "cecc8f6ff4733f0525fafcee63647753e832f0be",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1198,9 +1221,9 @@
    "repo": "criteo/biggraphite",
    "repo_url": "",
    "commit": "1f647ada6b3f2b2f3fb4e59d326f73a2c891fc30",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.7",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1226,9 +1249,9 @@
    "repo": "cuducos/calculadora-do-cidadao",
    "repo_url": "",
    "commit": "dbd15353c1b45159fbf9c80b10e58736e69a1b01",
-   "license": "",
+   "license": "GPL-3.0",
    "from_env": {
-    "python": "",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1254,9 +1277,9 @@
    "repo": "danielgafni/dagster-polars",
    "repo_url": "",
    "commit": "535596e85038db9138a621c54ce2147189c49072",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1282,9 +1305,9 @@
    "repo": "DarkCat09/python-aternos",
    "repo_url": "https://github.com/DarkCat09/python-aternos",
    "commit": "04ba96108e723b2ef2229255d3be9ea99af1a412",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1311,9 +1334,9 @@
    "repo": "datafold/sqeleton",
    "repo_url": "",
    "commit": "4fc9d366a7b8399ba50d55e419a203f5cc5f27ef",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.7",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1339,9 +1362,9 @@
    "repo": "datamole-ai/edvart",
    "repo_url": "",
    "commit": "5733bf36868806cf2c09dd5ae6a98cbd3101b0ff",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1367,7 +1390,7 @@
    "repo": "datarobot/batch-scoring",
    "repo_url": "https://github.com/datarobot/batch-scoring",
    "commit": "37cc850036223adfd120b01c153b049bcbb2171c",
-   "license": "",
+   "license": "BSD-3-Clause",
    "from_env": {
     "python": "3.7",
     "resolution": "manifest_pins"
@@ -1395,9 +1418,9 @@
    "repo": "dephell/dephell",
    "repo_url": "https://github.com/dephell/dephell",
    "commit": "de96f01fcfd8dd620b049369a8ec30dde566c5de",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "3.10",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1423,9 +1446,9 @@
    "repo": "Detrous/darksky",
    "repo_url": "https://github.com/Detrous/darksky",
    "commit": "70c918e45e559aaed3ba1132c873825bed27a792",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "3.10",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1451,7 +1474,7 @@
    "repo": "diogobaeder/pycket",
    "repo_url": "https://github.com/diogobaeder/pycket",
    "commit": "7c8ff4f8b788f4c51ca7a462f7fb41fe1845b080",
-   "license": "",
+   "license": "BSD-3-Clause",
    "from_env": {
     "python": "3.8",
     "resolution": "manifest_pins"
@@ -1479,7 +1502,7 @@
    "repo": "douban/dpark",
    "repo_url": "https://github.com/douban/dpark",
    "commit": "02343b8a4f957711f6deda8ce80642878e28f1e3",
-   "license": "",
+   "license": "BSD-3-Clause",
    "from_env": {
     "python": "3.7",
     "resolution": "manifest_pins"
@@ -1508,9 +1531,9 @@
    "repo": "dschep/lambda-decorators",
    "repo_url": "",
    "commit": "29e89c68b6b66a0730d9879d654fd36638d3120e",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1536,9 +1559,9 @@
    "repo": "dungdm93/sqlalchemy-trino",
    "repo_url": "",
    "commit": "b96e43c7745bb56e73e779e7b84c4456ac7047d9",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1564,9 +1587,9 @@
    "repo": "encode/databases",
    "repo_url": "",
    "commit": "ae3fb16f40201d9ed0ed31bea31a289127169568",
-   "license": "",
+   "license": "BSD-3-Clause",
    "from_env": {
-    "python": "",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1592,7 +1615,7 @@
    "repo": "erik/alexandra",
    "repo_url": "https://github.com/erik/alexandra",
    "commit": "54d5c0b617c4f7dbd26e06128655fa05f850ac1c",
-   "license": "",
+   "license": "ISC",
    "from_env": {
     "python": "3.7",
     "resolution": "manifest_pins"
@@ -1620,9 +1643,9 @@
    "repo": "facebookresearch/higher",
    "repo_url": "",
    "commit": "15a247ac06cac0d22601322677daff0dcfff062e",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.7",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1648,9 +1671,9 @@
    "repo": "facebookresearch/mega",
    "repo_url": "",
    "commit": "aeaa4b44592cd1d60a9a34554e359eda2a62b03b",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1677,9 +1700,9 @@
    "repo": "fcakyon/pywhisper",
    "repo_url": "",
    "commit": "eff71e539198f44a36edb309d5b80fae0fe8ebc9",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1705,9 +1728,9 @@
    "repo": "FederalLab/OpenFed",
    "repo_url": "",
    "commit": "d8ae0799da9fdb3449fe1fcd7ed22d88bebe0e5e",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1734,9 +1757,9 @@
    "repo": "femueller/python-n26",
    "repo_url": "",
    "commit": "b988aa021f89fa2d37764e3f01bd7e9980d4834d",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1762,9 +1785,9 @@
    "repo": "gak/pycallgraph",
    "repo_url": "",
    "commit": "0fc5e7aef839d92d525e481e547402dcc0b296d5",
-   "license": "",
+   "license": "GPL-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1790,9 +1813,9 @@
    "repo": "gmr/tredis",
    "repo_url": "https://github.com/gmr/tredis",
    "commit": "2e91c6a58a35460be0525c51ac6a98fde3b506ad",
-   "license": "",
+   "license": "BSD-3-Clause",
    "from_env": {
-    "python": "3.7",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1818,9 +1841,9 @@
    "repo": "horazont/aioxmpp",
    "repo_url": "",
    "commit": "c17303c1df82ef0940e60fc2f5fffbf613d6a542",
-   "license": "",
+   "license": "GPL-3.0",
    "from_env": {
-    "python": "",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1846,7 +1869,7 @@
    "repo": "IBM/spacetech-kubesat",
    "repo_url": "https://github.com/IBM/spacetech-kubesat",
    "commit": "e64372cc4cf71d9db7fe2395ba60d93722fccff6",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
     "python": "3.8",
     "resolution": "manifest_pins"
@@ -1874,9 +1897,9 @@
    "repo": "icon-project/loopchain",
    "repo_url": "",
    "commit": "41b940e762f8abbffcfdea0da3317c64e6b78ced",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.7",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1902,9 +1925,9 @@
    "repo": "InseeFrLab/torch-fastText",
    "repo_url": "",
    "commit": "7c4c827eaa0aacf2c43c951e5d35a52fd3ed2c0d",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1930,9 +1953,9 @@
    "repo": "iotaledger-archive/iota.py",
    "repo_url": "",
    "commit": "f596c1ac0d9bcbceda1cf6109cd921943a6599b3",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.10",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1958,9 +1981,9 @@
    "repo": "istresearch/traptor",
    "repo_url": "",
    "commit": "1dbc9faa7b98bc3ef3cd5a21acb7d8ab7b75652e",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -1986,9 +2009,9 @@
    "repo": "jdowner/gist",
    "repo_url": "",
    "commit": "b967010044f89b366cc7f2ebe981d81d6a3a0c1a",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.9",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2003,7 +2026,7 @@
    "failure_modes": [
     "c_extension"
    ],
-   "problem": "except ValueError:",
+   "problem": "Python 3.15 installation fails; the baseline suite also fails at the recorded interpreter. See NOTES.md for the captured output.",
    "baseline": "64 passed**, 0 failed"
   },
   {
@@ -2014,9 +2037,9 @@
    "repo": "jkwill87/stonky",
    "repo_url": "",
    "commit": "ec757097b1079b939f26b878ce48447fefcb7f53",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2042,9 +2065,9 @@
    "repo": "koaning/whatlies",
    "repo_url": "",
    "commit": "b7672db9661bf68e9c46b5f06745e051a4f30c3c",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2070,9 +2093,9 @@
    "repo": "LuminosoInsight/exquisite-corpus",
    "repo_url": "",
    "commit": "3a6201583f40e4f29edb1d913eeb35f164511d78",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2098,9 +2121,9 @@
    "repo": "lyz-code/pydo",
    "repo_url": "",
    "commit": "d974eafe8db4adb6dbb1e47d273b7cbbd24dbd7b",
-   "license": "",
+   "license": "GPL-3.0",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2126,9 +2149,9 @@
    "repo": "makew0rld/md2gemini",
    "repo_url": "",
    "commit": "eaa6634d5c0e7c8911e669376eecbadb38124476",
-   "license": "",
+   "license": "LGPL",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2154,9 +2177,9 @@
    "repo": "metachris/logzero",
    "repo_url": "https://github.com/metachris/logzero",
    "commit": "bc19173105561650bfdd0ae22d1bb0d9dcb1be99",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "3.9",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2182,9 +2205,9 @@
    "repo": "microsoft/AdaMix",
    "repo_url": "",
    "commit": "d361e9d6a24cb44d6d6169337128a0cf6feb6e1d",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.9",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2211,9 +2234,9 @@
    "repo": "mopidy/mopidy-gmusic",
    "repo_url": "https://github.com/mopidy/mopidy-gmusic",
    "commit": "7d3df06e0d3be21a8581e26c2144c44db62084dd",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "3.10",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2239,9 +2262,9 @@
    "repo": "moshi4/GBKviz",
    "repo_url": "",
    "commit": "c6ca1b99c27dc4966a45536d462aa98a514ea70c",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2267,9 +2290,9 @@
    "repo": "NCAR/PyReshaper",
    "repo_url": "",
    "commit": "913bc93a07420dadd5ce80d345e39cbe288dddf5",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2295,9 +2318,9 @@
    "repo": "NimbleBoxAI/ChainFury",
    "repo_url": "",
    "commit": "866bfb03bba723c4f885a5e59ff08a739c5461c3",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2323,9 +2346,9 @@
    "repo": "nums-project/nums",
    "repo_url": "",
    "commit": "f22b157c98c90e2794b7ff53917668d6db4dd448",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2351,9 +2374,9 @@
    "repo": "openedx-unsupported/bok-choy",
    "repo_url": "",
    "commit": "8de7fd12ae290dce1b2638b4b470e80a90a88499",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2380,9 +2403,9 @@
    "repo": "openedx-unsupported/xblock-utils",
    "repo_url": "",
    "commit": "7a88cb9b5cc56ff6b23f6ffcb320667b1ea27e92",
-   "license": "",
+   "license": "GPL-3.0",
    "from_env": {
-    "python": "",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2408,9 +2431,9 @@
    "repo": "openredact/nerwhal",
    "repo_url": "",
    "commit": "7e3f297eca0928ecfcc189496081dd78cec0ac07",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2436,7 +2459,7 @@
    "repo": "openwisp/django-ipam",
    "repo_url": "https://github.com/openwisp/django-ipam",
    "commit": "4c739f16b52f7ff282201fa1585e7e42284f08e5",
-   "license": "",
+   "license": "BSD-3-Clause",
    "from_env": {
     "python": "3.8",
     "resolution": "manifest_pins"
@@ -2464,7 +2487,7 @@
    "repo": "openwisp/django-netjsongraph",
    "repo_url": "https://github.com/openwisp/django-netjsongraph",
    "commit": "1f6f5a90dd82892d301c29e5bdcc05bcce4ffbcd",
-   "license": "",
+   "license": "MIT",
    "from_env": {
     "python": "3.7",
     "resolution": "manifest_pins"
@@ -2492,9 +2515,9 @@
    "repo": "Orange-OpenSource/pyDcop",
    "repo_url": "",
    "commit": "a51cc3f7d8ef9ee1f863beeca4ad60490862d2ed",
-   "license": "",
+   "license": "BSD-3-Clause",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2520,9 +2543,9 @@
    "repo": "poliastro/poliastro",
    "repo_url": "",
    "commit": "21fd7719e89a7d22b4eac63141a60a7f1b01768c",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2548,9 +2571,9 @@
    "repo": "Protean-Labs/subgrounds",
    "repo_url": "",
    "commit": "d22cfd74ccb10b54352544d82febd9bdbce289c4",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2577,9 +2600,9 @@
    "repo": "rhasspy/gruut",
    "repo_url": "",
    "commit": "a2187f9dfe472e4aafffcf043bd1a220c057ee9d",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2605,9 +2628,9 @@
    "repo": "rhasspy/gruut-ipa",
    "repo_url": "",
    "commit": "ec9ae6ce7cca0103d9a563fcde3352f805a8e27e",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2633,7 +2656,7 @@
    "repo": "rjagerman/shoelace",
    "repo_url": "https://github.com/rjagerman/shoelace",
    "commit": "96480ab16a7bd396b77dac8a323865ac0a192637",
-   "license": "",
+   "license": "MIT",
    "from_env": {
     "python": "3.8",
     "resolution": "manifest_pins"
@@ -2661,9 +2684,9 @@
    "repo": "roniemartinez/dude",
    "repo_url": "",
    "commit": "85a5fddbe0b55df9e6d6d2376094b46e3fea54f4",
-   "license": "",
+   "license": "GPL-3.0",
    "from_env": {
-    "python": "",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2690,9 +2713,9 @@
    "repo": "SpikeInterface/spikeextractors",
    "repo_url": "",
    "commit": "d24335cc2fa6e407469b790dc8fea2fdadb2b2a3",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.11",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2718,9 +2741,9 @@
    "repo": "target/matrixprofile-ts",
    "repo_url": "",
    "commit": "6a6f62b72d351f958118a127e81b20469f13b0e7",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2746,9 +2769,9 @@
    "repo": "thanethomson/statik",
    "repo_url": "",
    "commit": "5d30c646b0190fa6ce13c739739a3c2b94e85775",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.7",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2774,9 +2797,9 @@
    "repo": "thriftrw/thriftrw-python",
    "repo_url": "",
    "commit": "7afc446a3f474912e79bd1679b6440640c8d4dcf",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.7",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2802,9 +2825,9 @@
    "repo": "tox-dev/tox-travis",
    "repo_url": "",
    "commit": "fd98366ef28b44e2001f4b491573290f1908be91",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.8",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2830,7 +2853,7 @@
    "repo": "transferwise/pipelinewise-tap-postgres",
    "repo_url": "https://github.com/transferwise/pipelinewise-tap-postgres",
    "commit": "fa3b75bfb1add98f7c7905e6bcff9ac0b4f779a1",
-   "license": "",
+   "license": "GPL-3.0",
    "from_env": {
     "python": "3.9",
     "resolution": "manifest_pins"
@@ -2858,9 +2881,9 @@
    "repo": "tudorelu/pyjuque",
    "repo_url": "",
    "commit": "100fb4fdbdac7d0e9ce9284de877714595a8b119",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.9",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2886,9 +2909,9 @@
    "repo": "verilab/veripress",
    "repo_url": "",
    "commit": "5cb555c037904855e0c9a94fce0eaf867c2e4639",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.9",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2914,9 +2937,9 @@
    "repo": "vicariousinc/PGMax",
    "repo_url": "",
    "commit": "78a498f619e6294859f765a2b5d79a67ab86e74a",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.10",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2942,9 +2965,9 @@
    "repo": "what-studio/profiling",
    "repo_url": "",
    "commit": "824ae554b35909ecbb8aead8853429573e70aeee",
-   "license": "",
+   "license": "BSD-3-Clause",
    "from_env": {
-    "python": "",
+    "python": "3.10",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -2971,9 +2994,9 @@
    "repo": "wkeeling/selenium-wire",
    "repo_url": "",
    "commit": "da1b675fe2cc6dae2e3bb959c1ce95eb1c41830b",
-   "license": "",
+   "license": "MIT",
    "from_env": {
-    "python": "",
+    "python": "3.12",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -3000,9 +3023,9 @@
    "repo": "YelpArchive/clusterman",
    "repo_url": "",
    "commit": "55d0831d80d809b1b1d1a9120712fa6c076cac50",
-   "license": "",
+   "license": "Apache-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.7",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -3028,9 +3051,9 @@
    "repo": "YelpArchive/send_nsca",
    "repo_url": "",
    "commit": "8ad96b069c2bc200ca38dcc6fad0c7a8b3e47475",
-   "license": "",
+   "license": "GPL-2.0",
    "from_env": {
-    "python": "",
+    "python": "3.7",
     "resolution": "manifest_pins"
    },
    "to_env": {
@@ -3056,9 +3079,9 @@
    "repo": "zmievsa/autograder",
    "repo_url": "",
    "commit": "5936028ec5012f6c760eb45d3da2e46d695c5179",
-   "license": "",
+   "license": "GPL-3.0",
    "from_env": {
-    "python": "",
+    "python": "3.10",
     "resolution": "manifest_pins"
    },
    "to_env": {

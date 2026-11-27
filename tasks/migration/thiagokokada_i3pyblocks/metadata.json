@@ -6,7 +6,7 @@
  "repo": "thiagokokada/i3pyblocks",
  "repo_url": "https://github.com/thiagokokada/i3pyblocks",
  "commit": "f91c3972c015dbe59aff1495c8ad1dafa51b79a3",
- "license": "",
+ "license": "MIT",
  "from_env": {
   "python": "3.9",
   "resolution": "manifest_pins"

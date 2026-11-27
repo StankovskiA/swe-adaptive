@@ -6,7 +6,7 @@
  "repo": "Autodesk/aomi",
  "repo_url": "https://github.com/Autodesk/aomi",
  "commit": "84da2dfb0424837adf9c4ddc1aa352e942bb7a4a",
- "license": "",
+ "license": "MIT",
  "from_env": {
   "python": "3.8",
   "resolution": "manifest_pins"

@@ -6,5 +6,8 @@
  "failure_modes": [
   "setuptools_legacy",
   "dependency_api"
- ]
+ ],
+ "from_env": {
+  "python": "3.10"
+ }
 }

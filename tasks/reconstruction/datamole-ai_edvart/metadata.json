@@ -6,9 +6,9 @@
  "repo": "datamole-ai/edvart",
  "repo_url": "",
  "commit": "5733bf36868806cf2c09dd5ae6a98cbd3101b0ff",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.12",
   "resolution": "manifest_pins"
  },
  "to_env": {

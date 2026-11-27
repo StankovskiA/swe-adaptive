@@ -6,9 +6,9 @@
  "repo": "thomasgermain/pymultiMATIC",
  "repo_url": "https://github.com/thomasgermain/pymultiMATIC",
  "commit": "b9afe9dbc8d0e22ee2b48952ea52975ac79b6d12",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "3.10",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

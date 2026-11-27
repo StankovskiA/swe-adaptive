@@ -6,7 +6,7 @@
  "repo": "IBM/spacetech-kubesat",
  "repo_url": "https://github.com/IBM/spacetech-kubesat",
  "commit": "e64372cc4cf71d9db7fe2395ba60d93722fccff6",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
   "python": "3.8",
   "resolution": "manifest_pins"

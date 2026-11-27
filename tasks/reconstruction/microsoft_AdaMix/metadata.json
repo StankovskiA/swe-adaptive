@@ -6,9 +6,9 @@
  "repo": "microsoft/AdaMix",
  "repo_url": "",
  "commit": "d361e9d6a24cb44d6d6169337128a0cf6feb6e1d",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.9",
   "resolution": "manifest_pins"
  },
  "to_env": {

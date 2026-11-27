@@ -6,9 +6,9 @@
  "repo": "makew0rld/md2gemini",
  "repo_url": "",
  "commit": "eaa6634d5c0e7c8911e669376eecbadb38124476",
- "license": "",
+ "license": "LGPL",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

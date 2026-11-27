@@ -6,9 +6,9 @@
  "repo": "Detrous/darksky",
  "repo_url": "https://github.com/Detrous/darksky",
  "commit": "70c918e45e559aaed3ba1132c873825bed27a792",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "3.10",
+  "python": "3.12",
   "resolution": "manifest_pins"
  },
  "to_env": {

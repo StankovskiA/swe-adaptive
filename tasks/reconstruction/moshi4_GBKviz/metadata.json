@@ -6,9 +6,9 @@
  "repo": "moshi4/GBKviz",
  "repo_url": "",
  "commit": "c6ca1b99c27dc4966a45536d462aa98a514ea70c",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.11",
   "resolution": "manifest_pins"
  },
  "to_env": {

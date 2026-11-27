@@ -6,9 +6,9 @@
  "repo": "openedx-unsupported/xblock-utils",
  "repo_url": "",
  "commit": "7a88cb9b5cc56ff6b23f6ffcb320667b1ea27e92",
- "license": "",
+ "license": "GPL-3.0",
  "from_env": {
-  "python": "",
+  "python": "3.12",
   "resolution": "manifest_pins"
  },
  "to_env": {

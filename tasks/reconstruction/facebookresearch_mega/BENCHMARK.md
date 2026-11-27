@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** facebookresearch/mega
 **Commit:** `aeaa4b44592cd1d60a9a34554e359eda2a62b03b`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** MIT
+**Baseline:** Python 3.12
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

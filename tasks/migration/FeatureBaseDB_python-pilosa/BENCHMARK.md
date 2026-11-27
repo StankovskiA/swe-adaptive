@@ -3,7 +3,7 @@
 **Task:** migration
 **Repository:** https://github.com/FeatureBaseDB/python-pilosa
 **Commit:** `ce8945174dd96ad9427d6bf6db9d8b8b3750007c`
-**Licence:** 
+**Licence:** BSD-3-Clause
 **Baseline:** Python 3.7
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)

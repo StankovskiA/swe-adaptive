@@ -3,7 +3,7 @@
 **Task:** reconstruction
 **Repository:** https://github.com/IBM/spacetech-kubesat
 **Commit:** `e64372cc4cf71d9db7fe2395ba60d93722fccff6`
-**Licence:** 
+**Licence:** Apache-2.0
 **Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only

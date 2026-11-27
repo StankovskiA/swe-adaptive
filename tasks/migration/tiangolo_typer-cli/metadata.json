@@ -6,7 +6,7 @@
  "repo": "tiangolo/typer-cli",
  "repo_url": "https://github.com/tiangolo/typer-cli",
  "commit": "36a49a4ec532bc3d6ad138aa46d7e6ac8c092940",
- "license": "",
+ "license": "MIT",
  "from_env": {
   "python": "3.9",
   "resolution": "manifest_pins"

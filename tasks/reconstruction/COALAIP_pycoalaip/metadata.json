@@ -6,9 +6,9 @@
  "repo": "COALAIP/pycoalaip",
  "repo_url": "",
  "commit": "cecc8f6ff4733f0525fafcee63647753e832f0be",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

@@ -6,9 +6,9 @@
  "repo": "lyz-code/pydo",
  "repo_url": "",
  "commit": "d974eafe8db4adb6dbb1e47d273b7cbbd24dbd7b",
- "license": "",
+ "license": "GPL-3.0",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

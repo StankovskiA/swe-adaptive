@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** encode/databases
 **Commit:** `ae3fb16f40201d9ed0ed31bea31a289127169568`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** BSD-3-Clause
+**Baseline:** Python 3.12
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

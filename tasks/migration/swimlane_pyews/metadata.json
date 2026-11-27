@@ -6,7 +6,7 @@
  "repo": "swimlane/pyews",
  "repo_url": "https://github.com/swimlane/pyews",
  "commit": "3492ee4e8db4d61cd949c551752276902c053d7f",
- "license": "",
+ "license": "MIT",
  "from_env": {
   "python": "3.10",
   "resolution": "manifest_pins"

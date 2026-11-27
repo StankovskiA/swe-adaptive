@@ -6,9 +6,9 @@
  "repo": "rhasspy/gruut",
  "repo_url": "",
  "commit": "a2187f9dfe472e4aafffcf043bd1a220c057ee9d",
- "license": "",
+ "license": "MIT",
  "from_env": {
-  "python": "",
+  "python": "3.8",
   "resolution": "manifest_pins"
  },
  "to_env": {

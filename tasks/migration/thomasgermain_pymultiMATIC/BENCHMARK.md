@@ -3,8 +3,8 @@
 **Task:** migration
 **Repository:** https://github.com/thomasgermain/pymultiMATIC
 **Commit:** `b9afe9dbc8d0e22ee2b48952ea52975ac79b6d12`
-**Licence:** 
-**Baseline:** Python 3.10
+**Licence:** MIT
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)
 

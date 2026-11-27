@@ -6,7 +6,7 @@
  "repo": "treethought/flask-assistant",
  "repo_url": "https://github.com/treethought/flask-assistant",
  "commit": "0cb4f20ca60f04e57b36d6eb127b10b403772c78",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
   "python": "3.9",
   "resolution": "manifest_pins"

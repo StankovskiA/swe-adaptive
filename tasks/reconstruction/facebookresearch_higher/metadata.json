@@ -6,9 +6,9 @@
  "repo": "facebookresearch/higher",
  "repo_url": "",
  "commit": "15a247ac06cac0d22601322677daff0dcfff062e",
- "license": "",
+ "license": "Apache-2.0",
  "from_env": {
-  "python": "",
+  "python": "3.7",
   "resolution": "manifest_pins"
  },
  "to_env": {

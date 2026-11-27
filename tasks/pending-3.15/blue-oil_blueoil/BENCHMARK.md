@@ -5,7 +5,7 @@
 **Commit:** `0c9160b524b17482d59ae48a0c11384f1d26dccc`
 **Licence:** 
 **Baseline:** Python 3.8
-**Target:** Python 3.13
+**Target:** Python 3.15 (pending rebuild; current artefacts target 3.13)
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 
 ## Problem

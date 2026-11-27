@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** roniemartinez/dude
 **Commit:** `85a5fddbe0b55df9e6d6d2376094b46e3fea54f4`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** GPL-3.0
+**Baseline:** Python 3.11
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 

@@ -3,7 +3,7 @@
 **Task:** reconstruction
 **Repository:** https://github.com/diogobaeder/pycket
 **Commit:** `7c8ff4f8b788f4c51ca7a462f7fb41fe1845b080`
-**Licence:** 
+**Licence:** BSD-3-Clause
 **Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only

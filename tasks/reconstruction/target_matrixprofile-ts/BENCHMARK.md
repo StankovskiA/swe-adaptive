@@ -3,8 +3,8 @@
 **Task:** reconstruction
 **Repository:** target/matrixprofile-ts
 **Commit:** `6a6f62b72d351f958118a127e81b20469f13b0e7`
-**Licence:** 
-**Baseline:** Python 
+**Licence:** Apache-2.0
+**Baseline:** Python 3.8
 **Target:** Python 3.15
 **Oracle:** R1 strict; R2 permissive; R3 environment-only
 
