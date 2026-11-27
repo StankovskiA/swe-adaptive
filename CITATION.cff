@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+﻿cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "SWE-Adaptive: A Benchmark Dataset for Agentic Adaptive Maintenance of Python Projects"
@@ -10,7 +10,7 @@ license: MIT
 abstract: >
   SWE-Adaptive is a repository-level benchmark for adaptive maintenance of
   Python projects. Given an archived project, the task is to restore it under
-  Python 3.15, the current latest bugfix release. The release contains 109 ready
+  Python 3.15, the current latest bugfix release. The release contains 113 ready
   tasks across two task types, migration (failure pairs) and baseline
   reconstruction, plus 3 instances pending verification at 3.15. Tasks are
   constructed from 13,469 queried archived Python repositories and are released
