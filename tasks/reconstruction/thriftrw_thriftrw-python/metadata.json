@@ -1,0 +1,28 @@
+{
+ "instance_id": "thriftrw_thriftrw-python",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "thriftrw/thriftrw-python",
+ "repo_url": "",
+ "commit": "7afc446a3f474912e79bd1679b6440640c8d4dcf",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 321,
+  "n_baseline_pass": 313
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "313 passed**, 8 failed"
+}

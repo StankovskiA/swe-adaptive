@@ -1,0 +1,28 @@
+{
+ "instance_id": "NimbleBoxAI_ChainFury",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "NimbleBoxAI/ChainFury",
+ "repo_url": "",
+ "commit": "866bfb03bba723c4f885a5e59ff08a739c5461c3",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 14,
+  "n_baseline_pass": 14
+ },
+ "failure_modes": [
+  "dependency_api"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/test_base_chain2.py'.",
+ "baseline": "14 passed**, 0 failures"
+}

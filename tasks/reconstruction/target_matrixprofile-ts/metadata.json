@@ -1,0 +1,28 @@
+{
+ "instance_id": "target_matrixprofile-ts",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "target/matrixprofile-ts",
+ "repo_url": "",
+ "commit": "6a6f62b72d351f958118a127e81b20469f13b0e7",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 96,
+  "n_baseline_pass": 96
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "96 passed**, 0 failed, 2 warnings"
+}

@@ -1,0 +1,28 @@
+{
+ "instance_id": "comtravo_ctparse",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "comtravo/ctparse",
+ "repo_url": "https://github.com/comtravo/ctparse",
+ "commit": "6e7817565829a2875f839f7392f1b896376c2e24",
+ "license": "",
+ "from_env": {
+  "python": "3.10",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 479,
+  "n_baseline_pass": 479
+ },
+ "failure_modes": [
+  "stdlib_removed"
+ ],
+ "problem": "ModuleNotFoundError: No module named 'imp'",
+ "baseline": "479 passed, 0 failed"
+}

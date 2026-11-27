@@ -1,0 +1,29 @@
+{
+ "instance_id": "alisaifee_jira-cli",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "alisaifee/jira-cli",
+ "repo_url": "",
+ "commit": "1287f860f58a58d4aec69f8b02c55545258d9f25",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 16,
+  "n_baseline_pass": 13
+ },
+ "failure_modes": [
+  "c_extension",
+  "dependency_api"
+ ],
+ "problem": "E   AttributeError: module 'urllib3.connectionpool' has no attribute 'VerifiedHTTPSConnection'",
+ "baseline": "13 passed**, 3 failed"
+}

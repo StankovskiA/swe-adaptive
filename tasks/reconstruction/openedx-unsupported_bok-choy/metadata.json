@@ -1,0 +1,29 @@
+{
+ "instance_id": "openedx-unsupported_bok-choy",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "openedx-unsupported/bok-choy",
+ "repo_url": "",
+ "commit": "8de7fd12ae290dce1b2638b4b470e80a90a88499",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 19,
+  "n_baseline_pass": 19
+ },
+ "failure_modes": [
+  "c_extension",
+  "dependency_api"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "19 passed**, 0 failed"
+}

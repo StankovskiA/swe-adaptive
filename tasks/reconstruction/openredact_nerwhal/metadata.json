@@ -1,0 +1,28 @@
+{
+ "instance_id": "openredact_nerwhal",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "openredact/nerwhal",
+ "repo_url": "",
+ "commit": "7e3f297eca0928ecfcc189496081dd78cec0ac07",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 82,
+  "n_baseline_pass": 75
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "75 passed**, 7 failed, 31 errors"
+}

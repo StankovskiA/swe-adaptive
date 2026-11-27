@@ -1,0 +1,28 @@
+{
+ "instance_id": "mbroton_chatgpt-api",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "mbroton/chatgpt-api",
+ "repo_url": "https://github.com/mbroton/chatgpt-api",
+ "commit": "4f241e82d567b0d0b973e085d8ce2799e9a681f8",
+ "license": "",
+ "from_env": {
+  "python": "3.7",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 22,
+  "n_baseline_pass": 22
+ },
+ "failure_modes": [
+  "no_wheel"
+ ],
+ "problem": "ERROR: No matching distribution found for pytest_httpx==0.21.2",
+ "baseline": "22 passed, 0 failed"
+}

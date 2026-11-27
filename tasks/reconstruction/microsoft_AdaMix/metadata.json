@@ -1,0 +1,29 @@
+{
+ "instance_id": "microsoft_AdaMix",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "microsoft/AdaMix",
+ "repo_url": "",
+ "commit": "d361e9d6a24cb44d6d6169337128a0cf6feb6e1d",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 1766,
+  "n_baseline_pass": 1542
+ },
+ "failure_modes": [
+  "c_extension",
+  "dependency_api"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "1542 passed**, 224 failed, 4564 skipped, 39 collection errors"
+}

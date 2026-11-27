@@ -1,0 +1,28 @@
+{
+ "instance_id": "Detrous_darksky",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "Detrous/darksky",
+ "repo_url": "https://github.com/Detrous/darksky",
+ "commit": "70c918e45e559aaed3ba1132c873825bed27a792",
+ "license": "",
+ "from_env": {
+  "python": "3.10",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 20,
+  "n_baseline_pass": 20
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/test_forecast.py'.",
+ "baseline": "20 passed"
+}

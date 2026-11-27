@@ -1,0 +1,9 @@
+{
+ "instance_id": "SebRut_pygrocy",
+ "status": "pending-3.15",
+ "target_python": "3.13",
+ "problem": "pygrocy/grocy_api_client.py:795: in get_generic_objects_for_type",
+ "failure_modes": [
+  "unclassified"
+ ]
+}

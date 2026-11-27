@@ -1,0 +1,28 @@
+{
+ "instance_id": "FeatureBaseDB_python-pilosa",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "FeatureBaseDB/python-pilosa",
+ "repo_url": "https://github.com/FeatureBaseDB/python-pilosa",
+ "commit": "ce8945174dd96ad9427d6bf6db9d8b8b3750007c",
+ "license": "",
+ "from_env": {
+  "python": "3.7",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 113,
+  "n_baseline_pass": 113
+ },
+ "failure_modes": [
+  "setuptools_legacy"
+ ],
+ "problem": "ModuleNotFoundError: No module named 'pkg_resources'",
+ "baseline": "113 passed, 0 failed"
+}

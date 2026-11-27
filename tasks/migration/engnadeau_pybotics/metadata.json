@@ -1,0 +1,28 @@
+{
+ "instance_id": "engnadeau_pybotics",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "engnadeau/pybotics",
+ "repo_url": "https://github.com/engnadeau/pybotics",
+ "commit": "ab8e188a387447f9ce47aedcfacad487f4d0135a",
+ "license": "",
+ "from_env": {
+  "python": "3.10",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 36,
+  "n_baseline_pass": 36
+ },
+ "failure_modes": [
+  "packaging_metadata"
+ ],
+ "problem": "ERROR: Package 'pybotics' requires a different Python: 3.15.0 not in '<3.13,>=3.9'",
+ "baseline": "36 passed, 0 failed"
+}

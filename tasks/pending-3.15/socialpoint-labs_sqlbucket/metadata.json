@@ -1,0 +1,10 @@
+{
+ "instance_id": "socialpoint-labs_sqlbucket",
+ "status": "pending-3.15",
+ "target_python": "3.13",
+ "problem": "AttributeError: 'build_ext' object has no attribute 'cython_sources'",
+ "failure_modes": [
+  "c_extension",
+  "dependency_api"
+ ]
+}

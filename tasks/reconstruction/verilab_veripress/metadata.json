@@ -1,0 +1,28 @@
+{
+ "instance_id": "verilab_veripress",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "verilab/veripress",
+ "repo_url": "",
+ "commit": "5cb555c037904855e0c9a94fce0eaf867c2e4639",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 52,
+  "n_baseline_pass": 19
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/test_api.py'.",
+ "baseline": "19 passed**, 33 failed, 8 warnings"
+}

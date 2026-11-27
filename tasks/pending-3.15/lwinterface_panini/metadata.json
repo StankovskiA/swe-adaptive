@@ -1,0 +1,9 @@
+{
+ "instance_id": "lwinterface_panini",
+ "status": "pending-3.15",
+ "target_python": "3.13",
+ "problem": "aiohttp/_websocket.c:198:12: fatal error: longintrepr.h: No such file or directory",
+ "failure_modes": [
+  "c_extension"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "instance_id": "datafold_sqeleton",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "datafold/sqeleton",
+ "repo_url": "",
+ "commit": "4fc9d366a7b8399ba50d55e419a203f5cc5f27ef",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 45,
+  "n_baseline_pass": 28
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/test_database.py'.",
+ "baseline": "28 passed**, 17 failed, 1 skipped, 2 errors"
+}

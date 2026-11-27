@@ -1,0 +1,28 @@
+{
+ "instance_id": "OpenXbox_xbox-smartglass-core-python",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "OpenXbox/xbox-smartglass-core-python",
+ "repo_url": "https://github.com/OpenXbox/xbox-smartglass-core-python",
+ "commit": "96e1e0a45db347f66101c3df5eec3f7cb92d1236",
+ "license": "",
+ "from_env": {
+  "python": "3.7",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 122,
+  "n_baseline_pass": 122
+ },
+ "failure_modes": [
+  "stdlib_removed"
+ ],
+ "problem": "ModuleNotFoundError: No module named 'imp'",
+ "baseline": "122 passed, 0 failed"
+}

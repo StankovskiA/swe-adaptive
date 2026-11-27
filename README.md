@@ -1,114 +1,94 @@
-# SWE-Adaptive: A Benchmark Dataset for Agentic Adaptive Maintenance of Python Projects
+# SWE-Adaptive
 
-[![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
-[![DOI](https://zenodo.org/badge/DOI/PLACEHOLDER_DOI.svg)](https://doi.org/PLACEHOLDER_DOI)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+**Status: v2 in preparation.** This repository is being restructured into the public release of the
+benchmark. The current `README` describes the target layout and what is already available; items
+marked *pending* are not yet reproducible from this repository.
 
-SWE-Adaptive is a benchmark dataset operationalizing adaptive maintenance as a
-reproducible, automatically scorable task: given an archived Python repository
-that fails under Python 3.13, restore it to a fully passing state.
+SWE-Adaptive is a repository-level benchmark for adaptive maintenance of Python projects. A task
+starts from an archived project and asks for it to be brought to a **Python 3.15** environment.
 
-## Overview
+## Two tasks
 
-- **125 instances** spanning 6 breaking-change categories
-- Each instance includes a baseline Dockerfile (Python 3.10) and a
-  failing target Dockerfile (Python 3.13)
-- Automatically scored via `docker build` exit code
-- Constructed from 13,469 queried archived Python repositories
-
-## Breaking Change Categories
-
-| Category | Count | Share |
+| Task | Starting state | Acceptance |
 |---|---|---|
-| C extension compilation failure (`c_extension`) | 40 | 32.0% |
-| No binary wheel for Python 3.13 (`no_wheel`) | 28 | 22.4% |
-| Legacy setuptools / distutils patterns (`setuptools_legacy`) | 22 | 17.6% |
-| Dependency API removed or changed (`dependency_api`) | 20 | 16.0% |
-| Standard library module removed (`stdlib_removed`) | 14 | 11.2% |
-| Root cause unclassified (`unknown`) | 1 | 0.8% |
-| **Total** | **125** | 100% |
+| **Migration** | The project installs and its suite passes on a historical interpreter, and fails under 3.15 | `M1` fail-to-pass tests pass; `M2` additionally every baseline-passing test still passes |
+| **Reconstruction** | The project installs, but its own suite does not pass at the recorded interpreter | `R1` suite passes with tests byte-identical; `R2` permits declared test-API migrations; `R3` records environment-only repair and never promotes |
 
-## Repository Structure
+The migration arm is a **failure pair**: baseline passes, target fails. The reconstruction arm is
+the case in which no verified passing baseline exists; it is a task in its own right, not
+preprocessing.
+
+## Corpus
+
+- 125 instances: 33 migration failure pairs, 76 reconstruction tasks, 16 manually constructed
+  instances from the pre-automation phase.
+- **109 tasks are ready under `tasks/`** with a Python 3.15 target and a benchmark card
+  (33 migration + 76 reconstruction).
+- **Pending:** the 16 manual instances have no 3.15 build yet; they are listed under
+  `tasks/pending-3.15/` and excluded from the v2 counts.
+- No agent trajectories are shipped in this repository.
+
+## Repository layout (v2)
 
 ```
-swe-adaptive/
-├── instances/       # Benchmark instances (Dockerfile.test, Dockerfile.py313, BENCHMARK.md)
-├── construction/    # Dataset construction pipeline (scraper + auto_benchmark)
-└──  eval/            # Evaluation harness (run_eval.py, score_instance.py, results, etc.)
+tasks/
+  migration/<instance>/        Dockerfile.baseline
+                               Dockerfile.target      # python:3.15
+                               BENCHMARK.md
+                               metadata.json
+  reconstruction/<instance>/   same four files, oracle R1/R2/R3
+  pending-3.15/<instance>/     16 manual instances, target still 3.13
+schema/instances.schema.json   index schema
+harness/                       patch-only runner and immutable scorer   (pending)
+docs/                          data card, scoring, positioning          (pending)
+construction/                  construction pipeline and source artefacts
+instances/                     DEPRECATED v1 artefacts (Python 3.13) — do not use
+eval/                          v1 harness (agent-authored Dockerfile) — kept for the record
 ```
 
-## Installation
+`instances/` is archived and must not be used for new evaluations. `eval/` is the v1 harness: it
+required the agent to generate the target Dockerfile, which the v2 oracle removes.
+
+## Reproducing an instance
+
+Once `tasks/` is populated:
 
 ```bash
-git clone https://github.com/ANONYMOUS/swe-adaptive
-cd swe-adaptive
+# baseline must build and pass
+docker build -f tasks/migration/<instance>/Dockerfile.baseline tasks/migration/<instance>
 
-# For running evaluations
-pip install -e ".[eval]"
-
-# For dataset construction
-pip install -e ".[construction]"
+# target must fail on the pristine tree
+docker build -f tasks/migration/<instance>/Dockerfile.target tasks/migration/<instance>
 ```
 
-Requirements: Python 3.8+, Docker 20.0+, Git 2.0+
+An agent receives the repository at the recorded commit and returns a patch. The scorer applies the
+patch to a clean checkout, restores the test tree from the benchmark copy, builds the
+**benchmark's** `Dockerfile.target`, and runs the suite. The agent never supplies the Dockerfile
+used for evaluation.
 
-## Usage
+*(The immutable scorer is part of the v2 work and is not yet in this repository.)
 
-### Running the evaluation harness
+The task tree is generated by `construction/build_tasks_v2.py`.*
 
-```bash
-# Evaluate a single instance
-python eval/run_eval.py --model <model_name> --instance <instance_id>
+## Data and provenance
 
-# Evaluate all instances
-python eval/run_eval.py --model <model_name> --all --resume
+- Construction pipeline: `construction/` (scraper, automated pipeline, manual-review records).
+- Per-instance environment: pinned base images and resolved dependency hashes are recorded in
+  `metadata.json` / `instances_v2.json`.
+- Licences are recorded per instance; the dataset is released under the repository licence (MIT)
+  and the original projects keep their own licences.
 
-# Analyse results
-python eval/analyze_runs.py
-```
+## Known limitations
 
-### Constructing new instances
+- The 16 manual instances are not yet rebuilt at 3.15 and are excluded from the v2 counts.
+- The immutable scorer is not in the repository yet.
+- The v1 evaluation numbers (ICSE 2027 submission) were produced with an agent-authored Dockerfile
+  and are not comparable with v2 scoring.
 
-Requires a GitHub personal access token set as `GITHUB_TOKEN`.
+## Citation
 
-```bash
-# Step 1: Scrape candidates from GitHub
-python construction/find_archived_repos.py \
-    --max-repos 2000 \
-    --output archived_repos.json
+Citation metadata is in `CITATION.cff`. **DOI: pending** (Zenodo deposit at release).
 
-# Step 2: Run automated pipeline
-python construction/auto_benchmark.py \
-    --input archived_repos.json \
-    --output-dir ./
+## Licence
 
-# Step 3: Build instance index
-python construction/build_instance_index.py
-```
-
-## Dataset Validation
-
-We validate the dataset by evaluating two models from the DeepSeek V4 family
-using mini-swe-agent across two step budgets on a 31-instance evaluation subset.
-Full results are available in `results/`, and agent trajectories in `trajectories/`.
-
-| Model | Steps | Resolved | Rate |
-|---|---|---|---|
-| DeepSeek-V4-Flash | 50 | 17/31 | 54.8% |
-| DeepSeek-V4-Flash | 100 | 27/31 | 87.1% |
-| DeepSeek-V4-Pro | 50 | 17/31 | 54.8% |
-| DeepSeek-V4-Pro | 100 | 23/31 | 74.2% |
-
-A supplementary probe using Gemini-3.5-Flash on 13 of the hardest instances is also included, under `trajectories/gemini__gemini-3.5-flash/`.
-
-
-## Contact
-
-For questions or issues, please open a GitHub issue or contact us at:
-ANONYMOUS@ANONYMOUS.edu
-
-## License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file
-for details. The benchmark instances reference third-party repositories which
-retain their original licenses.
+MIT (see `LICENSE`). Each benchmarked repository retains its own licence.

@@ -1,0 +1,28 @@
+{
+ "instance_id": "tox-dev_tox-travis",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "tox-dev/tox-travis",
+ "repo_url": "",
+ "commit": "fd98366ef28b44e2001f4b491573290f1908be91",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 55,
+  "n_baseline_pass": 55
+ },
+ "failure_modes": [
+  "setuptools_legacy"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "55 passed**, 0 failed, 1 xfailed"
+}

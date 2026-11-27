@@ -1,0 +1,28 @@
+{
+ "instance_id": "aesara-devs_aemcmc",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "aesara-devs/aemcmc",
+ "repo_url": "",
+ "commit": "549406fa090d3e5613e6ed615c7f3902fd444e4e",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 42,
+  "n_baseline_pass": 42
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "42 passed**, 1 deselected, 5 xfailed, 2 warnings"
+}

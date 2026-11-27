@@ -1,0 +1,28 @@
+{
+ "instance_id": "facebookresearch_higher",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "facebookresearch/higher",
+ "repo_url": "",
+ "commit": "15a247ac06cac0d22601322677daff0dcfff062e",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 174,
+  "n_baseline_pass": 173
+ },
+ "failure_modes": [
+  "dependency_api"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/test_optim.py'.",
+ "baseline": "173 passed**, 1 failed, 1 warning"
+}

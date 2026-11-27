@@ -1,0 +1,29 @@
+{
+ "instance_id": "douban_dpark",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "douban/dpark",
+ "repo_url": "https://github.com/douban/dpark",
+ "commit": "02343b8a4f957711f6deda8ce80642878e28f1e3",
+ "license": "",
+ "from_env": {
+  "python": "3.7",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 146,
+  "n_baseline_pass": 146
+ },
+ "failure_modes": [
+  "c_extension",
+  "stdlib_removed"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/test_serialize.py'.",
+ "baseline": "146 passed"
+}

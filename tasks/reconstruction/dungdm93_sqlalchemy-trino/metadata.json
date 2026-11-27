@@ -1,0 +1,28 @@
+{
+ "instance_id": "dungdm93_sqlalchemy-trino",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "dungdm93/sqlalchemy-trino",
+ "repo_url": "",
+ "commit": "b96e43c7745bb56e73e779e7b84c4456ac7047d9",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 0,
+  "n_baseline_pass": 0
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "ImportError while loading conftest '/root/code/conftest.py'.",
+ "baseline": ""
+}

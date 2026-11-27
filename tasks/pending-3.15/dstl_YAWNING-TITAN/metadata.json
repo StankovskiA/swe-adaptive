@@ -1,0 +1,9 @@
+{
+ "instance_id": "dstl_YAWNING-TITAN",
+ "status": "pending-3.15",
+ "target_python": "3.13",
+ "problem": "This benchmark assesses an agent's ability to update a Python project's dependencies and source code to support a newer Python version.",
+ "failure_modes": [
+  "unclassified"
+ ]
+}

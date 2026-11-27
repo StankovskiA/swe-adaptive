@@ -1,0 +1,28 @@
+{
+ "instance_id": "vicariousinc_PGMax",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "vicariousinc/PGMax",
+ "repo_url": "",
+ "commit": "78a498f619e6294859f765a2b5d79a67ab86e74a",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 22,
+  "n_baseline_pass": 21
+ },
+ "failure_modes": [
+  "dependency_api"
+ ],
+ "problem": "ValueError, match=re.escape(\"Expected num_states shape (3,). Got (4,).\")",
+ "baseline": "21 passed**, 1 failed"
+}

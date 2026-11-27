@@ -1,0 +1,28 @@
+{
+ "instance_id": "openedx-unsupported_xblock-utils",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "openedx-unsupported/xblock-utils",
+ "repo_url": "",
+ "commit": "7a88cb9b5cc56ff6b23f6ffcb320667b1ea27e92",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 86,
+  "n_baseline_pass": 62
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "62 passed**, 24 failed, 30 warnings"
+}

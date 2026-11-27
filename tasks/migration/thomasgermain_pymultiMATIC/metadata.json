@@ -1,0 +1,28 @@
+{
+ "instance_id": "thomasgermain_pymultiMATIC",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "thomasgermain/pymultiMATIC",
+ "repo_url": "https://github.com/thomasgermain/pymultiMATIC",
+ "commit": "b9afe9dbc8d0e22ee2b48952ea52975ac79b6d12",
+ "license": "",
+ "from_env": {
+  "python": "3.10",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 259,
+  "n_baseline_pass": 259
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "259 passed, 0 failed"
+}

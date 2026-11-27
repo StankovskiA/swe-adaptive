@@ -1,0 +1,28 @@
+{
+ "instance_id": "spotify_cassandra-medusa",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "spotify/cassandra-medusa",
+ "repo_url": "https://github.com/spotify/cassandra-medusa",
+ "commit": "d286ec420bde09f05d4f0c14b2968ff482067604",
+ "license": "",
+ "from_env": {
+  "python": "3.8",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 37,
+  "n_baseline_pass": 37
+ },
+ "failure_modes": [
+  "setuptools_legacy"
+ ],
+ "problem": "ModuleNotFoundError: No module named 'pkg_resources'",
+ "baseline": "37 passed, 0 failed"
+}

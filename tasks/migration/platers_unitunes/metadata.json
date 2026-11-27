@@ -1,0 +1,28 @@
+{
+ "instance_id": "platers_unitunes",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "platers/unitunes",
+ "repo_url": "https://github.com/platers/unitunes",
+ "commit": "c51139a96f1b7836c6bbcab5a4190b3b342da38c",
+ "license": "",
+ "from_env": {
+  "python": "3.10",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 11,
+  "n_baseline_pass": 11
+ },
+ "failure_modes": [
+  "no_wheel"
+ ],
+ "problem": "ERROR: No matching distribution found for dearpygui<2.0.0,>=1.6.2",
+ "baseline": "11 passed, 0 failed"
+}

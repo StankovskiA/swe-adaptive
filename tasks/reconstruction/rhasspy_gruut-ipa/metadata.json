@@ -1,0 +1,28 @@
+{
+ "instance_id": "rhasspy_gruut-ipa",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "rhasspy/gruut-ipa",
+ "repo_url": "",
+ "commit": "ec9ae6ce7cca0103d9a563fcde3352f805a8e27e",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 28,
+  "n_baseline_pass": 28
+ },
+ "failure_modes": [
+  "dependency_api"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/test_accent.py'.",
+ "baseline": "28 passed**"
+}

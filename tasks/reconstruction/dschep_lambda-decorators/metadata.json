@@ -1,0 +1,28 @@
+{
+ "instance_id": "dschep_lambda-decorators",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "dschep/lambda-decorators",
+ "repo_url": "",
+ "commit": "29e89c68b6b66a0730d9879d654fd36638d3120e",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 32,
+  "n_baseline_pass": 29
+ },
+ "failure_modes": [
+  "build_tool"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "29 passed**, 3 failed"
+}

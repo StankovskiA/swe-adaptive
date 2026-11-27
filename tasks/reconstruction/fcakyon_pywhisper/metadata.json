@@ -1,0 +1,28 @@
+{
+ "instance_id": "fcakyon_pywhisper",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "fcakyon/pywhisper",
+ "repo_url": "",
+ "commit": "eff71e539198f44a36edb309d5b80fae0fe8ebc9",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 4,
+  "n_baseline_pass": 4
+ },
+ "failure_modes": [
+  "setuptools_legacy"
+ ],
+ "problem": "ERROR: No matching distribution found for torch",
+ "baseline": "4 passed"
+}

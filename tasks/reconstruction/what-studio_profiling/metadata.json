@@ -1,0 +1,29 @@
+{
+ "instance_id": "what-studio_profiling",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "what-studio/profiling",
+ "repo_url": "",
+ "commit": "824ae554b35909ecbb8aead8853429573e70aeee",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 35,
+  "n_baseline_pass": 30
+ },
+ "failure_modes": [
+  "c_extension",
+  "dependency_api"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "30 passed**, 5 failed, 4 skipped, 4 errors, 5 warnings"
+}

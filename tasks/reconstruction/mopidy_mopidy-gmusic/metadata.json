@@ -1,0 +1,28 @@
+{
+ "instance_id": "mopidy_mopidy-gmusic",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "mopidy/mopidy-gmusic",
+ "repo_url": "https://github.com/mopidy/mopidy-gmusic",
+ "commit": "7d3df06e0d3be21a8581e26c2144c44db62084dd",
+ "license": "",
+ "from_env": {
+  "python": "3.10",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 78,
+  "n_baseline_pass": 78
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/test_extension.py'.",
+ "baseline": "78 passed"
+}

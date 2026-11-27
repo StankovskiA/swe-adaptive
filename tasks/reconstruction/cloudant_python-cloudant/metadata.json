@@ -1,0 +1,28 @@
+{
+ "instance_id": "cloudant_python-cloudant",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "cloudant/python-cloudant",
+ "repo_url": "",
+ "commit": "1fb0bb577e8fba6dbf95919d1e5f6326057e0b01",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 662,
+  "n_baseline_pass": 174
+ },
+ "failure_modes": [
+  "dependency_api"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/integration/changes_test.py'.",
+ "baseline": "174 passed**, 488 failed, 25 skipped, 26 errors"
+}

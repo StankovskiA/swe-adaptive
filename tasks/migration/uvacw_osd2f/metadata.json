@@ -1,0 +1,28 @@
+{
+ "instance_id": "uvacw_osd2f",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "uvacw/osd2f",
+ "repo_url": "https://github.com/uvacw/osd2f",
+ "commit": "90fc2882bb386a9d00fd4dfc802aeaabb6371148",
+ "license": "",
+ "from_env": {
+  "python": "3.9",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 55,
+  "n_baseline_pass": 55
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "55 passed, 0 failed"
+}

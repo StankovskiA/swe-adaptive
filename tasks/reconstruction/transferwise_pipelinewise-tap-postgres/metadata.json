@@ -1,0 +1,28 @@
+{
+ "instance_id": "transferwise_pipelinewise-tap-postgres",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "transferwise/pipelinewise-tap-postgres",
+ "repo_url": "https://github.com/transferwise/pipelinewise-tap-postgres",
+ "commit": "fa3b75bfb1add98f7c7905e6bcff9ac0b4f779a1",
+ "license": "",
+ "from_env": {
+  "python": "3.9",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 112,
+  "n_baseline_pass": 112
+ },
+ "failure_modes": [
+  "packaging_metadata"
+ ],
+ "problem": "ERROR: Package 'pipelinewise-tap-postgres' requires a different Python: 3.15.0 not in '<3.10,>=3.7'",
+ "baseline": "112 passed, 0 failed"
+}

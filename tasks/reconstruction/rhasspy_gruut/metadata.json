@@ -1,0 +1,28 @@
+{
+ "instance_id": "rhasspy_gruut",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "rhasspy/gruut",
+ "repo_url": "",
+ "commit": "a2187f9dfe472e4aafffcf043bd1a220c057ee9d",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 92,
+  "n_baseline_pass": 92
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "92 passed**, 0 failed, 1 warning"
+}

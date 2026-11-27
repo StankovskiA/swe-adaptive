@@ -1,0 +1,28 @@
+{
+ "instance_id": "datarobot_batch-scoring",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "datarobot/batch-scoring",
+ "repo_url": "https://github.com/datarobot/batch-scoring",
+ "commit": "37cc850036223adfd120b01c153b049bcbb2171c",
+ "license": "",
+ "from_env": {
+  "python": "3.7",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 188,
+  "n_baseline_pass": 188
+ },
+ "failure_modes": [
+  "setuptools_legacy"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "188 passed, 2 deselected, 1 xfailed"
+}

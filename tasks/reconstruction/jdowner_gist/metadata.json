@@ -1,0 +1,28 @@
+{
+ "instance_id": "jdowner_gist",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "jdowner/gist",
+ "repo_url": "",
+ "commit": "b967010044f89b366cc7f2ebe981d81d6a3a0c1a",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 64,
+  "n_baseline_pass": 64
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "except ValueError:",
+ "baseline": "64 passed**, 0 failed"
+}

@@ -1,0 +1,28 @@
+{
+ "instance_id": "tudorelu_pyjuque",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "tudorelu/pyjuque",
+ "repo_url": "",
+ "commit": "100fb4fdbdac7d0e9ce9284de877714595a8b119",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 11,
+  "n_baseline_pass": 10
+ },
+ "failure_modes": [
+  "build_tool"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "10 passed**, 1 failed"
+}

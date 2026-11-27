@@ -1,0 +1,28 @@
+{
+ "instance_id": "dephell_dephell",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "dephell/dephell",
+ "repo_url": "https://github.com/dephell/dephell",
+ "commit": "de96f01fcfd8dd620b049369a8ec30dde566c5de",
+ "license": "",
+ "from_env": {
+  "python": "3.10",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 324,
+  "n_baseline_pass": 277
+ },
+ "failure_modes": [
+  "dependency_api"
+ ],
+ "problem": "ImportError while loading conftest '/root/code/tests/conftest.py'.",
+ "baseline": "277 passed, 2 deselected, 2 xfailed, 4 xpassed, 47 failed"
+}

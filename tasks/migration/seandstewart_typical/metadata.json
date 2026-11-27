@@ -1,0 +1,28 @@
+{
+ "instance_id": "seandstewart_typical",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "seandstewart/typical",
+ "repo_url": "https://github.com/seandstewart/typical",
+ "commit": "25873c57a2ae05c825b57fface21d05305480d85",
+ "license": "",
+ "from_env": {
+  "python": "3.10",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 841,
+  "n_baseline_pass": 841
+ },
+ "failure_modes": [
+  "no_wheel"
+ ],
+ "problem": "ERROR: No matching distribution found for numpy==1.21.4",
+ "baseline": "841 passed, 0 failed"
+}

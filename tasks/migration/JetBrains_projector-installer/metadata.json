@@ -1,0 +1,28 @@
+{
+ "instance_id": "JetBrains_projector-installer",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "JetBrains/projector-installer",
+ "repo_url": "https://github.com/JetBrains/projector-installer",
+ "commit": "9d926fd75c5463585b900fa505f6b8e243331f46",
+ "license": "",
+ "from_env": {
+  "python": "3.8",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 39,
+  "n_baseline_pass": 39
+ },
+ "failure_modes": [
+  "setuptools_legacy"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "39 passed, 0 failed"
+}

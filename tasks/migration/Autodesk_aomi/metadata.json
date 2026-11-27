@@ -1,0 +1,28 @@
+{
+ "instance_id": "Autodesk_aomi",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "Autodesk/aomi",
+ "repo_url": "https://github.com/Autodesk/aomi",
+ "commit": "84da2dfb0424837adf9c4ddc1aa352e942bb7a4a",
+ "license": "",
+ "from_env": {
+  "python": "3.8",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 46,
+  "n_baseline_pass": 46
+ },
+ "failure_modes": [
+  "setuptools_legacy"
+ ],
+ "problem": "ModuleNotFoundError: No module named 'pkg_resources'",
+ "baseline": "46 passed, 0 failed"
+}

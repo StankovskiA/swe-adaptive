@@ -1,0 +1,28 @@
+{
+ "instance_id": "blockworks-foundation_mango-explorer",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "blockworks-foundation/mango-explorer",
+ "repo_url": "",
+ "commit": "38deab45e2ae96dc68926973957cb0fb6ea643e5",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 306,
+  "n_baseline_pass": 306
+ },
+ "failure_modes": [
+  "packaging_metadata"
+ ],
+ "problem": "ERROR: Package 'mango-explorer' requires a different Python: 3.15.0 not in '<3.11,>=3.9'",
+ "baseline": "306 passed**, 1 deselected"
+}

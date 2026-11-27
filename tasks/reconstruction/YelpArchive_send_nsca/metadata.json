@@ -1,0 +1,28 @@
+{
+ "instance_id": "YelpArchive_send_nsca",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "YelpArchive/send_nsca",
+ "repo_url": "",
+ "commit": "8ad96b069c2bc200ca38dcc6fad0c7a8b3e47475",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "unittest",
+  "command": "python -m unittest",
+  "n_total": 15,
+  "n_baseline_pass": 15
+ },
+ "failure_modes": [
+  "setuptools_legacy"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/integration/test_basic.py'.",
+ "baseline": "15 passed**, 0 failed"
+}

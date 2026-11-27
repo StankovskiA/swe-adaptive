@@ -1,0 +1,28 @@
+{
+ "instance_id": "MaibornWolff_dcos-deploy",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "MaibornWolff/dcos-deploy",
+ "repo_url": "https://github.com/MaibornWolff/dcos-deploy",
+ "commit": "8a512644673abb6781ceae7c895b6bcbbce1ac15",
+ "license": "",
+ "from_env": {
+  "python": "3.8",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 49,
+  "n_baseline_pass": 49
+ },
+ "failure_modes": [
+  "setuptools_legacy"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "49 passed, 0 failed"
+}

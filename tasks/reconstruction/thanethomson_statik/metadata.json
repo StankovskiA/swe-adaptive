@@ -1,0 +1,28 @@
+{
+ "instance_id": "thanethomson_statik",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "thanethomson/statik",
+ "repo_url": "",
+ "commit": "5d30c646b0190fa6ce13c739739a3c2b94e85775",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 48,
+  "n_baseline_pass": 48
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "48 passed**, 0 failed, 4 warnings"
+}

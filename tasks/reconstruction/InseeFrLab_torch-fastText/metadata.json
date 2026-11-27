@@ -1,0 +1,28 @@
+{
+ "instance_id": "InseeFrLab_torch-fastText",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "InseeFrLab/torch-fastText",
+ "repo_url": "",
+ "commit": "7c4c827eaa0aacf2c43c951e5d35a52fd3ed2c0d",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 10,
+  "n_baseline_pass": 10
+ },
+ "failure_modes": [
+  "no_wheel"
+ ],
+ "problem": "ERROR: No matching distribution found for torch",
+ "baseline": "10 passed**, 0 failures"
+}

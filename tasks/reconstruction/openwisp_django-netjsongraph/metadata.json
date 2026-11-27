@@ -1,0 +1,28 @@
+{
+ "instance_id": "openwisp_django-netjsongraph",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "openwisp/django-netjsongraph",
+ "repo_url": "https://github.com/openwisp/django-netjsongraph",
+ "commit": "1f6f5a90dd82892d301c29e5bdcc05bcce4ffbcd",
+ "license": "",
+ "from_env": {
+  "python": "3.7",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 82,
+  "n_baseline_pass": 82
+ },
+ "failure_modes": [
+  "no_wheel"
+ ],
+ "problem": "ERROR: No matching distribution found for openwisp-utils~=0.5.0",
+ "baseline": "82 passed"
+}

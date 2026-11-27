@@ -1,0 +1,28 @@
+{
+ "instance_id": "Orange-OpenSource_pyDcop",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "Orange-OpenSource/pyDcop",
+ "repo_url": "",
+ "commit": "a51cc3f7d8ef9ee1f863beeca4ad60490862d2ed",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 769,
+  "n_baseline_pass": 769
+ },
+ "failure_modes": [
+  "build_tool"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "769 passed**, 20 skipped, 0 failures"
+}

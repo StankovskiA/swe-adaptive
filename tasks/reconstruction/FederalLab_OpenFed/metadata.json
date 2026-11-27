@@ -1,0 +1,29 @@
+{
+ "instance_id": "FederalLab_OpenFed",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "FederalLab/OpenFed",
+ "repo_url": "",
+ "commit": "d8ae0799da9fdb3449fe1fcd7ed22d88bebe0e5e",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 20,
+  "n_baseline_pass": 20
+ },
+ "failure_modes": [
+  "no_wheel",
+  "dependency_api"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/test_paillier_crypto.py'.",
+ "baseline": "20 passed**, 1 warning"
+}

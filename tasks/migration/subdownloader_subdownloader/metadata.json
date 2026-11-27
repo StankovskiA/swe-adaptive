@@ -1,0 +1,28 @@
+{
+ "instance_id": "subdownloader_subdownloader",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "subdownloader/subdownloader",
+ "repo_url": "https://github.com/subdownloader/subdownloader",
+ "commit": "a1b5f7827ebbcad8581377a1f0c263966ec859f3",
+ "license": "",
+ "from_env": {
+  "python": "3.7",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 27,
+  "n_baseline_pass": 27
+ },
+ "failure_modes": [
+  "build_tool"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "27 passed, 0 failed"
+}

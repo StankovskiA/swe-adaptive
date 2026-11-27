@@ -1,0 +1,28 @@
+{
+ "instance_id": "LuminosoInsight_exquisite-corpus",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "LuminosoInsight/exquisite-corpus",
+ "repo_url": "",
+ "commit": "3a6201583f40e4f29edb1d913eeb35f164511d78",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 52,
+  "n_baseline_pass": 46
+ },
+ "failure_modes": [
+  "build_tool"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "46 passed**, 6 failed"
+}

@@ -1,0 +1,29 @@
+{
+ "instance_id": "amazon-archives_aws-serverlessrepo-python",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "amazon-archives/aws-serverlessrepo-python",
+ "repo_url": "",
+ "commit": "b08cb944d93519e05087fa51993a778623b69ec0",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "unittest",
+  "command": "python -m unittest",
+  "n_total": 63,
+  "n_baseline_pass": 63
+ },
+ "failure_modes": [
+  "c_extension",
+  "dependency_api"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/unit/test_permission_helper.py'.",
+ "baseline": "63 passed**, 0 failed"
+}

@@ -1,0 +1,28 @@
+{
+ "instance_id": "NCAR_PyReshaper",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "NCAR/PyReshaper",
+ "repo_url": "",
+ "commit": "913bc93a07420dadd5ce80d345e39cbe288dddf5",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 106,
+  "n_baseline_pass": 106
+ },
+ "failure_modes": [
+  "dependency_api"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/test_cli_parallel.py'.",
+ "baseline": "106 passed**, 0 failures"
+}

@@ -1,0 +1,29 @@
+{
+ "instance_id": "facebookresearch_mega",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "facebookresearch/mega",
+ "repo_url": "",
+ "commit": "aeaa4b44592cd1d60a9a34554e359eda2a62b03b",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 79,
+  "n_baseline_pass": 79
+ },
+ "failure_modes": [
+  "c_extension",
+  "dependency_api"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/test_average_checkpoints.py'.",
+ "baseline": "79 passed**, 11 skipped, 6 warnings"
+}

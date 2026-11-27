@@ -1,0 +1,9 @@
+{
+ "instance_id": "natelandau_obsidian-metadata",
+ "status": "pending-3.15",
+ "target_python": "3.13",
+ "problem": "`obsidian-metadata` is a CLI tool for managing Obsidian vault metadata. It pins `regex<2024.0.0,>=2023.8.8` as a core dependency. The `regex` package is a C extension providing adv",
+ "failure_modes": [
+  "c_extension"
+ ]
+}

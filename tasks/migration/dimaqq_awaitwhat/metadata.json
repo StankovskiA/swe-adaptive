@@ -1,0 +1,28 @@
+{
+ "instance_id": "dimaqq_awaitwhat",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "dimaqq/awaitwhat",
+ "repo_url": "https://github.com/dimaqq/awaitwhat",
+ "commit": "66f6f1ca8a124391c8f43efa87e5bd8df6ba7091",
+ "license": "",
+ "from_env": {
+  "python": "3.9",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 4,
+  "n_baseline_pass": 4
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "4 passed, 0 failed"
+}

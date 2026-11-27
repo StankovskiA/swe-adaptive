@@ -1,0 +1,28 @@
+{
+ "instance_id": "YelpArchive_clusterman",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "YelpArchive/clusterman",
+ "repo_url": "",
+ "commit": "55d0831d80d809b1b1d1a9120712fa6c076cac50",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 489,
+  "n_baseline_pass": 489
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "489 passed**, 95 warnings"
+}

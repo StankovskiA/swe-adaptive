@@ -1,0 +1,28 @@
+{
+ "instance_id": "eabglobal_juniper",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "eabglobal/juniper",
+ "repo_url": "https://github.com/eabglobal/juniper",
+ "commit": "ea79195591ba7e919c2994f8d346d0646a22cf61",
+ "license": "",
+ "from_env": {
+  "python": "3.8",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 24,
+  "n_baseline_pass": 24
+ },
+ "failure_modes": [
+  "setuptools_legacy"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "24 passed, 0 failed"
+}

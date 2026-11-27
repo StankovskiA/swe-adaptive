@@ -1,0 +1,10 @@
+{
+ "instance_id": "sassoftware_epdb",
+ "status": "pending-3.15",
+ "target_python": "3.13",
+ "problem": "ImportError while importing test module '/root/code/test/test_client.py'.",
+ "failure_modes": [
+  "stdlib_removed",
+  "dependency_api"
+ ]
+}

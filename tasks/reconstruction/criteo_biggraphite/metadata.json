@@ -1,0 +1,28 @@
+{
+ "instance_id": "criteo_biggraphite",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "criteo/biggraphite",
+ "repo_url": "",
+ "commit": "1f647ada6b3f2b2f3fb4e59d326f73a2c891fc30",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "unittest",
+  "command": "python -m unittest",
+  "n_total": 131,
+  "n_baseline_pass": 131
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/test_accessor.py'.",
+ "baseline": "131 passed**, 54 skipped, 2 warnings"
+}

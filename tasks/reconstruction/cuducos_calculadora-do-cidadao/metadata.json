@@ -1,0 +1,28 @@
+{
+ "instance_id": "cuducos_calculadora-do-cidadao",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "cuducos/calculadora-do-cidadao",
+ "repo_url": "",
+ "commit": "dbd15353c1b45159fbf9c80b10e58736e69a1b01",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 126,
+  "n_baseline_pass": 126
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "ImportError while importing test module '/root/code/tests/test_adapters.py'.",
+ "baseline": "126 passed**, 0 failed, 1 warning"
+}

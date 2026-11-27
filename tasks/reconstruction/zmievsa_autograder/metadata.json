@@ -1,0 +1,28 @@
+{
+ "instance_id": "zmievsa_autograder",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "zmievsa/autograder",
+ "repo_url": "",
+ "commit": "5936028ec5012f6c760eb45d3da2e46d695c5179",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "other",
+  "command": "python -m unittest",
+  "n_total": 15,
+  "n_baseline_pass": 13
+ },
+ "failure_modes": [
+  "packaging_metadata"
+ ],
+ "problem": "ERROR: Package 'autograder' requires a different Python: 3.15.0 not in '<3.12,>=3.8'",
+ "baseline": "13 passed**, 2 failed, 1 deselected"
+}

@@ -1,0 +1,28 @@
+{
+ "instance_id": "coreofscience_python-wostools",
+ "task": "migration",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "coreofscience/python-wostools",
+ "repo_url": "https://github.com/coreofscience/python-wostools",
+ "commit": "ab38b6dd0c4bc742c9082d5e297ed7e3b53f6c12",
+ "license": "",
+ "from_env": {
+  "python": "3.7",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 26,
+  "n_baseline_pass": 26
+ },
+ "failure_modes": [
+  "setuptools_legacy"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "26 passed, 0 failed"
+}

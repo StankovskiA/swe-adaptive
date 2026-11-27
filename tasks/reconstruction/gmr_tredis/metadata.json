@@ -1,0 +1,28 @@
+{
+ "instance_id": "gmr_tredis",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "gmr/tredis",
+ "repo_url": "https://github.com/gmr/tredis",
+ "commit": "2e91c6a58a35460be0525c51ac6a98fde3b506ad",
+ "license": "",
+ "from_env": {
+  "python": "3.7",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 192,
+  "n_baseline_pass": 192
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "192 passed, 5 deselected"
+}

@@ -1,0 +1,28 @@
+{
+ "instance_id": "horazont_aioxmpp",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "horazont/aioxmpp",
+ "repo_url": "",
+ "commit": "c17303c1df82ef0940e60fc2f5fffbf613d6a542",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 4552,
+  "n_baseline_pass": 4549
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "tests/test_errors.py::TestUserValueError::test_is_value_and_user_error PASSED [  4%]",
+ "baseline": "4549 passed**, 3 failed, 65 skipped"
+}

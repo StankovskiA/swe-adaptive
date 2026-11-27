@@ -1,0 +1,11 @@
+{
+ "instance_id": "snok_drf-openapi-tester",
+ "status": "pending-3.15",
+ "target_python": "3.13",
+ "problem": "ModuleNotFoundError: No module named 'cgi'",
+ "failure_modes": [
+  "c_extension",
+  "stdlib_removed",
+  "no_wheel"
+ ]
+}

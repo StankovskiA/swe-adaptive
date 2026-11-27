@@ -1,0 +1,28 @@
+{
+ "instance_id": "IBM_spacetech-kubesat",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "IBM/spacetech-kubesat",
+ "repo_url": "https://github.com/IBM/spacetech-kubesat",
+ "commit": "e64372cc4cf71d9db7fe2395ba60d93722fccff6",
+ "license": "",
+ "from_env": {
+  "python": "3.8",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 12,
+  "n_baseline_pass": 12
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "error: subprocess-exited-with-error",
+ "baseline": "12 passed"
+}

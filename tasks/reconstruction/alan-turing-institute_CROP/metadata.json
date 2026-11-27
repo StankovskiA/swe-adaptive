@@ -1,0 +1,28 @@
+{
+ "instance_id": "alan-turing-institute_CROP",
+ "task": "reconstruction",
+ "status": "ready",
+ "target_python": "3.15",
+ "repo": "alan-turing-institute/CROP",
+ "repo_url": "",
+ "commit": "649fdc62e61568d1ee7f9b0d931077288993c0ab",
+ "license": "",
+ "from_env": {
+  "python": "",
+  "resolution": "manifest_pins"
+ },
+ "to_env": {
+  "python": "3.15"
+ },
+ "tests": {
+  "framework": "pytest",
+  "command": "pytest",
+  "n_total": 31,
+  "n_baseline_pass": 31
+ },
+ "failure_modes": [
+  "c_extension"
+ ],
+ "problem": "ConftestImportFailure: ModuleNotFoundError: No module named 'cropcore' (from /root/code/tests/conftest.py)",
+ "baseline": "31 passed**, 24 skipped, 19 warnings"
+}
