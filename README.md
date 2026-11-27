@@ -10,8 +10,7 @@ SWE-Adaptive is a repository-level benchmark for adaptive maintenance of Python 
 starts from an archived project and asks for it to be brought to **Python 3.15**, the current latest
 bugfix release.
 
-- **116 instances**: **113 ready tasks** and 3 pending verification.
-- **37 migration failure pairs** and **76 baseline-reconstruction tasks**.
+- **116 verified instances**: **40 migration failure pairs** and **76 baseline-reconstruction tasks**.
 - Historical baselines span Python 3.7--3.12; every target is Python 3.15.
 - Each task ships a baseline Dockerfile, a 3.15 target Dockerfile, a benchmark card and per-task
   metadata.
@@ -33,32 +32,31 @@ accepted units, so their figures are reported separately.
 
 ## Breaking change categories
 
-Primary cause of the 3.15 failure for the 113 ready tasks. Categories are mutually exclusive at the
-primary-cause level; an instance may involve several contributing causes.
+Primary cause of the 3.15 failure for the 116 tasks. Categories are mutually exclusive at the
+primary-cause level; an instance may involve several contributing causes. Percentages are rounded.
 
 | Category | Count | Share |
 |---|---:|---:|
-| C extension / binary build failure (`c_extension`) | 48 | 42% |
-| Legacy setuptools or packaging patterns (`setuptools_legacy`) | 20 | 18% |
+| C extension / binary build failure (`c_extension`) | 48 | 41% |
+| Legacy setuptools or packaging patterns (`setuptools_legacy`) | 20 | 17% |
 | Dependency API removed or changed (`dependency_api`) | 17 | 15% |
-| Build backend or tooling failure (`build_tool`) | 10 | 9% |
+| Build backend or tooling failure (`build_tool`) | 12 | 10% |
 | No binary wheel for Python 3.15 (`no_wheel`) | 7 | 6% |
 | Packaging metadata incompatible with 3.15 (`packaging_metadata`) | 5 | 4% |
-| Standard-library module removed (`stdlib_removed`) | 4 | 4% |
-| Missing test dependency (`missing_test_dependency`) | 2 | 2% |
-| **Total** | **113** | **100%** |
+| Standard-library module removed (`stdlib_removed`) | 4 | 3% |
+| Missing test dependency (`missing_test_dependency`) | 3 | 3% |
+| **Total** | **116** | **100%** |
 
 ## Repository layout
 
 ```
 tasks/
-  index.json                    release index (113 tasks, schema 2.1)
+  index.json                    release index (116 tasks, schema 2.1)
   migration/<instance>/         Dockerfile.baseline
                                 Dockerfile.target      # python:3.15
                                 BENCHMARK.md
                                 metadata.json
   reconstruction/<instance>/    same four files, oracle R1/R2/R3
-  pending-3.15/<instance>/      3 instances awaiting a verified 3.15 build
 schema/instances.schema.json    index schema
 construction/                   construction pipeline and source metadata
 harness/                        patch-only runner and immutable scorer   (pending)
@@ -106,7 +104,6 @@ reproduction commands above are the reference procedure.
 
 ## Known limitations
 
-- 3 instances are pending verification at 3.15 and are excluded from the ready counts.
 - The immutable scorer is not yet implemented (see Evaluation protocol).
 
 ## Citation

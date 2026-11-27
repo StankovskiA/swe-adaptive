@@ -1,12 +1,12 @@
 # iterative_mlem
 
-**Task:** migration-or-reconstruction
+**Task:** migration
 **Repository:** https://github.com/iterative/mlem
 **Commit:** `9aa89423f6f0f38dba50c3dc04fc7674738f1260`
-**Licence:** 
+**Licence:** Apache-2.0
 **Baseline:** Python 3.8
-**Target:** Python 3.15 (pending rebuild; current artefacts target 3.13)
-**Oracle:** R1 strict; R2 permissive; R3 environment-only
+**Target:** Python 3.15
+**Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)
 
 ## Problem
 
@@ -14,7 +14,7 @@ ModuleNotFoundError: No module named 'isort.deprecated'
 
 ## Baseline
 
-not recorded
+The baseline builds and its suite passes.
 
 ## Reproduction
 

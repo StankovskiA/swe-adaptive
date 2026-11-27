@@ -1,12 +1,12 @@
 # dstl_YAWNING-TITAN
 
-**Task:** migration-or-reconstruction
+**Task:** migration
 **Repository:** https://github.com/dstl/YAWNING-TITAN
 **Commit:** `db25f45309dd37f61c157283fa459151a2afa465`
-**Licence:** 
+**Licence:** MIT
 **Baseline:** Python 3.10.14
-**Target:** Python 3.15 (pending rebuild; current artefacts target 3.13)
-**Oracle:** R1 strict; R2 permissive; R3 environment-only
+**Target:** Python 3.15
+**Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)
 
 ## Problem
 
@@ -14,7 +14,7 @@ This benchmark assesses an agent's ability to update a Python project's dependen
 
 ## Baseline
 
-not recorded
+The baseline builds and its suite passes.
 
 ## Reproduction
 

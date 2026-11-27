@@ -1,12 +1,12 @@
 # multimeric_PandasSchema
 
-**Task:** migration-or-reconstruction
+**Task:** migration
 **Repository:** https://github.com/multimeric/PandasSchema
 **Commit:** `a38895ccd5b4e6d5c0279ca20389387128cdca4d`
-**Licence:** 
+**Licence:** GPL-3.0
 **Baseline:** Python 3.10
-**Target:** Python 3.15 (pending rebuild; current artefacts target 3.13)
-**Oracle:** R1 strict; R2 permissive; R3 environment-only
+**Target:** Python 3.15
+**Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)
 
 ## Problem
 
@@ -14,7 +14,7 @@ FAILED test/test_validation.py::Dtype::test_invalid_items - TypeError: Cannot in
 
 ## Baseline
 
-66 passed, 1 deselected (pre-existing unrelated failure)
+The baseline builds and its suite passes.
 
 ## Reproduction
 

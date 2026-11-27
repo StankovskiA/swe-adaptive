@@ -71,7 +71,6 @@ def main() -> None:
             results[name] = {"status": "checkout_failed", "rc": code, "log": str(log_path)}
             RESULTS.write_text(json.dumps(results, indent=1) + "\n", encoding="utf-8")
             log.close(); continue
-        (repo / ".dockerignore").write_text(".git\n", encoding="utf-8")
 
         task = PENDING / name
         code, out, secs = run(["docker", "build", "-q", "-f", str(task / "Dockerfile.baseline"),

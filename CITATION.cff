@@ -10,9 +10,9 @@ license: MIT
 abstract: >
   SWE-Adaptive is a repository-level benchmark for adaptive maintenance of
   Python projects. Given an archived project, the task is to restore it under
-  Python 3.15, the current latest bugfix release. The release contains 113 ready
-  tasks across two task types, migration (failure pairs) and baseline
-  reconstruction, plus 3 instances pending verification at 3.15. Tasks are
+  Python 3.15, the current latest bugfix release. The release contains 116
+  verified tasks across two task types: 40 migration failure pairs and 76
+  baseline reconstruction tasks. Tasks are
   constructed from 13,469 queried archived Python repositories and are released
   with a baseline Dockerfile, a Python 3.15 target Dockerfile, a benchmark card
   and per-task metadata.

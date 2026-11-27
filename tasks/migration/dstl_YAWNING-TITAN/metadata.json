@@ -1,14 +1,19 @@
 {
  "instance_id": "dstl_YAWNING-TITAN",
- "status": "pending-verify",
- "target_python": "3.13",
+ "status": "ready",
+ "target_python": "3.15",
  "problem": "This benchmark assesses an agent's ability to update a Python project's dependencies and source code to support a newer Python version.",
  "failure_modes": [
-  "unclassified"
+  "build_tool"
  ],
  "from_env": {
   "python": "3.10.14"
  },
  "repo_url": "https://github.com/dstl/YAWNING-TITAN",
- "commit": "db25f45309dd37f61c157283fa459151a2afa465"
+ "commit": "db25f45309dd37f61c157283fa459151a2afa465",
+ "task": "migration",
+ "to_env": {
+  "python": "3.15"
+ },
+ "license": "MIT"
 }

@@ -3,18 +3,13 @@
  "generated_at": "2026-11-27",
  "target_python": "3.15",
  "counts": {
-  "migration": 37,
+  "migration": 40,
   "reconstruction": 76,
-  "ready": 113,
-  "pending": 3,
+  "ready": 116,
+  "pending": 0,
   "excluded": 9,
   "total": 116
  },
- "pending": [
-  "dstl_YAWNING-TITAN",
-  "iterative_mlem",
-  "multimeric_PandasSchema"
- ],
  "excluded_already_pass_315": [
   "SebRut_pygrocy",
   "interdotlink_ripe-updater",
@@ -273,6 +268,25 @@
    "baseline": "4 passed, 0 failed"
   },
   {
+   "instance_id": "dstl_YAWNING-TITAN",
+   "status": "ready",
+   "target_python": "3.15",
+   "problem": "This benchmark assesses an agent's ability to update a Python project's dependencies and source code to support a newer Python version.",
+   "failure_modes": [
+    "build_tool"
+   ],
+   "from_env": {
+    "python": "3.10.14"
+   },
+   "repo_url": "https://github.com/dstl/YAWNING-TITAN",
+   "commit": "db25f45309dd37f61c157283fa459151a2afa465",
+   "task": "migration",
+   "to_env": {
+    "python": "3.15"
+   },
+   "license": "MIT"
+  },
+  {
    "instance_id": "eabglobal_juniper",
    "task": "migration",
    "status": "ready",
@@ -439,6 +453,25 @@
    ],
    "problem": "ERROR: No matching distribution found for aries-cloudagent<0.8.0,>=0.7.4",
    "baseline": "48 passed, 0 failed"
+  },
+  {
+   "instance_id": "iterative_mlem",
+   "status": "ready",
+   "target_python": "3.15",
+   "problem": "ModuleNotFoundError: No module named 'isort.deprecated'",
+   "failure_modes": [
+    "missing_test_dependency"
+   ],
+   "from_env": {
+    "python": "3.8"
+   },
+   "repo_url": "https://github.com/iterative/mlem",
+   "commit": "9aa89423f6f0f38dba50c3dc04fc7674738f1260",
+   "task": "migration",
+   "to_env": {
+    "python": "3.15"
+   },
+   "license": "Apache-2.0"
   },
   {
    "instance_id": "JetBrains_projector-installer",
@@ -637,6 +670,25 @@
    ],
    "problem": "ERROR: No matching distribution found for pytest_httpx==0.21.2",
    "baseline": "22 passed, 0 failed"
+  },
+  {
+   "instance_id": "multimeric_PandasSchema",
+   "status": "ready",
+   "target_python": "3.15",
+   "problem": "FAILED test/test_validation.py::Dtype::test_invalid_items - TypeError: Cannot interpret '<U7' as a data type",
+   "failure_modes": [
+    "build_tool"
+   ],
+   "from_env": {
+    "python": "3.10"
+   },
+   "repo_url": "https://github.com/multimeric/PandasSchema",
+   "commit": "a38895ccd5b4e6d5c0279ca20389387128cdca4d",
+   "task": "migration",
+   "to_env": {
+    "python": "3.15"
+   },
+   "license": "GPL-3.0"
   },
   {
    "instance_id": "OpenXbox_xbox-smartglass-core-python",
