@@ -1,0 +1,92 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SWE-Adaptive instance index (v2)",
+  "type": "object",
+  "required": ["schema_version", "instances"],
+  "properties": {
+    "schema_version": { "const": "2.0" },
+    "generated_at": { "type": "string" },
+    "instances": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["instance_id", "repo", "commit", "from_env", "to_env", "tests", "fp", "vs"],
+        "properties": {
+          "instance_id": { "type": "string" },
+          "repo": { "type": "string", "description": "owner/name" },
+          "repo_url": { "type": "string" },
+          "commit": { "type": "string", "description": "40-char git SHA" },
+          "license": { "type": "string" },
+          "selection_cell": { "type": "string", "description": "stratification cell (A_large, B_legacy_pkg, ...)" },
+          "breakage_prior": { "type": "number" },
+          "from_env": {
+            "type": "object",
+            "required": ["python"],
+            "properties": {
+              "python": { "type": "string", "description": "e.g. 3.8" },
+              "resolution": { "enum": ["date_index", "vendored_wheelhouse", "manifest_pins"] }
+            }
+          },
+          "to_env": {
+            "type": "object",
+            "required": ["python"],
+            "properties": { "python": { "type": "string" }, "resolution": { "type": "string" } }
+          },
+          "manifests": { "type": "array", "items": { "type": "string" } },
+          "tests": {
+            "type": "object",
+            "required": ["framework", "command", "n_total"],
+            "properties": {
+              "framework": { "enum": ["pytest", "unittest", "nose", "other"] },
+              "command": { "type": "string" },
+              "n_total": { "type": "integer" },
+              "n_baseline_pass": { "type": "integer" },
+              "n_target_fail": { "type": "integer" },
+              "fail_to_pass": { "type": "array", "items": { "type": "string" } },
+              "pass_to_pass": { "type": "array", "items": { "type": "string" } }
+            }
+          },
+          "failure_modes": {
+            "type": "array",
+            "items": { "enum": ["c_extension", "no_wheel", "setuptools_legacy", "stdlib_removed", "dependency_api", "packaging_metadata", "build_tool", "other"] }
+          },
+          "n_interactions": { "type": "integer", "minimum": 1, "description": "distinct contributing failure modes" },
+          "complexity": {
+            "type": "object",
+            "description": "a-priori instrument D1-D7 (see protocol/complexity_instrument.md)",
+            "properties": {
+              "D1_version_distance": { "type": "number" },
+              "D2_breaking_api_surface": { "type": "integer" },
+              "D3_structural_fanout": { "type": "integer" },
+              "D4_pattern_type": { "enum": ["rename_signature", "semantic", "config_build", "cross_package"] },
+              "D5_edit_exposure": { "type": "integer" },
+              "D6_feedback_type": { "enum": ["build_only", "test_verified", "multi_stage"] },
+              "D7_ecosystem": { "type": "string" }
+            }
+          },
+          "fp": { "type": "boolean", "description": "failure pair: baseline passes, target fails" },
+          "vs": { "type": "boolean", "description": "verified solvable: independent forward fix confirmed" },
+          "vs_evidence": { "type": "string", "description": "who/how the forward fix was verified" },
+          "artifacts": {
+            "type": "object",
+            "properties": {
+              "dockerfile_test": { "type": "string" },
+              "dockerfile_target": { "type": "string" },
+              "dockerfile_grade": { "type": "string", "description": "immutable grader, never shown to the agent" },
+              "benchmark_md": { "type": "string" }
+            }
+          },
+          "provenance": {
+            "type": "object",
+            "properties": {
+              "created_at": { "type": "string" },
+              "base_image_digest": { "type": "string" },
+              "resolved_deps_hash": { "type": "string" },
+              "interventions": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        }
+      }
+    }
+  }
+}

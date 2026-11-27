@@ -2,11 +2,10 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "SWE-Adaptive: A Benchmark Dataset for Agentic Adaptive Maintenance of Python Projects"
-version: 1.0.0
-date-released: "2027-01-01"
-doi: PLACEHOLDER_DOI
-url: "https://github.com/ANONYMOUS/swe-adaptive"
-repository-code: "https://github.com/ANONYMOUS/swe-adaptive"
+version: 2.0.0
+date-released: "2026-11-27"
+url: "https://github.com/StankovskiA/swe-adaptive"
+repository-code: "https://github.com/StankovskiA/swe-adaptive"
 license: MIT
 abstract: >
   SWE-Adaptive is a benchmark dataset operationalising adaptive maintenance
@@ -41,4 +40,4 @@ preferred-citation:
       given-names: "ANONYMOUS"
   collection-title: "Proceedings of the International Conference on Software Engineering (ICSE)"
   year: 2027
-  doi: PLACEHOLDER_DOI
+  

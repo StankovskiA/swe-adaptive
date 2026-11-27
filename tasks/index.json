@@ -1,0 +1,3080 @@
+{
+ "schema_version": "2.1",
+ "generated_at": "2026-11-27",
+ "target_python": "3.15",
+ "counts": {
+  "migration": 33,
+  "reconstruction": 76,
+  "total": 109
+ },
+ "tasks": [
+  {
+   "instance_id": "achimoraites_Python-Image-Converter",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "achimoraites/Python-Image-Converter",
+   "repo_url": "https://github.com/achimoraites/Python-Image-Converter",
+   "commit": "745e51d24abb13adcda9cc5b63d1c50f1c307308",
+   "license": "",
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 12,
+    "n_baseline_pass": 12
+   },
+   "failure_modes": [
+    "build_tool"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "12 passed, 0 failed"
+  },
+  {
+   "instance_id": "Autodesk_aomi",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "Autodesk/aomi",
+   "repo_url": "https://github.com/Autodesk/aomi",
+   "commit": "84da2dfb0424837adf9c4ddc1aa352e942bb7a4a",
+   "license": "",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 46,
+    "n_baseline_pass": 46
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "ModuleNotFoundError: No module named 'pkg_resources'",
+   "baseline": "46 passed, 0 failed"
+  },
+  {
+   "instance_id": "babylonhealth_hmrb",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "babylonhealth/hmrb",
+   "repo_url": "https://github.com/babylonhealth/hmrb",
+   "commit": "a8c5903ac0265e50ca3c4f626f1f7ef78cf07803",
+   "license": "",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 323,
+    "n_baseline_pass": 323
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "323 passed, 0 failed"
+  },
+  {
+   "instance_id": "caltechlibrary_handprint",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "caltechlibrary/handprint",
+   "repo_url": "https://github.com/caltechlibrary/handprint",
+   "commit": "1b84db7eeb40dfaa5e4ced9b2cfdb021c1a1ba68",
+   "license": "",
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 12,
+    "n_baseline_pass": 12
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "ModuleNotFoundError: No module named 'pkg_resources'",
+   "baseline": "12 passed, 0 failed"
+  },
+  {
+   "instance_id": "comtravo_ctparse",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "comtravo/ctparse",
+   "repo_url": "https://github.com/comtravo/ctparse",
+   "commit": "6e7817565829a2875f839f7392f1b896376c2e24",
+   "license": "",
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 479,
+    "n_baseline_pass": 479
+   },
+   "failure_modes": [
+    "stdlib_removed"
+   ],
+   "problem": "ModuleNotFoundError: No module named 'imp'",
+   "baseline": "479 passed, 0 failed"
+  },
+  {
+   "instance_id": "coreofscience_python-wostools",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "coreofscience/python-wostools",
+   "repo_url": "https://github.com/coreofscience/python-wostools",
+   "commit": "ab38b6dd0c4bc742c9082d5e297ed7e3b53f6c12",
+   "license": "",
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 26,
+    "n_baseline_pass": 26
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "26 passed, 0 failed"
+  },
+  {
+   "instance_id": "dhruvmanila_remove-print-statements",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "dhruvmanila/remove-print-statements",
+   "repo_url": "https://github.com/dhruvmanila/remove-print-statements",
+   "commit": "f6a1e2c32e0c63ca939146b942666ba939c237ce",
+   "license": "",
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 41,
+    "n_baseline_pass": 41
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "41 passed, 0 failed"
+  },
+  {
+   "instance_id": "dimaqq_awaitwhat",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "dimaqq/awaitwhat",
+   "repo_url": "https://github.com/dimaqq/awaitwhat",
+   "commit": "66f6f1ca8a124391c8f43efa87e5bd8df6ba7091",
+   "license": "",
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 4,
+    "n_baseline_pass": 4
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "4 passed, 0 failed"
+  },
+  {
+   "instance_id": "eabglobal_juniper",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "eabglobal/juniper",
+   "repo_url": "https://github.com/eabglobal/juniper",
+   "commit": "ea79195591ba7e919c2994f8d346d0646a22cf61",
+   "license": "",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 24,
+    "n_baseline_pass": 24
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "24 passed, 0 failed"
+  },
+  {
+   "instance_id": "engnadeau_pybotics",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "engnadeau/pybotics",
+   "repo_url": "https://github.com/engnadeau/pybotics",
+   "commit": "ab8e188a387447f9ce47aedcfacad487f4d0135a",
+   "license": "",
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 36,
+    "n_baseline_pass": 36
+   },
+   "failure_modes": [
+    "packaging_metadata"
+   ],
+   "problem": "ERROR: Package 'pybotics' requires a different Python: 3.15.0 not in '<3.13,>=3.9'",
+   "baseline": "36 passed, 0 failed"
+  },
+  {
+   "instance_id": "FeatureBaseDB_python-pilosa",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "FeatureBaseDB/python-pilosa",
+   "repo_url": "https://github.com/FeatureBaseDB/python-pilosa",
+   "commit": "ce8945174dd96ad9427d6bf6db9d8b8b3750007c",
+   "license": "",
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 113,
+    "n_baseline_pass": 113
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "ModuleNotFoundError: No module named 'pkg_resources'",
+   "baseline": "113 passed, 0 failed"
+  },
+  {
+   "instance_id": "google_pinject",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "google/pinject",
+   "repo_url": "https://github.com/google/pinject",
+   "commit": "93b7e7a0ef1cf61ae7e267b0ff269024352d0f07",
+   "license": "",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 258,
+    "n_baseline_pass": 258
+   },
+   "failure_modes": [
+    "build_tool"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "258 passed, 0 failed"
+  },
+  {
+   "instance_id": "Gsllchb_Handright",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "Gsllchb/Handright",
+   "repo_url": "https://github.com/Gsllchb/Handright",
+   "commit": "7a52cb0ee8f3d333ab754dd94c0f2d8c3e364b75",
+   "license": "",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 16,
+    "n_baseline_pass": 16
+   },
+   "failure_modes": [
+    "build_tool"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "16 passed, 0 failed"
+  },
+  {
+   "instance_id": "hyperledger-aries_aries-acapy-plugin-toolbox",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "hyperledger-aries/aries-acapy-plugin-toolbox",
+   "repo_url": "https://github.com/hyperledger-aries/aries-acapy-plugin-toolbox",
+   "commit": "9da91c7fbee8dd30aa5807adff984f9b4236174f",
+   "license": "",
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 48,
+    "n_baseline_pass": 48
+   },
+   "failure_modes": [
+    "no_wheel"
+   ],
+   "problem": "ERROR: No matching distribution found for aries-cloudagent<0.8.0,>=0.7.4",
+   "baseline": "48 passed, 0 failed"
+  },
+  {
+   "instance_id": "JetBrains_projector-installer",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "JetBrains/projector-installer",
+   "repo_url": "https://github.com/JetBrains/projector-installer",
+   "commit": "9d926fd75c5463585b900fa505f6b8e243331f46",
+   "license": "",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 39,
+    "n_baseline_pass": 39
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "39 passed, 0 failed"
+  },
+  {
+   "instance_id": "jspahrsummers_adt",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "jspahrsummers/adt",
+   "repo_url": "https://github.com/jspahrsummers/adt",
+   "commit": "32542dac040639c5323ebcb2b7c34560564b0757",
+   "license": "",
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 30,
+    "n_baseline_pass": 30
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "30 passed, 0 failed"
+  },
+  {
+   "instance_id": "keusuanl-sec_Ciphey",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "keusuanl-sec/Ciphey",
+   "repo_url": "",
+   "commit": "a131f6ea97e9f2618e55593c009d9bc01c1e3bd8",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 61,
+    "n_baseline_pass": 61
+   },
+   "failure_modes": [
+    "c_extension",
+    "no_wheel"
+   ],
+   "problem": "ERROR: No matching distribution found for cipheycore<0.4.0,>=0.3.2",
+   "baseline": "61 passed, 0 failed"
+  },
+  {
+   "instance_id": "MaibornWolff_dcos-deploy",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "MaibornWolff/dcos-deploy",
+   "repo_url": "https://github.com/MaibornWolff/dcos-deploy",
+   "commit": "8a512644673abb6781ceae7c895b6bcbbce1ac15",
+   "license": "",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 49,
+    "n_baseline_pass": 49
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "49 passed, 0 failed"
+  },
+  {
+   "instance_id": "MantisAI_hugie",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "MantisAI/hugie",
+   "repo_url": "https://github.com/MantisAI/hugie",
+   "commit": "41d36c93c8b9ea74a1b93883fefd5812e7535bca",
+   "license": "",
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 27,
+    "n_baseline_pass": 27
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "27 passed, 0 failed"
+  },
+  {
+   "instance_id": "markhoerth_dremio_client",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "markhoerth/dremio_client",
+   "repo_url": "https://github.com/markhoerth/dremio_client",
+   "commit": "10e9b22f2cade17d25671b615a04b1c13752593f",
+   "license": "",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 12,
+    "n_baseline_pass": 12
+   },
+   "failure_modes": [
+    "setuptools_legacy",
+    "dependency_api"
+   ],
+   "problem": "| ? | Unknown error \u2014 see raw output above | Investigate manually |",
+   "baseline": "12 passed, 0 failed"
+  },
+  {
+   "instance_id": "mbroton_chatgpt-api",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "mbroton/chatgpt-api",
+   "repo_url": "https://github.com/mbroton/chatgpt-api",
+   "commit": "4f241e82d567b0d0b973e085d8ce2799e9a681f8",
+   "license": "",
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 22,
+    "n_baseline_pass": 22
+   },
+   "failure_modes": [
+    "no_wheel"
+   ],
+   "problem": "ERROR: No matching distribution found for pytest_httpx==0.21.2",
+   "baseline": "22 passed, 0 failed"
+  },
+  {
+   "instance_id": "OpenXbox_xbox-smartglass-core-python",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "OpenXbox/xbox-smartglass-core-python",
+   "repo_url": "https://github.com/OpenXbox/xbox-smartglass-core-python",
+   "commit": "96e1e0a45db347f66101c3df5eec3f7cb92d1236",
+   "license": "",
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 122,
+    "n_baseline_pass": 122
+   },
+   "failure_modes": [
+    "stdlib_removed"
+   ],
+   "problem": "ModuleNotFoundError: No module named 'imp'",
+   "baseline": "122 passed, 0 failed"
+  },
+  {
+   "instance_id": "platers_unitunes",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "platers/unitunes",
+   "repo_url": "https://github.com/platers/unitunes",
+   "commit": "c51139a96f1b7836c6bbcab5a4190b3b342da38c",
+   "license": "",
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 11,
+    "n_baseline_pass": 11
+   },
+   "failure_modes": [
+    "no_wheel"
+   ],
+   "problem": "ERROR: No matching distribution found for dearpygui<2.0.0,>=1.6.2",
+   "baseline": "11 passed, 0 failed"
+  },
+  {
+   "instance_id": "seandstewart_typical",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "seandstewart/typical",
+   "repo_url": "https://github.com/seandstewart/typical",
+   "commit": "25873c57a2ae05c825b57fface21d05305480d85",
+   "license": "",
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 841,
+    "n_baseline_pass": 841
+   },
+   "failure_modes": [
+    "no_wheel"
+   ],
+   "problem": "ERROR: No matching distribution found for numpy==1.21.4",
+   "baseline": "841 passed, 0 failed"
+  },
+  {
+   "instance_id": "spotify_cassandra-medusa",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "spotify/cassandra-medusa",
+   "repo_url": "https://github.com/spotify/cassandra-medusa",
+   "commit": "d286ec420bde09f05d4f0c14b2968ff482067604",
+   "license": "",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 37,
+    "n_baseline_pass": 37
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "ModuleNotFoundError: No module named 'pkg_resources'",
+   "baseline": "37 passed, 0 failed"
+  },
+  {
+   "instance_id": "staticdev_irpf-cei",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "staticdev/irpf-cei",
+   "repo_url": "https://github.com/staticdev/irpf-cei",
+   "commit": "e2f3f793b2866f743207321eb73cc6f3a0a652a0",
+   "license": "",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 47,
+    "n_baseline_pass": 47
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "ModuleNotFoundError: No module named 'pkg_resources'",
+   "baseline": "47 passed, 0 failed"
+  },
+  {
+   "instance_id": "subdownloader_subdownloader",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "subdownloader/subdownloader",
+   "repo_url": "https://github.com/subdownloader/subdownloader",
+   "commit": "a1b5f7827ebbcad8581377a1f0c263966ec859f3",
+   "license": "",
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 27,
+    "n_baseline_pass": 27
+   },
+   "failure_modes": [
+    "build_tool"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "27 passed, 0 failed"
+  },
+  {
+   "instance_id": "swimlane_pyews",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "swimlane/pyews",
+   "repo_url": "https://github.com/swimlane/pyews",
+   "commit": "3492ee4e8db4d61cd949c551752276902c053d7f",
+   "license": "",
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 8,
+    "n_baseline_pass": 8
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "8 passed, 0 failed"
+  },
+  {
+   "instance_id": "thiagokokada_i3pyblocks",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "thiagokokada/i3pyblocks",
+   "repo_url": "https://github.com/thiagokokada/i3pyblocks",
+   "commit": "f91c3972c015dbe59aff1495c8ad1dafa51b79a3",
+   "license": "",
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 63,
+    "n_baseline_pass": 63
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "ModuleNotFoundError: No module named 'pkg_resources'",
+   "baseline": "63 passed, 0 failed"
+  },
+  {
+   "instance_id": "thomasgermain_pymultiMATIC",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "thomasgermain/pymultiMATIC",
+   "repo_url": "https://github.com/thomasgermain/pymultiMATIC",
+   "commit": "b9afe9dbc8d0e22ee2b48952ea52975ac79b6d12",
+   "license": "",
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 259,
+    "n_baseline_pass": 259
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "259 passed, 0 failed"
+  },
+  {
+   "instance_id": "tiangolo_typer-cli",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "tiangolo/typer-cli",
+   "repo_url": "https://github.com/tiangolo/typer-cli",
+   "commit": "36a49a4ec532bc3d6ad138aa46d7e6ac8c092940",
+   "license": "",
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 41,
+    "n_baseline_pass": 41
+   },
+   "failure_modes": [
+    "stdlib_removed"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "41 passed, 0 failed"
+  },
+  {
+   "instance_id": "treethought_flask-assistant",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "treethought/flask-assistant",
+   "repo_url": "https://github.com/treethought/flask-assistant",
+   "commit": "0cb4f20ca60f04e57b36d6eb127b10b403772c78",
+   "license": "",
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 17,
+    "n_baseline_pass": 17
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "ModuleNotFoundError: No module named 'pkg_resources'",
+   "baseline": "17 passed, 0 failed"
+  },
+  {
+   "instance_id": "uvacw_osd2f",
+   "task": "migration",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "uvacw/osd2f",
+   "repo_url": "https://github.com/uvacw/osd2f",
+   "commit": "90fc2882bb386a9d00fd4dfc802aeaabb6371148",
+   "license": "",
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 55,
+    "n_baseline_pass": 55
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "55 passed, 0 failed"
+  },
+  {
+   "instance_id": "aesara-devs_aemcmc",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "aesara-devs/aemcmc",
+   "repo_url": "",
+   "commit": "549406fa090d3e5613e6ed615c7f3902fd444e4e",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 42,
+    "n_baseline_pass": 42
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "42 passed**, 1 deselected, 5 xfailed, 2 warnings"
+  },
+  {
+   "instance_id": "aesara-devs_aeppl",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "aesara-devs/aeppl",
+   "repo_url": "",
+   "commit": "e50360c4501b5757e46f60ecc6620806b11b4f9c",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 373,
+    "n_baseline_pass": 373
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "373 passed**, 11 xfailed, 0 failures"
+  },
+  {
+   "instance_id": "alan-turing-institute_CROP",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "alan-turing-institute/CROP",
+   "repo_url": "",
+   "commit": "649fdc62e61568d1ee7f9b0d931077288993c0ab",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 31,
+    "n_baseline_pass": 31
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "ConftestImportFailure: ModuleNotFoundError: No module named 'cropcore' (from /root/code/tests/conftest.py)",
+   "baseline": "31 passed**, 24 skipped, 19 warnings"
+  },
+  {
+   "instance_id": "alisaifee_jira-cli",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "alisaifee/jira-cli",
+   "repo_url": "",
+   "commit": "1287f860f58a58d4aec69f8b02c55545258d9f25",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 16,
+    "n_baseline_pass": 13
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "problem": "E   AttributeError: module 'urllib3.connectionpool' has no attribute 'VerifiedHTTPSConnection'",
+   "baseline": "13 passed**, 3 failed"
+  },
+  {
+   "instance_id": "amazon-archives_aws-serverlessrepo-python",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "amazon-archives/aws-serverlessrepo-python",
+   "repo_url": "",
+   "commit": "b08cb944d93519e05087fa51993a778623b69ec0",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "unittest",
+    "command": "python -m unittest",
+    "n_total": 63,
+    "n_baseline_pass": 63
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/unit/test_permission_helper.py'.",
+   "baseline": "63 passed**, 0 failed"
+  },
+  {
+   "instance_id": "arjunaskykok_mamba",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "arjunaskykok/mamba",
+   "repo_url": "https://github.com/arjunaskykok/mamba",
+   "commit": "830bc3784d47d01d04be77d68ec594fec9aa4aa6",
+   "license": "",
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 16,
+    "n_baseline_pass": 16
+   },
+   "failure_modes": [
+    "c_extension",
+    "no_wheel"
+   ],
+   "problem": "ERROR: No matching distribution found for blake2b-py<0.2,>=0.1.4",
+   "baseline": "16 passed, 8 deselected"
+  },
+  {
+   "instance_id": "blockworks-foundation_mango-explorer",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "blockworks-foundation/mango-explorer",
+   "repo_url": "",
+   "commit": "38deab45e2ae96dc68926973957cb0fb6ea643e5",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 306,
+    "n_baseline_pass": 306
+   },
+   "failure_modes": [
+    "packaging_metadata"
+   ],
+   "problem": "ERROR: Package 'mango-explorer' requires a different Python: 3.15.0 not in '<3.11,>=3.9'",
+   "baseline": "306 passed**, 1 deselected"
+  },
+  {
+   "instance_id": "cloudant_python-cloudant",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "cloudant/python-cloudant",
+   "repo_url": "",
+   "commit": "1fb0bb577e8fba6dbf95919d1e5f6326057e0b01",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 662,
+    "n_baseline_pass": 174
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/integration/changes_test.py'.",
+   "baseline": "174 passed**, 488 failed, 25 skipped, 26 errors"
+  },
+  {
+   "instance_id": "COALAIP_pycoalaip",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "COALAIP/pycoalaip",
+   "repo_url": "",
+   "commit": "cecc8f6ff4733f0525fafcee63647753e832f0be",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 376,
+    "n_baseline_pass": 152
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "problem": "E   TypeError: object of type 'MarkDecorator' has no len()",
+   "baseline": "152 passed**, 224 failed, 52 skipped, 1 error"
+  },
+  {
+   "instance_id": "criteo_biggraphite",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "criteo/biggraphite",
+   "repo_url": "",
+   "commit": "1f647ada6b3f2b2f3fb4e59d326f73a2c891fc30",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "unittest",
+    "command": "python -m unittest",
+    "n_total": 131,
+    "n_baseline_pass": 131
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_accessor.py'.",
+   "baseline": "131 passed**, 54 skipped, 2 warnings"
+  },
+  {
+   "instance_id": "cuducos_calculadora-do-cidadao",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "cuducos/calculadora-do-cidadao",
+   "repo_url": "",
+   "commit": "dbd15353c1b45159fbf9c80b10e58736e69a1b01",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 126,
+    "n_baseline_pass": 126
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_adapters.py'.",
+   "baseline": "126 passed**, 0 failed, 1 warning"
+  },
+  {
+   "instance_id": "danielgafni_dagster-polars",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "danielgafni/dagster-polars",
+   "repo_url": "",
+   "commit": "535596e85038db9138a621c54ce2147189c49072",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 75,
+    "n_baseline_pass": 22
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "problem": "ImportError while loading conftest '/root/code/tests/conftest.py'.",
+   "baseline": "22 passed**, 53 failed, 5 rerun"
+  },
+  {
+   "instance_id": "DarkCat09_python-aternos",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "DarkCat09/python-aternos",
+   "repo_url": "https://github.com/DarkCat09/python-aternos",
+   "commit": "04ba96108e723b2ef2229255d3be9ea99af1a412",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 7,
+    "n_baseline_pass": 7
+   },
+   "failure_modes": [
+    "c_extension",
+    "no_wheel"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_http.py'.",
+   "baseline": "7 passed, 4 skipped"
+  },
+  {
+   "instance_id": "datafold_sqeleton",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "datafold/sqeleton",
+   "repo_url": "",
+   "commit": "4fc9d366a7b8399ba50d55e419a203f5cc5f27ef",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 45,
+    "n_baseline_pass": 28
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_database.py'.",
+   "baseline": "28 passed**, 17 failed, 1 skipped, 2 errors"
+  },
+  {
+   "instance_id": "datamole-ai_edvart",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "datamole-ai/edvart",
+   "repo_url": "",
+   "commit": "5733bf36868806cf2c09dd5ae6a98cbd3101b0ff",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 145,
+    "n_baseline_pass": 145
+   },
+   "failure_modes": [
+    "packaging_metadata"
+   ],
+   "problem": "ERROR: Package 'edvart' requires a different Python: 3.15.0 not in '<3.13,>=3.9'",
+   "baseline": "145 passed**, 0 failed"
+  },
+  {
+   "instance_id": "datarobot_batch-scoring",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "datarobot/batch-scoring",
+   "repo_url": "https://github.com/datarobot/batch-scoring",
+   "commit": "37cc850036223adfd120b01c153b049bcbb2171c",
+   "license": "",
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 188,
+    "n_baseline_pass": 188
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "188 passed, 2 deselected, 1 xfailed"
+  },
+  {
+   "instance_id": "dephell_dephell",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "dephell/dephell",
+   "repo_url": "https://github.com/dephell/dephell",
+   "commit": "de96f01fcfd8dd620b049369a8ec30dde566c5de",
+   "license": "",
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 324,
+    "n_baseline_pass": 277
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "problem": "ImportError while loading conftest '/root/code/tests/conftest.py'.",
+   "baseline": "277 passed, 2 deselected, 2 xfailed, 4 xpassed, 47 failed"
+  },
+  {
+   "instance_id": "Detrous_darksky",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "Detrous/darksky",
+   "repo_url": "https://github.com/Detrous/darksky",
+   "commit": "70c918e45e559aaed3ba1132c873825bed27a792",
+   "license": "",
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 20,
+    "n_baseline_pass": 20
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_forecast.py'.",
+   "baseline": "20 passed"
+  },
+  {
+   "instance_id": "diogobaeder_pycket",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "diogobaeder/pycket",
+   "repo_url": "https://github.com/diogobaeder/pycket",
+   "commit": "7c8ff4f8b788f4c51ca7a462f7fb41fe1845b080",
+   "license": "",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 38,
+    "n_baseline_pass": 38
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "38 passed"
+  },
+  {
+   "instance_id": "douban_dpark",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "douban/dpark",
+   "repo_url": "https://github.com/douban/dpark",
+   "commit": "02343b8a4f957711f6deda8ce80642878e28f1e3",
+   "license": "",
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 146,
+    "n_baseline_pass": 146
+   },
+   "failure_modes": [
+    "c_extension",
+    "stdlib_removed"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_serialize.py'.",
+   "baseline": "146 passed"
+  },
+  {
+   "instance_id": "dschep_lambda-decorators",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "dschep/lambda-decorators",
+   "repo_url": "",
+   "commit": "29e89c68b6b66a0730d9879d654fd36638d3120e",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 32,
+    "n_baseline_pass": 29
+   },
+   "failure_modes": [
+    "build_tool"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "29 passed**, 3 failed"
+  },
+  {
+   "instance_id": "dungdm93_sqlalchemy-trino",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "dungdm93/sqlalchemy-trino",
+   "repo_url": "",
+   "commit": "b96e43c7745bb56e73e779e7b84c4456ac7047d9",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 0,
+    "n_baseline_pass": 0
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "ImportError while loading conftest '/root/code/conftest.py'.",
+   "baseline": ""
+  },
+  {
+   "instance_id": "encode_databases",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "encode/databases",
+   "repo_url": "",
+   "commit": "ae3fb16f40201d9ed0ed31bea31a289127169568",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 11,
+    "n_baseline_pass": 11
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "E   AssertionError: TEST_DATABASE_URLS is not set.",
+   "baseline": "11 passed**, 0 failed"
+  },
+  {
+   "instance_id": "erik_alexandra",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "erik/alexandra",
+   "repo_url": "https://github.com/erik/alexandra",
+   "commit": "54d5c0b617c4f7dbd26e06128655fa05f850ac1c",
+   "license": "",
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 17,
+    "n_baseline_pass": 17
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "17 passed, 1 skipped, 1 deselected"
+  },
+  {
+   "instance_id": "facebookresearch_higher",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "facebookresearch/higher",
+   "repo_url": "",
+   "commit": "15a247ac06cac0d22601322677daff0dcfff062e",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 174,
+    "n_baseline_pass": 173
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_optim.py'.",
+   "baseline": "173 passed**, 1 failed, 1 warning"
+  },
+  {
+   "instance_id": "facebookresearch_mega",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "facebookresearch/mega",
+   "repo_url": "",
+   "commit": "aeaa4b44592cd1d60a9a34554e359eda2a62b03b",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 79,
+    "n_baseline_pass": 79
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_average_checkpoints.py'.",
+   "baseline": "79 passed**, 11 skipped, 6 warnings"
+  },
+  {
+   "instance_id": "fcakyon_pywhisper",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "fcakyon/pywhisper",
+   "repo_url": "",
+   "commit": "eff71e539198f44a36edb309d5b80fae0fe8ebc9",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 4,
+    "n_baseline_pass": 4
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "ERROR: No matching distribution found for torch",
+   "baseline": "4 passed"
+  },
+  {
+   "instance_id": "FederalLab_OpenFed",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "FederalLab/OpenFed",
+   "repo_url": "",
+   "commit": "d8ae0799da9fdb3449fe1fcd7ed22d88bebe0e5e",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 20,
+    "n_baseline_pass": 20
+   },
+   "failure_modes": [
+    "no_wheel",
+    "dependency_api"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_paillier_crypto.py'.",
+   "baseline": "20 passed**, 1 warning"
+  },
+  {
+   "instance_id": "femueller_python-n26",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "femueller/python-n26",
+   "repo_url": "",
+   "commit": "b988aa021f89fa2d37764e3f01bd7e9980d4834d",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 27,
+    "n_baseline_pass": 26
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": ""
+  },
+  {
+   "instance_id": "gak_pycallgraph",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "gak/pycallgraph",
+   "repo_url": "",
+   "commit": "0fc5e7aef839d92d525e481e547402dcc0b296d5",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 17,
+    "n_baseline_pass": 17
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "E   AttributeError: 'dict' object has no attribute 'iteritems'",
+   "baseline": "17 passed**, 0 failed"
+  },
+  {
+   "instance_id": "gmr_tredis",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "gmr/tredis",
+   "repo_url": "https://github.com/gmr/tredis",
+   "commit": "2e91c6a58a35460be0525c51ac6a98fde3b506ad",
+   "license": "",
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 192,
+    "n_baseline_pass": 192
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "192 passed, 5 deselected"
+  },
+  {
+   "instance_id": "horazont_aioxmpp",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "horazont/aioxmpp",
+   "repo_url": "",
+   "commit": "c17303c1df82ef0940e60fc2f5fffbf613d6a542",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 4552,
+    "n_baseline_pass": 4549
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "tests/test_errors.py::TestUserValueError::test_is_value_and_user_error PASSED [  4%]",
+   "baseline": "4549 passed**, 3 failed, 65 skipped"
+  },
+  {
+   "instance_id": "IBM_spacetech-kubesat",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "IBM/spacetech-kubesat",
+   "repo_url": "https://github.com/IBM/spacetech-kubesat",
+   "commit": "e64372cc4cf71d9db7fe2395ba60d93722fccff6",
+   "license": "",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 12,
+    "n_baseline_pass": 12
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "12 passed"
+  },
+  {
+   "instance_id": "icon-project_loopchain",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "icon-project/loopchain",
+   "repo_url": "",
+   "commit": "41b940e762f8abbffcfdea0da3317c64e6b78ced",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 230,
+    "n_baseline_pass": 230
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "E   ModuleNotFoundError: No module named 'iconsdk'",
+   "baseline": "230 passed**, 24 skipped, 3 xfailed, 14 xpassed, 63 errors, 6 warnings"
+  },
+  {
+   "instance_id": "InseeFrLab_torch-fastText",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "InseeFrLab/torch-fastText",
+   "repo_url": "",
+   "commit": "7c4c827eaa0aacf2c43c951e5d35a52fd3ed2c0d",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 10,
+    "n_baseline_pass": 10
+   },
+   "failure_modes": [
+    "no_wheel"
+   ],
+   "problem": "ERROR: No matching distribution found for torch",
+   "baseline": "10 passed**, 0 failures"
+  },
+  {
+   "instance_id": "iotaledger-archive_iota.py",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "iotaledger-archive/iota.py",
+   "repo_url": "",
+   "commit": "f596c1ac0d9bcbceda1cf6109cd921943a6599b3",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "unittest",
+    "command": "python -m unittest",
+    "n_total": 826,
+    "n_baseline_pass": 826
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "826 passed**, 4 warnings"
+  },
+  {
+   "instance_id": "istresearch_traptor",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "istresearch/traptor",
+   "repo_url": "",
+   "commit": "1dbc9faa7b98bc3ef3cd5a21acb7d8ab7b75652e",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 86,
+    "n_baseline_pass": 86
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "86 passed**, 0 failed"
+  },
+  {
+   "instance_id": "jdowner_gist",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "jdowner/gist",
+   "repo_url": "",
+   "commit": "b967010044f89b366cc7f2ebe981d81d6a3a0c1a",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 64,
+    "n_baseline_pass": 64
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "except ValueError:",
+   "baseline": "64 passed**, 0 failed"
+  },
+  {
+   "instance_id": "jkwill87_stonky",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "jkwill87/stonky",
+   "repo_url": "",
+   "commit": "ec757097b1079b939f26b878ce48447fefcb7f53",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 36,
+    "n_baseline_pass": 34
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_api.py'.",
+   "baseline": ""
+  },
+  {
+   "instance_id": "koaning_whatlies",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "koaning/whatlies",
+   "repo_url": "",
+   "commit": "b7672db9661bf68e9c46b5f06745e051a4f30c3c",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 118,
+    "n_baseline_pass": 118
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_embeddingset.py'.",
+   "baseline": "118 passed**, 324 warnings"
+  },
+  {
+   "instance_id": "LuminosoInsight_exquisite-corpus",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "LuminosoInsight/exquisite-corpus",
+   "repo_url": "",
+   "commit": "3a6201583f40e4f29edb1d913eeb35f164511d78",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 52,
+    "n_baseline_pass": 46
+   },
+   "failure_modes": [
+    "build_tool"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "46 passed**, 6 failed"
+  },
+  {
+   "instance_id": "lyz-code_pydo",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "lyz-code/pydo",
+   "repo_url": "",
+   "commit": "d974eafe8db4adb6dbb1e47d273b7cbbd24dbd7b",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 114,
+    "n_baseline_pass": 114
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "114 passed**, 0 failed"
+  },
+  {
+   "instance_id": "makew0rld_md2gemini",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "makew0rld/md2gemini",
+   "repo_url": "",
+   "commit": "eaa6634d5c0e7c8911e669376eecbadb38124476",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 60,
+    "n_baseline_pass": 59
+   },
+   "failure_modes": [
+    "build_tool"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "59 passed**, 1 failed"
+  },
+  {
+   "instance_id": "metachris_logzero",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "metachris/logzero",
+   "repo_url": "https://github.com/metachris/logzero",
+   "commit": "bc19173105561650bfdd0ae22d1bb0d9dcb1be99",
+   "license": "",
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 25,
+    "n_baseline_pass": 25
+   },
+   "failure_modes": [
+    "stdlib_removed"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "25 passed, 0 failed"
+  },
+  {
+   "instance_id": "microsoft_AdaMix",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "microsoft/AdaMix",
+   "repo_url": "",
+   "commit": "d361e9d6a24cb44d6d6169337128a0cf6feb6e1d",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 1766,
+    "n_baseline_pass": 1542
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "1542 passed**, 224 failed, 4564 skipped, 39 collection errors"
+  },
+  {
+   "instance_id": "mopidy_mopidy-gmusic",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "mopidy/mopidy-gmusic",
+   "repo_url": "https://github.com/mopidy/mopidy-gmusic",
+   "commit": "7d3df06e0d3be21a8581e26c2144c44db62084dd",
+   "license": "",
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 78,
+    "n_baseline_pass": 78
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_extension.py'.",
+   "baseline": "78 passed"
+  },
+  {
+   "instance_id": "moshi4_GBKviz",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "moshi4/GBKviz",
+   "repo_url": "",
+   "commit": "c6ca1b99c27dc4966a45536d462aa98a514ea70c",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 13,
+    "n_baseline_pass": 10
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "problem": "E   TypeError: Descriptors cannot be created directly.",
+   "baseline": "10 passed**, 3 failed, 1 warning"
+  },
+  {
+   "instance_id": "NCAR_PyReshaper",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "NCAR/PyReshaper",
+   "repo_url": "",
+   "commit": "913bc93a07420dadd5ce80d345e39cbe288dddf5",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 106,
+    "n_baseline_pass": 106
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_cli_parallel.py'.",
+   "baseline": "106 passed**, 0 failures"
+  },
+  {
+   "instance_id": "NimbleBoxAI_ChainFury",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "NimbleBoxAI/ChainFury",
+   "repo_url": "",
+   "commit": "866bfb03bba723c4f885a5e59ff08a739c5461c3",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 14,
+    "n_baseline_pass": 14
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_base_chain2.py'.",
+   "baseline": "14 passed**, 0 failures"
+  },
+  {
+   "instance_id": "nums-project_nums",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "nums-project/nums",
+   "repo_url": "",
+   "commit": "f22b157c98c90e2794b7ff53917668d6db4dd448",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 173,
+    "n_baseline_pass": 158
+   },
+   "failure_modes": [
+    "unclassified"
+   ],
+   "problem": "E   ModuleNotFoundError: No module named 'dask'",
+   "baseline": "158 passed**, 15 failed, 11 skipped, 9 errors"
+  },
+  {
+   "instance_id": "openedx-unsupported_bok-choy",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "openedx-unsupported/bok-choy",
+   "repo_url": "",
+   "commit": "8de7fd12ae290dce1b2638b4b470e80a90a88499",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 19,
+    "n_baseline_pass": 19
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "19 passed**, 0 failed"
+  },
+  {
+   "instance_id": "openedx-unsupported_xblock-utils",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "openedx-unsupported/xblock-utils",
+   "repo_url": "",
+   "commit": "7a88cb9b5cc56ff6b23f6ffcb320667b1ea27e92",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 86,
+    "n_baseline_pass": 62
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "62 passed**, 24 failed, 30 warnings"
+  },
+  {
+   "instance_id": "openredact_nerwhal",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "openredact/nerwhal",
+   "repo_url": "",
+   "commit": "7e3f297eca0928ecfcc189496081dd78cec0ac07",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 82,
+    "n_baseline_pass": 75
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "75 passed**, 7 failed, 31 errors"
+  },
+  {
+   "instance_id": "openwisp_django-ipam",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "openwisp/django-ipam",
+   "repo_url": "https://github.com/openwisp/django-ipam",
+   "commit": "4c739f16b52f7ff282201fa1585e7e42284f08e5",
+   "license": "",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 69,
+    "n_baseline_pass": 69
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "69 passed"
+  },
+  {
+   "instance_id": "openwisp_django-netjsongraph",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "openwisp/django-netjsongraph",
+   "repo_url": "https://github.com/openwisp/django-netjsongraph",
+   "commit": "1f6f5a90dd82892d301c29e5bdcc05bcce4ffbcd",
+   "license": "",
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 82,
+    "n_baseline_pass": 82
+   },
+   "failure_modes": [
+    "no_wheel"
+   ],
+   "problem": "ERROR: No matching distribution found for openwisp-utils~=0.5.0",
+   "baseline": "82 passed"
+  },
+  {
+   "instance_id": "Orange-OpenSource_pyDcop",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "Orange-OpenSource/pyDcop",
+   "repo_url": "",
+   "commit": "a51cc3f7d8ef9ee1f863beeca4ad60490862d2ed",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 769,
+    "n_baseline_pass": 769
+   },
+   "failure_modes": [
+    "build_tool"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "769 passed**, 20 skipped, 0 failures"
+  },
+  {
+   "instance_id": "poliastro_poliastro",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "poliastro/poliastro",
+   "repo_url": "",
+   "commit": "21fd7719e89a7d22b4eac63141a60a7f1b01768c",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 1020,
+    "n_baseline_pass": 1006
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_spheroid_location.py'.",
+   "baseline": "1006 passed**, 14 failed, 13 skipped, 8 xfailed, 1 xpassed, 14 warnings"
+  },
+  {
+   "instance_id": "Protean-Labs_subgrounds",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "Protean-Labs/subgrounds",
+   "repo_url": "",
+   "commit": "d22cfd74ccb10b54352544d82febd9bdbce289c4",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 0,
+    "n_baseline_pass": 0
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "problem": "ImportError while loading conftest '/root/code/tests/conftest.py'.",
+   "baseline": ""
+  },
+  {
+   "instance_id": "rhasspy_gruut",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "rhasspy/gruut",
+   "repo_url": "",
+   "commit": "a2187f9dfe472e4aafffcf043bd1a220c057ee9d",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 92,
+    "n_baseline_pass": 92
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "92 passed**, 0 failed, 1 warning"
+  },
+  {
+   "instance_id": "rhasspy_gruut-ipa",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "rhasspy/gruut-ipa",
+   "repo_url": "",
+   "commit": "ec9ae6ce7cca0103d9a563fcde3352f805a8e27e",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 28,
+    "n_baseline_pass": 28
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_accent.py'.",
+   "baseline": "28 passed**"
+  },
+  {
+   "instance_id": "rjagerman_shoelace",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "rjagerman/shoelace",
+   "repo_url": "https://github.com/rjagerman/shoelace",
+   "commit": "96480ab16a7bd396b77dac8a323865ac0a192637",
+   "license": "",
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 33,
+    "n_baseline_pass": 33
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "ImportError while importing test module '/root/code/test/test_dataset.py'.",
+   "baseline": "33 passed"
+  },
+  {
+   "instance_id": "roniemartinez_dude",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "roniemartinez/dude",
+   "repo_url": "",
+   "commit": "85a5fddbe0b55df9e6d6d2376094b46e3fea54f4",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 32,
+    "n_baseline_pass": 32
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "problem": "ImportError while loading conftest '/root/code/tests/conftest.py'.",
+   "baseline": "32 passed**, 0 failures"
+  },
+  {
+   "instance_id": "SpikeInterface_spikeextractors",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "SpikeInterface/spikeextractors",
+   "repo_url": "",
+   "commit": "d24335cc2fa6e407469b790dc8fea2fdadb2b2a3",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 45,
+    "n_baseline_pass": 14
+   },
+   "failure_modes": [
+    "build_tool"
+   ],
+   "problem": "E   FileNotFoundError: [Errno 2] No such file or directory: 'git'",
+   "baseline": "14 passed**, 31 failed (data-dependent), 1 warning"
+  },
+  {
+   "instance_id": "target_matrixprofile-ts",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "target/matrixprofile-ts",
+   "repo_url": "",
+   "commit": "6a6f62b72d351f958118a127e81b20469f13b0e7",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 96,
+    "n_baseline_pass": 96
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "96 passed**, 0 failed, 2 warnings"
+  },
+  {
+   "instance_id": "thanethomson_statik",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "thanethomson/statik",
+   "repo_url": "",
+   "commit": "5d30c646b0190fa6ce13c739739a3c2b94e85775",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 48,
+    "n_baseline_pass": 48
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "48 passed**, 0 failed, 4 warnings"
+  },
+  {
+   "instance_id": "thriftrw_thriftrw-python",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "thriftrw/thriftrw-python",
+   "repo_url": "",
+   "commit": "7afc446a3f474912e79bd1679b6440640c8d4dcf",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 321,
+    "n_baseline_pass": 313
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "313 passed**, 8 failed"
+  },
+  {
+   "instance_id": "tox-dev_tox-travis",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "tox-dev/tox-travis",
+   "repo_url": "",
+   "commit": "fd98366ef28b44e2001f4b491573290f1908be91",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 55,
+    "n_baseline_pass": 55
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "55 passed**, 0 failed, 1 xfailed"
+  },
+  {
+   "instance_id": "transferwise_pipelinewise-tap-postgres",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "transferwise/pipelinewise-tap-postgres",
+   "repo_url": "https://github.com/transferwise/pipelinewise-tap-postgres",
+   "commit": "fa3b75bfb1add98f7c7905e6bcff9ac0b4f779a1",
+   "license": "",
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 112,
+    "n_baseline_pass": 112
+   },
+   "failure_modes": [
+    "packaging_metadata"
+   ],
+   "problem": "ERROR: Package 'pipelinewise-tap-postgres' requires a different Python: 3.15.0 not in '<3.10,>=3.7'",
+   "baseline": "112 passed, 0 failed"
+  },
+  {
+   "instance_id": "tudorelu_pyjuque",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "tudorelu/pyjuque",
+   "repo_url": "",
+   "commit": "100fb4fdbdac7d0e9ce9284de877714595a8b119",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 11,
+    "n_baseline_pass": 10
+   },
+   "failure_modes": [
+    "build_tool"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "10 passed**, 1 failed"
+  },
+  {
+   "instance_id": "verilab_veripress",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "verilab/veripress",
+   "repo_url": "",
+   "commit": "5cb555c037904855e0c9a94fce0eaf867c2e4639",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 52,
+    "n_baseline_pass": 19
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/test_api.py'.",
+   "baseline": "19 passed**, 33 failed, 8 warnings"
+  },
+  {
+   "instance_id": "vicariousinc_PGMax",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "vicariousinc/PGMax",
+   "repo_url": "",
+   "commit": "78a498f619e6294859f765a2b5d79a67ab86e74a",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 22,
+    "n_baseline_pass": 21
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "problem": "ValueError, match=re.escape(\"Expected num_states shape (3,). Got (4,).\")",
+   "baseline": "21 passed**, 1 failed"
+  },
+  {
+   "instance_id": "what-studio_profiling",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "what-studio/profiling",
+   "repo_url": "",
+   "commit": "824ae554b35909ecbb8aead8853429573e70aeee",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 35,
+    "n_baseline_pass": 30
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "30 passed**, 5 failed, 4 skipped, 4 errors, 5 warnings"
+  },
+  {
+   "instance_id": "wkeeling_selenium-wire",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "wkeeling/selenium-wire",
+   "repo_url": "",
+   "commit": "da1b675fe2cc6dae2e3bb959c1ce95eb1c41830b",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 264,
+    "n_baseline_pass": 264
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "264 passed**, 0 failed, 3 warnings"
+  },
+  {
+   "instance_id": "YelpArchive_clusterman",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "YelpArchive/clusterman",
+   "repo_url": "",
+   "commit": "55d0831d80d809b1b1d1a9120712fa6c076cac50",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 489,
+    "n_baseline_pass": 489
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "problem": "error: subprocess-exited-with-error",
+   "baseline": "489 passed**, 95 warnings"
+  },
+  {
+   "instance_id": "YelpArchive_send_nsca",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "YelpArchive/send_nsca",
+   "repo_url": "",
+   "commit": "8ad96b069c2bc200ca38dcc6fad0c7a8b3e47475",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "unittest",
+    "command": "python -m unittest",
+    "n_total": 15,
+    "n_baseline_pass": 15
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "problem": "ImportError while importing test module '/root/code/tests/integration/test_basic.py'.",
+   "baseline": "15 passed**, 0 failed"
+  },
+  {
+   "instance_id": "zmievsa_autograder",
+   "task": "reconstruction",
+   "status": "ready",
+   "target_python": "3.15",
+   "repo": "zmievsa/autograder",
+   "repo_url": "",
+   "commit": "5936028ec5012f6c760eb45d3da2e46d695c5179",
+   "license": "",
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15"
+   },
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 15,
+    "n_baseline_pass": 13
+   },
+   "failure_modes": [
+    "packaging_metadata"
+   ],
+   "problem": "ERROR: Package 'autograder' requires a different Python: 3.15.0 not in '<3.12,>=3.8'",
+   "baseline": "13 passed**, 2 failed, 1 deselected"
+  }
+ ]
+}

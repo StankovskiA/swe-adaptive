@@ -20,10 +20,17 @@ construction/*.log
 construction/rejected_cache.json
 construction/processed_repos.json
 
-# Evaluation run artifacts
-eval/runs/
-eval/*.log
-
 # OS
 .DS_Store
 Thumbs.db
+
+# Secrets
+.env
+.env.local
+
+# Construction clones (kept locally, not part of the release)
+construction/valid_cases/
+construction/success_benchmark/
+construction/skip_passing_review/
+construction/_quarantine_outofscope/
+construction/_quarantine_zerotest/

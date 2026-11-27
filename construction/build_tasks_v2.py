@@ -152,7 +152,7 @@ agent patch to a clean checkout, restores the test tree, and builds this benchma
 
 
 def main() -> None:
-    index = json.loads((ROOT / "eval/instances/instances_v2.json").read_text(encoding="utf-8"))["instances"]
+    index = json.loads((ROOT / "construction/instances_v2.json").read_text(encoding="utf-8"))["instances"]
     by_id = {i["instance_id"]: i for i in index}
     success = {p.name for p in (ROOT / "construction/success_benchmark").iterdir() if p.is_dir()}
     valid = {p.name for p in (ROOT / "construction/valid_cases").iterdir() if p.is_dir()}

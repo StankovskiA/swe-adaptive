@@ -29,12 +29,30 @@ import time
 from datetime import datetime
 from pathlib import Path
 
+# ── Windows-safe stdout (emoji in log lines) ───────────────────────────────────
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:  # noqa: BLE001
+    pass
+
+# ── runtime config (overridden by CLI in main) ─────────────────────────────────
+TARGET_PY = "3.15"                                     # migration destination
+BASELINE_VERSIONS = ("3.12", "3.11", "3.10", "3.9", "3.8", "3.7")   # newest → oldest
+
+
+def target_df_name() -> str:
+    """Target Dockerfile name for the configured target version (e.g. Dockerfile.py315)."""
+    return f"Dockerfile.py{TARGET_PY.replace('.', '')}"
+
+
 # ── paths ──────────────────────────────────────────────────────────────────────
 BASE_DIR         = Path(__file__).parent.resolve()
 SUCCESS_DIR      = BASE_DIR / "success_benchmark"     # 3.13 fails + baseline tests pass
 VALID_CASES_DIR  = BASE_DIR / "valid_cases"           # 3.13 fails + baseline installs but tests need work
 REVIEW_DIR       = BASE_DIR / "skip_passing_review"   # 3.13 already passes — not a benchmark candidate
 WORK_DIR         = BASE_DIR / "_benchmark_work"       # scratch space for clones
+TIMEOUT_DIR      = BASE_DIR / "timeouts"                 # builds that never finished (retry later)
 LOG_PATH         = BASE_DIR / "benchmark_run.log"
 PROCESSED_FILE   = BASE_DIR / "processed_repos.json"
 
@@ -399,11 +417,17 @@ def detect_config(repo_dir: Path, repo_info: dict) -> dict:
 
 # ── Dockerfile generation ───────────────────────────────────────────────────────
 
-def make_dockerfile(python_version: str, cfg: dict, probe: bool = False) -> str:
+def make_dockerfile(python_version: str, cfg: dict, probe: bool = False, cache_mount: bool = True) -> str:
     """
     Generate Dockerfile content.
+
     probe=True  → RUN pytest (build fails on test failure = py313 image)
     probe=False → CMD pytest  (run-time = baseline image)
+
+    cache_mount=True is for the prober's own builds only: the wheel cache lives in
+    BuildKit, not in the image, so image size is unchanged. Published artifacts
+    (Dockerfile.test / Dockerfile.pyNNN) are written with cache_mount=False to stay
+    portable (plain `docker build`, no BuildKit requirement).
     """
     lines = [
         f"FROM python:{python_version}-slim",
@@ -413,9 +437,17 @@ def make_dockerfile(python_version: str, cfg: dict, probe: bool = False) -> str:
     ]
 
     # Dockerfile RUN uses /bin/sh so single-quoted shell expansions work.
-    install_block = ["pip install --no-cache-dir --upgrade pip"] + cfg["install_lines"]
-    joined = " \\\n && ".join(install_block)
-    lines.append(f"RUN {joined}")
+    # The pip cache mount keeps wheels (torch alone is ~2 GB) across the six
+    # baseline builds; --no-cache-dir would defeat it, so it is stripped here.
+    if cache_mount:
+        install_lines = [l.replace("--no-cache-dir ", "") for l in cfg["install_lines"]]
+        install_block = ["pip install --upgrade pip"] + install_lines
+        joined = " \\\n && ".join(install_block)
+        lines.append(f"RUN --mount=type=cache,target=/root/.cache/pip,sharing=shared {joined}")
+    else:
+        install_block = ["pip install --no-cache-dir --upgrade pip"] + cfg["install_lines"]
+        joined = " \\\n && ".join(install_block)
+        lines.append(f"RUN {joined}")
 
     if probe:
         lines.append(f"RUN {cfg['test_cmd']}")
@@ -443,6 +475,19 @@ def docker_build(tag: str, dockerfile_content: str, context: Path, timeout: int 
         return rc, out
     finally:
         tmp_df.unlink(missing_ok=True)
+
+
+def docker_build_cached(tag: str, dockerfile_content: str, context: Path, timeout: int = 1800):
+    """Build with a longer budget and one retry on timeout.
+
+    A timed-out build is *undecidable*, not a failure: slow wheels (torch, scipy)
+    or a cold pip cache can exceed the limit without saying anything about 3.15.
+    """
+    rc, out = docker_build(tag, dockerfile_content, context, timeout=timeout)
+    if rc == -1 and out.strip() == "TIMEOUT":
+        log(f"  build timed out after {timeout}s — retrying with {timeout * 2}s", "WARN")
+        rc, out = docker_build(tag, dockerfile_content, context, timeout=timeout * 2)
+    return rc, out
 
 
 def docker_run(tag: str, timeout: int = 180):
@@ -504,7 +549,9 @@ def generate_benchmark_md(
     py313_output:     str,
     issues:           list,  # list of (pattern, desc, fix)
     baseline_extra_notes: str = "",
+    target_py:        str = None,
 ) -> str:
+    target_py = target_py or TARGET_PY
     repo_name = repo_info["full_name"]
     repo_url  = repo_info.get("url", f"https://github.com/{repo_name}")
 
@@ -564,10 +611,10 @@ All {baseline_passed} tests pass on Python {baseline_version}.
 
 ---
 
-## Python 3.13 (failing)
+## Python {target_py} (failing)
 
-**Docker image:** `Dockerfile.py313`
-**Python version:** 3.13
+**Docker image:** `{target_df_name()}`
+**Python version:** {target_py}
 **Result:** Build/test fails
 {issue_sections}
 ---
@@ -581,6 +628,19 @@ All {baseline_passed} tests pass on Python {baseline_version}.
 
 
 # ── Main per-repo pipeline ──────────────────────────────────────────────────────
+
+def _alt_test_cmds(cfg: dict, repo_dir: Path) -> list:
+    """Alternative test invocations to try when the primary one collects 0 tests."""
+    alts = ["python -m pytest -q"]
+    for d in ("tests", "test"):
+        if (repo_dir / d).exists():
+            alts.append(f"python -m pytest {d} -q")
+            alts.append(f"python -m unittest discover -s {d} -v")
+            break
+    alts.append("pytest -q")
+    base = cfg.get("test_cmd", "")
+    return [a for a in alts if a != base]
+
 
 def process_repo(repo_info: dict, dry_run: bool = False) -> str:
     """
@@ -642,17 +702,28 @@ def process_repo(repo_info: dict, dry_run: bool = False) -> str:
         log("DRY-RUN — stopping here", "WARN")
         return "dry_run"
 
-    # ── 3. Check Python 3.13 installation ────────────────────────────────
+    # ── 3. Check target Python installation ──────────────────────────────
     # Use probe=False (CMD pytest) so we only check installation, not tests.
-    # If the install succeeds, 3.13 is already compatible — not a benchmark.
-    log("▶ Checking Python 3.13 installation…")
-    df313_check = make_dockerfile("3.13", cfg, probe=False)
-    tag313      = f"{tag_base}-py313-check"
-    rc313, out313 = docker_build(tag313, df313_check, repo_dir, timeout=600)
-    docker_rmi(tag313)
+    # If the install succeeds, the target is already compatible — not a benchmark.
+    log(f"▶ Checking Python {TARGET_PY} installation…")
+    df_tgt_check = make_dockerfile(TARGET_PY, cfg, probe=False)
+    tag_tgt      = f"{tag_base}-py{TARGET_PY.replace('.', '')}-check"
+    rc313, out313 = docker_build_cached(tag_tgt, df_tgt_check, repo_dir)
+    docker_rmi(tag_tgt)
+
+    if rc313 != 0 and out313.strip() == "TIMEOUT":
+        # Never turn a timeout into a false positive.
+        log(f"Python {TARGET_PY}: build TIMEOUT after retries — outcome undecidable, deferred", "WARN")
+        TIMEOUT_DIR.mkdir(exist_ok=True)
+        dest_to = TIMEOUT_DIR / short_name
+        if dest_to.exists():
+            rmtree(dest_to)
+        safe_move(repo_dir, dest_to)
+        log(f"Moved to timeouts/{short_name}")
+        return "skip_timeout"
 
     if rc313 == 0:
-        log("Python 3.13: installation PASSED — not a valid benchmark candidate", "WARN")
+        log(f"Python {TARGET_PY}: installation PASSED — not a valid benchmark candidate", "WARN")
         dest_review = REVIEW_DIR / short_name
         if dest_review.exists():
             rmtree(dest_review)
@@ -660,14 +731,14 @@ def process_repo(repo_info: dict, dry_run: bool = False) -> str:
         log(f"Moved to skip_passing_review/{short_name}")
         return "skip_passing"
 
-    log("Python 3.13: installation FAILED (as expected for a benchmark)")
+    log(f"Python {TARGET_PY}: installation FAILED (as expected for a benchmark)")
     issues = analyze(out313)
     for _, desc, fix in issues:
         log(f"  ↳ issue: {desc}")
     if not issues:
         log("  ↳ No known breaking-change pattern matched — unknown install error")
 
-    # ── 4. Baseline: try 3.10 → 3.9 → 3.8 → 3.7 ────────────────────────────
+    # ── 4. Baseline: try BASELINE_VERSIONS (newest → oldest) ──────────────
     # Two-tier result:
     #   valid_install_ver / valid_install_df — first version where install passes
     #   baseline_version  / df_baseline      — first version where install + tests pass
@@ -680,13 +751,18 @@ def process_repo(repo_info: dict, dry_run: bool = False) -> str:
     n_total  = 0
     all_failure_output = ""
 
-    for try_ver in ("3.10", "3.9", "3.8", "3.7"):
+    for try_ver in BASELINE_VERSIONS:
         log(f"▶ Testing baseline on Python {try_ver}…")
         df_try  = make_dockerfile(try_ver, cfg, probe=False)
         tag_try = f"{tag_base}-py{try_ver.replace('.', '')}"
-        rc_build, out_build = docker_build(tag_try, df_try, repo_dir, timeout=600)
+        rc_build, out_build = docker_build_cached(tag_try, df_try, repo_dir)
 
         if rc_build != 0:
+            if out_build.strip() == "TIMEOUT":
+                log(f"Python {try_ver} build TIMEOUT after retries — baseline unusable", "WARN")
+                all_failure_output += out_build
+                docker_rmi(tag_try)
+                continue
             log(f"Python {try_ver} install FAILED — trying lower version", "WARN")
             log(extract_error_snippet(out_build, max_lines=40), "WARN")
             all_failure_output += out_build
@@ -701,6 +777,30 @@ def process_repo(repo_info: dict, dry_run: bool = False) -> str:
         log(f"Python {try_ver} install OK — running tests…")
         rc_run, out_run = docker_run(tag_try, timeout=180)
         docker_rmi(tag_try)
+
+        if rc_run != 0:
+            # Before giving up on this version, retry alternative test invocations.
+            # Many archived repos have a broken/absent pytest config even though the
+            # suite is runnable via `python -m pytest` or unittest discovery.
+            if re.search(r"collected 0 items|no tests ran|ImportError while loading conftest",
+                         out_run):
+                for i, alt in enumerate(_alt_test_cmds(cfg, repo_dir)[:3]):
+                    log(f"  retrying tests with: {alt}")
+                    cfg_alt = dict(cfg)
+                    cfg_alt["test_cmd"] = alt
+                    df_alt = make_dockerfile(try_ver, cfg_alt, probe=False)
+                    tag_alt = f"{tag_try}-alt{i}"
+                    rc_b, _ = docker_build(tag_alt, df_alt, repo_dir, timeout=1800)
+                    if rc_b == 0:
+                        rc_r, out_r = docker_run(tag_alt, timeout=180)
+                        docker_rmi(tag_alt)
+                        if rc_r == 0:
+                            cfg["test_cmd"] = alt
+                            rc_run, out_run = 0, out_r
+                            log(f"  alternative test command succeeded: {alt}")
+                            break
+                    else:
+                        docker_rmi(tag_alt)
 
         if rc_run != 0:
             if re.search(r"collected 0 items|no tests ran", out_run):
@@ -725,6 +825,15 @@ def process_repo(repo_info: dict, dry_run: bool = False) -> str:
             n_total  = sum(int(x) for x in all_nums) if all_nums else n_passed
         else:
             n_total = n_passed
+
+        # A suite that runs zero tests is NOT a valid baseline (e.g. a test command
+        # that silently collects nothing). Keep walking down the versions.
+        if n_total == 0:
+            log(f"Python {try_ver} — 0 tests ran; not a valid baseline", "WARN")
+            valid_test_output = out_run
+            all_failure_output += out_run
+            continue
+
         baseline_version = try_ver
         df_baseline      = df_try
         log(f"Python {try_ver} baseline: {n_passed} passed / {n_total} total ✓")
@@ -732,11 +841,15 @@ def process_repo(repo_info: dict, dry_run: bool = False) -> str:
 
     # ── 5. Route to outcome ───────────────────────────────────────────────
     if baseline_version is not None:
-        # Full success — write all artifacts and move to success_benchmark/
-        (repo_dir / "Dockerfile.test").write_text(df_baseline, encoding="utf-8")
+        # Full success — write all artifacts and move to success_benchmark/.
+        # Artifacts are written WITHOUT the cache mount: they must build under a
+        # plain `docker build` (no BuildKit) when the benchmark is reproduced.
+        (repo_dir / "Dockerfile.test").write_text(
+            make_dockerfile(baseline_version, cfg, probe=False, cache_mount=False), encoding="utf-8")
         log("Wrote Dockerfile.test")
-        (repo_dir / "Dockerfile.py313").write_text(make_dockerfile("3.13", cfg, probe=True), encoding="utf-8")
-        log("Wrote Dockerfile.py313")
+        (repo_dir / target_df_name()).write_text(
+            make_dockerfile(TARGET_PY, cfg, probe=True, cache_mount=False), encoding="utf-8")
+        log(f"Wrote {target_df_name()}")
         bm_md = generate_benchmark_md(
             repo_info        = repo_info,
             baseline_version = baseline_version,
@@ -744,6 +857,7 @@ def process_repo(repo_info: dict, dry_run: bool = False) -> str:
             baseline_total   = n_total,
             py313_output     = out313,
             issues           = issues,
+            target_py        = TARGET_PY,
         )
         (repo_dir / "BENCHMARK.md").write_text(bm_md, encoding="utf-8")
         log("Wrote BENCHMARK.md")
@@ -757,12 +871,14 @@ def process_repo(repo_info: dict, dry_run: bool = False) -> str:
     if valid_install_ver is not None:
         # Install works on some version but tests need manual fixing → valid_cases/
         log(f"Python {valid_install_ver} install OK but tests fail — saving to valid_cases/", "WARN")
-        (repo_dir / "Dockerfile.test").write_text(valid_install_df, encoding="utf-8")
-        (repo_dir / "Dockerfile.py313").write_text(make_dockerfile("3.13", cfg, probe=True), encoding="utf-8")
+        (repo_dir / "Dockerfile.test").write_text(
+            make_dockerfile(valid_install_ver, cfg, probe=False, cache_mount=False), encoding="utf-8")
+        (repo_dir / target_df_name()).write_text(
+            make_dockerfile(TARGET_PY, cfg, probe=True, cache_mount=False), encoding="utf-8")
         skip_reason = categorize_skip_reason(valid_test_output)
         notes = f"""# Valid Case: {repo_name}
 
-**Python 3.13 installation:** FAILS — this repo is a benchmark candidate.
+**Python {TARGET_PY} installation:** FAILS — this repo is a benchmark candidate.
 **Baseline Python {valid_install_ver} installation:** PASSES
 **Baseline tests:** FAIL — needs manual Dockerfile pinning to pass
 
@@ -774,7 +890,7 @@ def process_repo(repo_info: dict, dry_run: bool = False) -> str:
 {extract_error_snippet(valid_test_output).strip()}
 ```
 
-## Why 3.13 installation fails
+## Why {TARGET_PY} installation fails
 
 ```
 {extract_error_snippet(out313).strip()}
@@ -791,7 +907,7 @@ def process_repo(repo_info: dict, dry_run: bool = False) -> str:
     # Nothing installs on any baseline version
     skip_reason = categorize_skip_reason(all_failure_output)
     log(f"SKIP REASON: {skip_reason}", "ERROR")
-    log("No installable baseline found on 3.10 → 3.7 — skipping", "ERROR")
+    log(f"No installable baseline found on {' → '.join(BASELINE_VERSIONS)} — skipping", "ERROR")
     rmtree(repo_dir)
     return "skip_baseline"
 
@@ -837,7 +953,15 @@ def main():
                         help="Path to JSON repos file (default: archived_repos.json next to script).")
     parser.add_argument("--reprocess",   action="store_true",
                         help="Re-process repos even if already recorded in processed_repos.json.")
+    parser.add_argument("--target-py",   default="3.15",
+                        help="Target Python version to migrate to (default: 3.15).")
+    parser.add_argument("--baseline-py", default="3.12,3.11,3.10,3.9,3.8,3.7",
+                        help="Comma-separated baseline versions to try, newest first.")
     args = parser.parse_args()
+
+    global TARGET_PY, BASELINE_VERSIONS
+    TARGET_PY = args.target_py.strip()
+    BASELINE_VERSIONS = tuple(v.strip() for v in args.baseline_py.split(",") if v.strip())
 
     WORK_DIR.mkdir(parents=True, exist_ok=True)
     SUCCESS_DIR.mkdir(parents=True, exist_ok=True)
