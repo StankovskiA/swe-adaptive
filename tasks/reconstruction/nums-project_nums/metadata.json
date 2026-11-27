@@ -21,7 +21,7 @@
   "n_baseline_pass": 158
  },
  "failure_modes": [
-  "unclassified"
+  "missing_test_dependency"
  ],
  "problem": "E   ModuleNotFoundError: No module named 'dask'",
  "baseline": "158 passed**, 15 failed, 11 skipped, 9 errors"

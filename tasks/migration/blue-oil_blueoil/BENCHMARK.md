@@ -1,12 +1,12 @@
 # blue-oil_blueoil
 
-**Task:** migration-or-reconstruction
+**Task:** migration
 **Repository:** https://github.com/blue-oil/blueoil
 **Commit:** `0c9160b524b17482d59ae48a0c11384f1d26dccc`
-**Licence:** 
+**Licence:** Apache-2.0
 **Baseline:** Python 3.8
-**Target:** Python 3.15 (pending rebuild; current artefacts target 3.13)
-**Oracle:** R1 strict; R2 permissive; R3 environment-only
+**Target:** Python 3.15
+**Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)
 
 ## Problem
 
@@ -14,7 +14,7 @@ Expected: AttributeError: module 'configparser' has no attribute 'SafeConfigPars
 
 ## Baseline
 
-25 passed
+baseline builds and the suite passes (verified at 3.15 migration check)
 
 ## Reproduction
 

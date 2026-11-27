@@ -1,12 +1,12 @@
 # snok_drf-openapi-tester
 
-**Task:** migration-or-reconstruction
+**Task:** migration
 **Repository:** https://github.com/snok/drf-openapi-tester
 **Commit:** `8cc933c54620142ef3fadae003d7adba5645fc1e`
-**Licence:** 
+**Licence:** BSD-3-Clause
 **Baseline:** Python 3.10
-**Target:** Python 3.15 (pending rebuild; current artefacts target 3.13)
-**Oracle:** R1 strict; R2 permissive; R3 environment-only
+**Target:** Python 3.15
+**Oracle:** M1 (fail-to-pass); M2 (fail-to-pass + pass-to-pass)
 
 ## Problem
 
@@ -14,7 +14,7 @@ ModuleNotFoundError: No module named 'cgi'
 
 ## Baseline
 
-not recorded
+baseline builds and the suite passes (verified at 3.15 migration check)
 
 ## Reproduction
 

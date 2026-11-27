@@ -1,15 +1,19 @@
 {
  "instance_id": "python-consul_python-consul",
- "status": "pending-verify",
- "target_python": "3.13",
+ "status": "ready",
+ "target_python": "3.15",
  "problem": "AttributeError: module 'pkgutil' has no attribute 'ImpImporter'",
  "failure_modes": [
-  "setuptools_legacy",
   "dependency_api"
  ],
  "from_env": {
   "python": "3.10"
  },
  "repo_url": "https://github.com/python-consul/python-consul",
- "commit": "a91daae20c72625e764c10b5a98010df6b442238"
+ "commit": "a91daae20c72625e764c10b5a98010df6b442238",
+ "task": "migration",
+ "to_env": {
+  "python": "3.15"
+ },
+ "license": "MIT"
 }

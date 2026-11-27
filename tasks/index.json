@@ -3,21 +3,17 @@
  "generated_at": "2026-11-27",
  "target_python": "3.15",
  "counts": {
-  "migration": 33,
+  "migration": 37,
   "reconstruction": 76,
-  "ready": 109,
-  "pending": 7,
+  "ready": 113,
+  "pending": 3,
   "excluded": 9,
   "total": 116
  },
  "pending": [
-  "blue-oil_blueoil",
   "dstl_YAWNING-TITAN",
   "iterative_mlem",
-  "multimeric_PandasSchema",
-  "python-consul_python-consul",
-  "snok_drf-openapi-tester",
-  "socialpoint-labs_sqlbucket"
+  "multimeric_PandasSchema"
  ],
  "excluded_already_pass_315": [
   "SebRut_pygrocy",
@@ -28,6 +24,9 @@
   "natelandau_obsidian-metadata",
   "python-acoustics_python-acoustics",
   "sassoftware_epdb"
+ ],
+ "removed_unavailable": [
+  "microsoft_mysqltoolsservice"
  ],
  "tasks": [
   {
@@ -113,6 +112,25 @@
    ],
    "problem": "error: subprocess-exited-with-error",
    "baseline": "323 passed, 0 failed"
+  },
+  {
+   "instance_id": "blue-oil_blueoil",
+   "status": "ready",
+   "target_python": "3.15",
+   "problem": "Expected: AttributeError: module 'configparser' has no attribute 'SafeConfigParser'",
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "from_env": {
+    "python": "3.8"
+   },
+   "repo_url": "https://github.com/blue-oil/blueoil",
+   "commit": "0c9160b524b17482d59ae48a0c11384f1d26dccc",
+   "task": "migration",
+   "to_env": {
+    "python": "3.15"
+   },
+   "license": "Apache-2.0"
   },
   {
    "instance_id": "caltechlibrary_handprint",
@@ -677,6 +695,25 @@
    "baseline": "11 passed, 0 failed"
   },
   {
+   "instance_id": "python-consul_python-consul",
+   "status": "ready",
+   "target_python": "3.15",
+   "problem": "AttributeError: module 'pkgutil' has no attribute 'ImpImporter'",
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "from_env": {
+    "python": "3.10"
+   },
+   "repo_url": "https://github.com/python-consul/python-consul",
+   "commit": "a91daae20c72625e764c10b5a98010df6b442238",
+   "task": "migration",
+   "to_env": {
+    "python": "3.15"
+   },
+   "license": "MIT"
+  },
+  {
    "instance_id": "seandstewart_typical",
    "task": "migration",
    "status": "ready",
@@ -703,6 +740,44 @@
    ],
    "problem": "ERROR: No matching distribution found for numpy==1.21.4",
    "baseline": "841 passed, 0 failed"
+  },
+  {
+   "instance_id": "snok_drf-openapi-tester",
+   "status": "ready",
+   "target_python": "3.15",
+   "problem": "ModuleNotFoundError: No module named 'cgi'",
+   "failure_modes": [
+    "missing_test_dependency"
+   ],
+   "from_env": {
+    "python": "3.10"
+   },
+   "repo_url": "https://github.com/snok/drf-openapi-tester",
+   "commit": "8cc933c54620142ef3fadae003d7adba5645fc1e",
+   "task": "migration",
+   "to_env": {
+    "python": "3.15"
+   },
+   "license": "BSD-3-Clause"
+  },
+  {
+   "instance_id": "socialpoint-labs_sqlbucket",
+   "status": "ready",
+   "target_python": "3.15",
+   "problem": "AttributeError: 'build_ext' object has no attribute 'cython_sources'",
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "from_env": {
+    "python": "3.10"
+   },
+   "repo_url": "https://github.com/socialpoint-labs/sqlbucket",
+   "commit": "72aa1d8eb627d8822e629aeed531367b5ae41ca0",
+   "task": "migration",
+   "to_env": {
+    "python": "3.15"
+   },
+   "license": "MIT"
   },
   {
    "instance_id": "spotify_cassandra-medusa",
@@ -2360,7 +2435,7 @@
     "n_baseline_pass": 158
    },
    "failure_modes": [
-    "unclassified"
+    "missing_test_dependency"
    ],
    "problem": "E   ModuleNotFoundError: No module named 'dask'",
    "baseline": "158 passed**, 15 failed, 11 skipped, 9 errors"
@@ -3098,8 +3173,5 @@
    "problem": "ERROR: Package 'autograder' requires a different Python: 3.15.0 not in '<3.12,>=3.8'",
    "baseline": "13 passed**, 2 failed, 1 deselected"
   }
- ],
- "removed_unavailable": [
-  "microsoft_mysqltoolsservice"
  ]
 }
