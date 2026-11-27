@@ -16,6 +16,7 @@ env/
 
 # Runtime artifacts from construction pipeline
 construction/*.json
+!construction/instances_v2.json
 construction/*.log
 construction/rejected_cache.json
 construction/processed_repos.json

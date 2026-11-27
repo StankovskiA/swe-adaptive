@@ -1,0 +1,5530 @@
+{
+ "schema_version": "2.0",
+ "generated_at": "2026-10-19",
+ "instances": [
+  {
+   "instance_id": "achimoraites_Python-Image-Converter",
+   "repo": "achimoraites/Python-Image-Converter",
+   "repo_url": "https://github.com/achimoraites/Python-Image-Converter",
+   "commit": "745e51d24abb13adcda9cc5b63d1c50f1c307308",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 12,
+    "n_baseline_pass": 12
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/achimoraites_Python-Image-Converter/Dockerfile.test",
+    "dockerfile_target": "instances/achimoraites_Python-Image-Converter/Dockerfile.py313",
+    "benchmark_md": "instances/achimoraites_Python-Image-Converter/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "aesara-devs_aemcmc",
+   "repo": "aesara-devs/aemcmc",
+   "repo_url": "",
+   "commit": "549406fa090d3e5613e6ed615c7f3902fd444e4e",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 42,
+    "n_baseline_pass": 42
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/aesara-devs_aemcmc/Dockerfile.test",
+    "dockerfile_target": "instances/aesara-devs_aemcmc/Dockerfile.py313",
+    "benchmark_md": "instances/aesara-devs_aemcmc/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "aesara-devs_aeppl",
+   "repo": "aesara-devs/aeppl",
+   "repo_url": "",
+   "commit": "e50360c4501b5757e46f60ecc6620806b11b4f9c",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 373,
+    "n_baseline_pass": 373
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/aesara-devs_aeppl/Dockerfile.test",
+    "dockerfile_target": "instances/aesara-devs_aeppl/Dockerfile.py313",
+    "benchmark_md": "instances/aesara-devs_aeppl/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "alan-turing-institute_CROP",
+   "repo": "alan-turing-institute/CROP",
+   "repo_url": "",
+   "commit": "649fdc62e61568d1ee7f9b0d931077288993c0ab",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 31,
+    "n_baseline_pass": 31
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/alan-turing-institute_CROP/Dockerfile.test",
+    "dockerfile_target": "instances/alan-turing-institute_CROP/Dockerfile.py313",
+    "benchmark_md": "instances/alan-turing-institute_CROP/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "alisaifee_jira-cli",
+   "repo": "alisaifee/jira-cli",
+   "repo_url": "",
+   "commit": "1287f860f58a58d4aec69f8b02c55545258d9f25",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 16,
+    "n_baseline_pass": 13
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/alisaifee_jira-cli/Dockerfile.test",
+    "dockerfile_target": "instances/alisaifee_jira-cli/Dockerfile.py313",
+    "benchmark_md": "instances/alisaifee_jira-cli/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "amazon-archives_aws-serverlessrepo-python",
+   "repo": "amazon-archives/aws-serverlessrepo-python",
+   "repo_url": "",
+   "commit": "b08cb944d93519e05087fa51993a778623b69ec0",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "unittest",
+    "command": "python -m unittest",
+    "n_total": 63,
+    "n_baseline_pass": 63
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/amazon-archives_aws-serverlessrepo-python/Dockerfile.test",
+    "dockerfile_target": "instances/amazon-archives_aws-serverlessrepo-python/Dockerfile.py313",
+    "benchmark_md": "instances/amazon-archives_aws-serverlessrepo-python/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "arjunaskykok_mamba",
+   "repo": "arjunaskykok/mamba",
+   "repo_url": "https://github.com/arjunaskykok/mamba",
+   "commit": "830bc3784d47d01d04be77d68ec594fec9aa4aa6",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 16,
+    "n_baseline_pass": 16
+   },
+   "failure_modes": [
+    "c_extension",
+    "no_wheel"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/arjunaskykok_mamba/Dockerfile.test",
+    "dockerfile_target": "instances/arjunaskykok_mamba/Dockerfile.py313",
+    "benchmark_md": "instances/arjunaskykok_mamba/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "Autodesk_aomi",
+   "repo": "Autodesk/aomi",
+   "repo_url": "https://github.com/Autodesk/aomi",
+   "commit": "84da2dfb0424837adf9c4ddc1aa352e942bb7a4a",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 46,
+    "n_baseline_pass": 46
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/Autodesk_aomi/Dockerfile.test",
+    "dockerfile_target": "instances/Autodesk_aomi/Dockerfile.py313",
+    "benchmark_md": "instances/Autodesk_aomi/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "babylonhealth_hmrb",
+   "repo": "babylonhealth/hmrb",
+   "repo_url": "https://github.com/babylonhealth/hmrb",
+   "commit": "a8c5903ac0265e50ca3c4f626f1f7ef78cf07803",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 323,
+    "n_baseline_pass": 323
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/babylonhealth_hmrb/Dockerfile.test",
+    "dockerfile_target": "instances/babylonhealth_hmrb/Dockerfile.py313",
+    "benchmark_md": "instances/babylonhealth_hmrb/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "blockworks-foundation_mango-explorer",
+   "repo": "blockworks-foundation/mango-explorer",
+   "repo_url": "",
+   "commit": "38deab45e2ae96dc68926973957cb0fb6ea643e5",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 306,
+    "n_baseline_pass": 306
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/blockworks-foundation_mango-explorer/Dockerfile.test",
+    "dockerfile_target": "instances/blockworks-foundation_mango-explorer/Dockerfile.py313",
+    "benchmark_md": "instances/blockworks-foundation_mango-explorer/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "blue-oil_blueoil",
+   "repo": "blue-oil/blueoil",
+   "repo_url": "https://github.com/blue-oil/blueoil",
+   "commit": "0c9160b524b17482d59ae48a0c11384f1d26dccc",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 25,
+    "n_baseline_pass": 25
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/blue-oil_blueoil/Dockerfile.test",
+    "dockerfile_target": "instances/blue-oil_blueoil/Dockerfile.py313",
+    "benchmark_md": "instances/blue-oil_blueoil/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "missing"
+   }
+  },
+  {
+   "instance_id": "caltechlibrary_handprint",
+   "repo": "caltechlibrary/handprint",
+   "repo_url": "https://github.com/caltechlibrary/handprint",
+   "commit": "1b84db7eeb40dfaa5e4ced9b2cfdb021c1a1ba68",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 12,
+    "n_baseline_pass": 12
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/caltechlibrary_handprint/Dockerfile.test",
+    "dockerfile_target": "instances/caltechlibrary_handprint/Dockerfile.py313",
+    "benchmark_md": "instances/caltechlibrary_handprint/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "cloudant_python-cloudant",
+   "repo": "cloudant/python-cloudant",
+   "repo_url": "",
+   "commit": "1fb0bb577e8fba6dbf95919d1e5f6326057e0b01",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 662,
+    "n_baseline_pass": 174
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/cloudant_python-cloudant/Dockerfile.test",
+    "dockerfile_target": "instances/cloudant_python-cloudant/Dockerfile.py313",
+    "benchmark_md": "instances/cloudant_python-cloudant/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "COALAIP_pycoalaip",
+   "repo": "COALAIP/pycoalaip",
+   "repo_url": "",
+   "commit": "cecc8f6ff4733f0525fafcee63647753e832f0be",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 376,
+    "n_baseline_pass": 152
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/COALAIP_pycoalaip/Dockerfile.test",
+    "dockerfile_target": "instances/COALAIP_pycoalaip/Dockerfile.py313",
+    "benchmark_md": "instances/COALAIP_pycoalaip/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "comtravo_ctparse",
+   "repo": "comtravo/ctparse",
+   "repo_url": "https://github.com/comtravo/ctparse",
+   "commit": "6e7817565829a2875f839f7392f1b896376c2e24",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 479,
+    "n_baseline_pass": 479
+   },
+   "failure_modes": [
+    "stdlib_removed"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/comtravo_ctparse/Dockerfile.test",
+    "dockerfile_target": "instances/comtravo_ctparse/Dockerfile.py313",
+    "benchmark_md": "instances/comtravo_ctparse/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "coreofscience_python-wostools",
+   "repo": "coreofscience/python-wostools",
+   "repo_url": "https://github.com/coreofscience/python-wostools",
+   "commit": "ab38b6dd0c4bc742c9082d5e297ed7e3b53f6c12",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 26,
+    "n_baseline_pass": 26
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/coreofscience_python-wostools/Dockerfile.test",
+    "dockerfile_target": "instances/coreofscience_python-wostools/Dockerfile.py313",
+    "benchmark_md": "instances/coreofscience_python-wostools/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "criteo_biggraphite",
+   "repo": "criteo/biggraphite",
+   "repo_url": "",
+   "commit": "1f647ada6b3f2b2f3fb4e59d326f73a2c891fc30",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "unittest",
+    "command": "python -m unittest",
+    "n_total": 131,
+    "n_baseline_pass": 131
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/criteo_biggraphite/Dockerfile.test",
+    "dockerfile_target": "instances/criteo_biggraphite/Dockerfile.py313",
+    "benchmark_md": "instances/criteo_biggraphite/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "cuducos_calculadora-do-cidadao",
+   "repo": "cuducos/calculadora-do-cidadao",
+   "repo_url": "",
+   "commit": "dbd15353c1b45159fbf9c80b10e58736e69a1b01",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 126,
+    "n_baseline_pass": 126
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/cuducos_calculadora-do-cidadao/Dockerfile.test",
+    "dockerfile_target": "instances/cuducos_calculadora-do-cidadao/Dockerfile.py313",
+    "benchmark_md": "instances/cuducos_calculadora-do-cidadao/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "danielgafni_dagster-polars",
+   "repo": "danielgafni/dagster-polars",
+   "repo_url": "",
+   "commit": "535596e85038db9138a621c54ce2147189c49072",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 75,
+    "n_baseline_pass": 22
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/danielgafni_dagster-polars/Dockerfile.test",
+    "dockerfile_target": "instances/danielgafni_dagster-polars/Dockerfile.py313",
+    "benchmark_md": "instances/danielgafni_dagster-polars/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "DarkCat09_python-aternos",
+   "repo": "DarkCat09/python-aternos",
+   "repo_url": "https://github.com/DarkCat09/python-aternos",
+   "commit": "04ba96108e723b2ef2229255d3be9ea99af1a412",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 7,
+    "n_baseline_pass": 7
+   },
+   "failure_modes": [
+    "c_extension",
+    "no_wheel"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/DarkCat09_python-aternos/Dockerfile.test",
+    "dockerfile_target": "instances/DarkCat09_python-aternos/Dockerfile.py313",
+    "benchmark_md": "instances/DarkCat09_python-aternos/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "datafold_sqeleton",
+   "repo": "datafold/sqeleton",
+   "repo_url": "",
+   "commit": "4fc9d366a7b8399ba50d55e419a203f5cc5f27ef",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 45,
+    "n_baseline_pass": 28
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/datafold_sqeleton/Dockerfile.test",
+    "dockerfile_target": "instances/datafold_sqeleton/Dockerfile.py313",
+    "benchmark_md": "instances/datafold_sqeleton/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "datamole-ai_edvart",
+   "repo": "datamole-ai/edvart",
+   "repo_url": "",
+   "commit": "5733bf36868806cf2c09dd5ae6a98cbd3101b0ff",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 145,
+    "n_baseline_pass": 145
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/datamole-ai_edvart/Dockerfile.test",
+    "dockerfile_target": "instances/datamole-ai_edvart/Dockerfile.py313",
+    "benchmark_md": "instances/datamole-ai_edvart/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "datarobot_batch-scoring",
+   "repo": "datarobot/batch-scoring",
+   "repo_url": "https://github.com/datarobot/batch-scoring",
+   "commit": "37cc850036223adfd120b01c153b049bcbb2171c",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 188,
+    "n_baseline_pass": 188
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/datarobot_batch-scoring/Dockerfile.test",
+    "dockerfile_target": "instances/datarobot_batch-scoring/Dockerfile.py313",
+    "benchmark_md": "instances/datarobot_batch-scoring/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "dephell_dephell",
+   "repo": "dephell/dephell",
+   "repo_url": "https://github.com/dephell/dephell",
+   "commit": "de96f01fcfd8dd620b049369a8ec30dde566c5de",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 324,
+    "n_baseline_pass": 277
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/dephell_dephell/Dockerfile.test",
+    "dockerfile_target": "instances/dephell_dephell/Dockerfile.py313",
+    "benchmark_md": "instances/dephell_dephell/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "Detrous_darksky",
+   "repo": "Detrous/darksky",
+   "repo_url": "https://github.com/Detrous/darksky",
+   "commit": "70c918e45e559aaed3ba1132c873825bed27a792",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 20,
+    "n_baseline_pass": 20
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/Detrous_darksky/Dockerfile.test",
+    "dockerfile_target": "instances/Detrous_darksky/Dockerfile.py313",
+    "benchmark_md": "instances/Detrous_darksky/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "dhruvmanila_remove-print-statements",
+   "repo": "dhruvmanila/remove-print-statements",
+   "repo_url": "https://github.com/dhruvmanila/remove-print-statements",
+   "commit": "f6a1e2c32e0c63ca939146b942666ba939c237ce",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 41,
+    "n_baseline_pass": 41
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/dhruvmanila_remove-print-statements/Dockerfile.test",
+    "dockerfile_target": "instances/dhruvmanila_remove-print-statements/Dockerfile.py313",
+    "benchmark_md": "instances/dhruvmanila_remove-print-statements/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "dimaqq_awaitwhat",
+   "repo": "dimaqq/awaitwhat",
+   "repo_url": "https://github.com/dimaqq/awaitwhat",
+   "commit": "66f6f1ca8a124391c8f43efa87e5bd8df6ba7091",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 4,
+    "n_baseline_pass": 4
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/dimaqq_awaitwhat/Dockerfile.test",
+    "dockerfile_target": "instances/dimaqq_awaitwhat/Dockerfile.py313",
+    "benchmark_md": "instances/dimaqq_awaitwhat/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "diogobaeder_pycket",
+   "repo": "diogobaeder/pycket",
+   "repo_url": "https://github.com/diogobaeder/pycket",
+   "commit": "7c8ff4f8b788f4c51ca7a462f7fb41fe1845b080",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 38,
+    "n_baseline_pass": 38
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/diogobaeder_pycket/Dockerfile.test",
+    "dockerfile_target": "instances/diogobaeder_pycket/Dockerfile.py313",
+    "benchmark_md": "instances/diogobaeder_pycket/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "douban_dpark",
+   "repo": "douban/dpark",
+   "repo_url": "https://github.com/douban/dpark",
+   "commit": "02343b8a4f957711f6deda8ce80642878e28f1e3",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 146,
+    "n_baseline_pass": 146
+   },
+   "failure_modes": [
+    "c_extension",
+    "stdlib_removed"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/douban_dpark/Dockerfile.test",
+    "dockerfile_target": "instances/douban_dpark/Dockerfile.py313",
+    "benchmark_md": "instances/douban_dpark/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "dschep_lambda-decorators",
+   "repo": "dschep/lambda-decorators",
+   "repo_url": "",
+   "commit": "29e89c68b6b66a0730d9879d654fd36638d3120e",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 32,
+    "n_baseline_pass": 29
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/dschep_lambda-decorators/Dockerfile.test",
+    "dockerfile_target": "instances/dschep_lambda-decorators/Dockerfile.py313",
+    "benchmark_md": "instances/dschep_lambda-decorators/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "dstl_YAWNING-TITAN",
+   "repo": "dstl/YAWNING-TITAN",
+   "repo_url": "",
+   "commit": "db25f45309dd37f61c157283fa459151a2afa465",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10.14",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 141,
+    "n_baseline_pass": 141
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/dstl_YAWNING-TITAN/Dockerfile.test",
+    "dockerfile_target": "instances/dstl_YAWNING-TITAN/Dockerfile.py313",
+    "benchmark_md": "instances/dstl_YAWNING-TITAN/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "missing"
+   }
+  },
+  {
+   "instance_id": "dungdm93_sqlalchemy-trino",
+   "repo": "dungdm93/sqlalchemy-trino",
+   "repo_url": "",
+   "commit": "b96e43c7745bb56e73e779e7b84c4456ac7047d9",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 0,
+    "n_baseline_pass": 0
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/dungdm93_sqlalchemy-trino/Dockerfile.test",
+    "dockerfile_target": "instances/dungdm93_sqlalchemy-trino/Dockerfile.py313",
+    "benchmark_md": "instances/dungdm93_sqlalchemy-trino/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "eabglobal_juniper",
+   "repo": "eabglobal/juniper",
+   "repo_url": "https://github.com/eabglobal/juniper",
+   "commit": "ea79195591ba7e919c2994f8d346d0646a22cf61",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 24,
+    "n_baseline_pass": 24
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/eabglobal_juniper/Dockerfile.test",
+    "dockerfile_target": "instances/eabglobal_juniper/Dockerfile.py313",
+    "benchmark_md": "instances/eabglobal_juniper/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "encode_databases",
+   "repo": "encode/databases",
+   "repo_url": "",
+   "commit": "ae3fb16f40201d9ed0ed31bea31a289127169568",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 11,
+    "n_baseline_pass": 11
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/encode_databases/Dockerfile.test",
+    "dockerfile_target": "instances/encode_databases/Dockerfile.py313",
+    "benchmark_md": "instances/encode_databases/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "engnadeau_pybotics",
+   "repo": "engnadeau/pybotics",
+   "repo_url": "https://github.com/engnadeau/pybotics",
+   "commit": "ab8e188a387447f9ce47aedcfacad487f4d0135a",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 36,
+    "n_baseline_pass": 36
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/engnadeau_pybotics/Dockerfile.test",
+    "dockerfile_target": "instances/engnadeau_pybotics/Dockerfile.py313",
+    "benchmark_md": "instances/engnadeau_pybotics/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "erik_alexandra",
+   "repo": "erik/alexandra",
+   "repo_url": "https://github.com/erik/alexandra",
+   "commit": "54d5c0b617c4f7dbd26e06128655fa05f850ac1c",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 17,
+    "n_baseline_pass": 17
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/erik_alexandra/Dockerfile.test",
+    "dockerfile_target": "instances/erik_alexandra/Dockerfile.py313",
+    "benchmark_md": "instances/erik_alexandra/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "facebookresearch_higher",
+   "repo": "facebookresearch/higher",
+   "repo_url": "",
+   "commit": "15a247ac06cac0d22601322677daff0dcfff062e",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 174,
+    "n_baseline_pass": 173
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/facebookresearch_higher/Dockerfile.test",
+    "dockerfile_target": "instances/facebookresearch_higher/Dockerfile.py313",
+    "benchmark_md": "instances/facebookresearch_higher/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "facebookresearch_mega",
+   "repo": "facebookresearch/mega",
+   "repo_url": "",
+   "commit": "aeaa4b44592cd1d60a9a34554e359eda2a62b03b",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 79,
+    "n_baseline_pass": 79
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/facebookresearch_mega/Dockerfile.test",
+    "dockerfile_target": "instances/facebookresearch_mega/Dockerfile.py313",
+    "benchmark_md": "instances/facebookresearch_mega/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "fcakyon_pywhisper",
+   "repo": "fcakyon/pywhisper",
+   "repo_url": "",
+   "commit": "eff71e539198f44a36edb309d5b80fae0fe8ebc9",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 4,
+    "n_baseline_pass": 4
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/fcakyon_pywhisper/Dockerfile.test",
+    "dockerfile_target": "instances/fcakyon_pywhisper/Dockerfile.py313",
+    "benchmark_md": "instances/fcakyon_pywhisper/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "FeatureBaseDB_python-pilosa",
+   "repo": "FeatureBaseDB/python-pilosa",
+   "repo_url": "https://github.com/FeatureBaseDB/python-pilosa",
+   "commit": "ce8945174dd96ad9427d6bf6db9d8b8b3750007c",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 113,
+    "n_baseline_pass": 113
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/FeatureBaseDB_python-pilosa/Dockerfile.test",
+    "dockerfile_target": "instances/FeatureBaseDB_python-pilosa/Dockerfile.py313",
+    "benchmark_md": "instances/FeatureBaseDB_python-pilosa/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "FederalLab_OpenFed",
+   "repo": "FederalLab/OpenFed",
+   "repo_url": "",
+   "commit": "d8ae0799da9fdb3449fe1fcd7ed22d88bebe0e5e",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 20,
+    "n_baseline_pass": 20
+   },
+   "failure_modes": [
+    "no_wheel",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/FederalLab_OpenFed/Dockerfile.test",
+    "dockerfile_target": "instances/FederalLab_OpenFed/Dockerfile.py313",
+    "benchmark_md": "instances/FederalLab_OpenFed/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "femueller_python-n26",
+   "repo": "femueller/python-n26",
+   "repo_url": "",
+   "commit": "b988aa021f89fa2d37764e3f01bd7e9980d4834d",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 27,
+    "n_baseline_pass": 26
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/femueller_python-n26/Dockerfile.test",
+    "dockerfile_target": "instances/femueller_python-n26/Dockerfile.py313",
+    "benchmark_md": "instances/femueller_python-n26/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "gak_pycallgraph",
+   "repo": "gak/pycallgraph",
+   "repo_url": "",
+   "commit": "0fc5e7aef839d92d525e481e547402dcc0b296d5",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 17,
+    "n_baseline_pass": 17
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/gak_pycallgraph/Dockerfile.test",
+    "dockerfile_target": "instances/gak_pycallgraph/Dockerfile.py313",
+    "benchmark_md": "instances/gak_pycallgraph/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "gmr_tredis",
+   "repo": "gmr/tredis",
+   "repo_url": "https://github.com/gmr/tredis",
+   "commit": "2e91c6a58a35460be0525c51ac6a98fde3b506ad",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 192,
+    "n_baseline_pass": 192
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/gmr_tredis/Dockerfile.test",
+    "dockerfile_target": "instances/gmr_tredis/Dockerfile.py313",
+    "benchmark_md": "instances/gmr_tredis/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "google_pinject",
+   "repo": "google/pinject",
+   "repo_url": "https://github.com/google/pinject",
+   "commit": "93b7e7a0ef1cf61ae7e267b0ff269024352d0f07",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 258,
+    "n_baseline_pass": 258
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/google_pinject/Dockerfile.test",
+    "dockerfile_target": "instances/google_pinject/Dockerfile.py313",
+    "benchmark_md": "instances/google_pinject/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "Gsllchb_Handright",
+   "repo": "Gsllchb/Handright",
+   "repo_url": "https://github.com/Gsllchb/Handright",
+   "commit": "7a52cb0ee8f3d333ab754dd94c0f2d8c3e364b75",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 16,
+    "n_baseline_pass": 16
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/Gsllchb_Handright/Dockerfile.test",
+    "dockerfile_target": "instances/Gsllchb_Handright/Dockerfile.py313",
+    "benchmark_md": "instances/Gsllchb_Handright/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "horazont_aioxmpp",
+   "repo": "horazont/aioxmpp",
+   "repo_url": "",
+   "commit": "c17303c1df82ef0940e60fc2f5fffbf613d6a542",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 4552,
+    "n_baseline_pass": 4549
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/horazont_aioxmpp/Dockerfile.test",
+    "dockerfile_target": "instances/horazont_aioxmpp/Dockerfile.py313",
+    "benchmark_md": "instances/horazont_aioxmpp/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "hyperledger-aries_aries-acapy-plugin-toolbox",
+   "repo": "hyperledger-aries/aries-acapy-plugin-toolbox",
+   "repo_url": "https://github.com/hyperledger-aries/aries-acapy-plugin-toolbox",
+   "commit": "9da91c7fbee8dd30aa5807adff984f9b4236174f",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 48,
+    "n_baseline_pass": 48
+   },
+   "failure_modes": [
+    "no_wheel"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/hyperledger-aries_aries-acapy-plugin-toolbox/Dockerfile.test",
+    "dockerfile_target": "instances/hyperledger-aries_aries-acapy-plugin-toolbox/Dockerfile.py313",
+    "benchmark_md": "instances/hyperledger-aries_aries-acapy-plugin-toolbox/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "IBM_spacetech-kubesat",
+   "repo": "IBM/spacetech-kubesat",
+   "repo_url": "https://github.com/IBM/spacetech-kubesat",
+   "commit": "e64372cc4cf71d9db7fe2395ba60d93722fccff6",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 12,
+    "n_baseline_pass": 12
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/IBM_spacetech-kubesat/Dockerfile.test",
+    "dockerfile_target": "instances/IBM_spacetech-kubesat/Dockerfile.py313",
+    "benchmark_md": "instances/IBM_spacetech-kubesat/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "icon-project_loopchain",
+   "repo": "icon-project/loopchain",
+   "repo_url": "",
+   "commit": "41b940e762f8abbffcfdea0da3317c64e6b78ced",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 230,
+    "n_baseline_pass": 230
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/icon-project_loopchain/Dockerfile.test",
+    "dockerfile_target": "instances/icon-project_loopchain/Dockerfile.py313",
+    "benchmark_md": "instances/icon-project_loopchain/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "InseeFrLab_torch-fastText",
+   "repo": "InseeFrLab/torch-fastText",
+   "repo_url": "",
+   "commit": "7c4c827eaa0aacf2c43c951e5d35a52fd3ed2c0d",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 10,
+    "n_baseline_pass": 10
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/InseeFrLab_torch-fastText/Dockerfile.test",
+    "dockerfile_target": "instances/InseeFrLab_torch-fastText/Dockerfile.py313",
+    "benchmark_md": "instances/InseeFrLab_torch-fastText/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "interdotlink_ripe-updater",
+   "repo": "interdotlink/ripe-updater",
+   "repo_url": "",
+   "commit": "dc08fddac3a619181cd663d944c19a645b1356ed",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10.20",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 12,
+    "n_baseline_pass": 12
+   },
+   "failure_modes": [
+    "setuptools_legacy",
+    "stdlib_removed"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/interdotlink_ripe-updater/Dockerfile.test",
+    "dockerfile_target": "instances/interdotlink_ripe-updater/Dockerfile.py313",
+    "benchmark_md": "instances/interdotlink_ripe-updater/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "skip_passing"
+   }
+  },
+  {
+   "instance_id": "iotaledger-archive_iota.py",
+   "repo": "iotaledger-archive/iota.py",
+   "repo_url": "",
+   "commit": "f596c1ac0d9bcbceda1cf6109cd921943a6599b3",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "unittest",
+    "command": "python -m unittest",
+    "n_total": 826,
+    "n_baseline_pass": 826
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/iotaledger-archive_iota.py/Dockerfile.test",
+    "dockerfile_target": "instances/iotaledger-archive_iota.py/Dockerfile.py313",
+    "benchmark_md": "instances/iotaledger-archive_iota.py/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "istresearch_traptor",
+   "repo": "istresearch/traptor",
+   "repo_url": "",
+   "commit": "1dbc9faa7b98bc3ef3cd5a21acb7d8ab7b75652e",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 86,
+    "n_baseline_pass": 86
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/istresearch_traptor/Dockerfile.test",
+    "dockerfile_target": "instances/istresearch_traptor/Dockerfile.py313",
+    "benchmark_md": "instances/istresearch_traptor/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "iterative_mlem",
+   "repo": "iterative/mlem",
+   "repo_url": "",
+   "commit": "9aa89423f6f0f38dba50c3dc04fc7674738f1260",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 801,
+    "n_baseline_pass": 801
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/iterative_mlem/Dockerfile.test",
+    "dockerfile_target": "instances/iterative_mlem/Dockerfile.py313",
+    "benchmark_md": "instances/iterative_mlem/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "missing"
+   }
+  },
+  {
+   "instance_id": "jdowner_gist",
+   "repo": "jdowner/gist",
+   "repo_url": "",
+   "commit": "b967010044f89b366cc7f2ebe981d81d6a3a0c1a",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 64,
+    "n_baseline_pass": 64
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/jdowner_gist/Dockerfile.test",
+    "dockerfile_target": "instances/jdowner_gist/Dockerfile.py313",
+    "benchmark_md": "instances/jdowner_gist/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "JetBrains_projector-installer",
+   "repo": "JetBrains/projector-installer",
+   "repo_url": "https://github.com/JetBrains/projector-installer",
+   "commit": "9d926fd75c5463585b900fa505f6b8e243331f46",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 39,
+    "n_baseline_pass": 39
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/JetBrains_projector-installer/Dockerfile.test",
+    "dockerfile_target": "instances/JetBrains_projector-installer/Dockerfile.py313",
+    "benchmark_md": "instances/JetBrains_projector-installer/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "jkwill87_stonky",
+   "repo": "jkwill87/stonky",
+   "repo_url": "",
+   "commit": "ec757097b1079b939f26b878ce48447fefcb7f53",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 36,
+    "n_baseline_pass": 34
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/jkwill87_stonky/Dockerfile.test",
+    "dockerfile_target": "instances/jkwill87_stonky/Dockerfile.py313",
+    "benchmark_md": "instances/jkwill87_stonky/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "jordaneremieff_djantic",
+   "repo": "jordaneremieff/djantic",
+   "repo_url": "",
+   "commit": "2b78e44fed8876967ffbabf866473b846bc77368",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10.20",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 32,
+    "n_baseline_pass": 32
+   },
+   "failure_modes": [
+    "c_extension",
+    "stdlib_removed"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/jordaneremieff_djantic/Dockerfile.test",
+    "dockerfile_target": "instances/jordaneremieff_djantic/Dockerfile.py313",
+    "benchmark_md": "instances/jordaneremieff_djantic/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "skip_passing"
+   }
+  },
+  {
+   "instance_id": "jspahrsummers_adt",
+   "repo": "jspahrsummers/adt",
+   "repo_url": "https://github.com/jspahrsummers/adt",
+   "commit": "32542dac040639c5323ebcb2b7c34560564b0757",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 30,
+    "n_baseline_pass": 30
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/jspahrsummers_adt/Dockerfile.test",
+    "dockerfile_target": "instances/jspahrsummers_adt/Dockerfile.py313",
+    "benchmark_md": "instances/jspahrsummers_adt/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "keusuanl-sec_Ciphey",
+   "repo": "keusuanl-sec/Ciphey",
+   "repo_url": "",
+   "commit": "a131f6ea97e9f2618e55593c009d9bc01c1e3bd8",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 61,
+    "n_baseline_pass": 61
+   },
+   "failure_modes": [
+    "c_extension",
+    "no_wheel"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/keusuanl-sec_Ciphey/Dockerfile.test",
+    "dockerfile_target": "instances/keusuanl-sec_Ciphey/Dockerfile.py313",
+    "benchmark_md": "instances/keusuanl-sec_Ciphey/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "koaning_whatlies",
+   "repo": "koaning/whatlies",
+   "repo_url": "",
+   "commit": "b7672db9661bf68e9c46b5f06745e051a4f30c3c",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 118,
+    "n_baseline_pass": 118
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/koaning_whatlies/Dockerfile.test",
+    "dockerfile_target": "instances/koaning_whatlies/Dockerfile.py313",
+    "benchmark_md": "instances/koaning_whatlies/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "litl_backoff",
+   "repo": "litl/backoff",
+   "repo_url": "https://github.com/litl/backoff",
+   "commit": "d82b23c42d7a7e2402903e71e7a7f03014a00076",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 123,
+    "n_baseline_pass": 123
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/litl_backoff/Dockerfile.test",
+    "dockerfile_target": "instances/litl_backoff/Dockerfile.py313",
+    "benchmark_md": "instances/litl_backoff/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "skip_passing"
+   }
+  },
+  {
+   "instance_id": "LuminosoInsight_exquisite-corpus",
+   "repo": "LuminosoInsight/exquisite-corpus",
+   "repo_url": "",
+   "commit": "3a6201583f40e4f29edb1d913eeb35f164511d78",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 52,
+    "n_baseline_pass": 46
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/LuminosoInsight_exquisite-corpus/Dockerfile.test",
+    "dockerfile_target": "instances/LuminosoInsight_exquisite-corpus/Dockerfile.py313",
+    "benchmark_md": "instances/LuminosoInsight_exquisite-corpus/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "lwinterface_panini",
+   "repo": "lwinterface/panini",
+   "repo_url": "",
+   "commit": "936fa3fdbdcfbf0be9cb8b73a00e2cff4234bc3c",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 70,
+    "n_baseline_pass": 70
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/lwinterface_panini/Dockerfile.test",
+    "dockerfile_target": "instances/lwinterface_panini/Dockerfile.py313",
+    "benchmark_md": "instances/lwinterface_panini/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "skip_passing"
+   }
+  },
+  {
+   "instance_id": "lyz-code_pydo",
+   "repo": "lyz-code/pydo",
+   "repo_url": "",
+   "commit": "d974eafe8db4adb6dbb1e47d273b7cbbd24dbd7b",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 114,
+    "n_baseline_pass": 114
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/lyz-code_pydo/Dockerfile.test",
+    "dockerfile_target": "instances/lyz-code_pydo/Dockerfile.py313",
+    "benchmark_md": "instances/lyz-code_pydo/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "MaibornWolff_dcos-deploy",
+   "repo": "MaibornWolff/dcos-deploy",
+   "repo_url": "https://github.com/MaibornWolff/dcos-deploy",
+   "commit": "8a512644673abb6781ceae7c895b6bcbbce1ac15",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 49,
+    "n_baseline_pass": 49
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/MaibornWolff_dcos-deploy/Dockerfile.test",
+    "dockerfile_target": "instances/MaibornWolff_dcos-deploy/Dockerfile.py313",
+    "benchmark_md": "instances/MaibornWolff_dcos-deploy/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "makew0rld_md2gemini",
+   "repo": "makew0rld/md2gemini",
+   "repo_url": "",
+   "commit": "eaa6634d5c0e7c8911e669376eecbadb38124476",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 60,
+    "n_baseline_pass": 59
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/makew0rld_md2gemini/Dockerfile.test",
+    "dockerfile_target": "instances/makew0rld_md2gemini/Dockerfile.py313",
+    "benchmark_md": "instances/makew0rld_md2gemini/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "MantisAI_hugie",
+   "repo": "MantisAI/hugie",
+   "repo_url": "https://github.com/MantisAI/hugie",
+   "commit": "41d36c93c8b9ea74a1b93883fefd5812e7535bca",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 27,
+    "n_baseline_pass": 27
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/MantisAI_hugie/Dockerfile.test",
+    "dockerfile_target": "instances/MantisAI_hugie/Dockerfile.py313",
+    "benchmark_md": "instances/MantisAI_hugie/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "markhoerth_dremio_client",
+   "repo": "markhoerth/dremio_client",
+   "repo_url": "https://github.com/markhoerth/dremio_client",
+   "commit": "10e9b22f2cade17d25671b615a04b1c13752593f",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 12,
+    "n_baseline_pass": 12
+   },
+   "failure_modes": [
+    "setuptools_legacy",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/markhoerth_dremio_client/Dockerfile.test",
+    "dockerfile_target": "instances/markhoerth_dremio_client/Dockerfile.py313",
+    "benchmark_md": "instances/markhoerth_dremio_client/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "mbroton_chatgpt-api",
+   "repo": "mbroton/chatgpt-api",
+   "repo_url": "https://github.com/mbroton/chatgpt-api",
+   "commit": "4f241e82d567b0d0b973e085d8ce2799e9a681f8",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 22,
+    "n_baseline_pass": 22
+   },
+   "failure_modes": [
+    "no_wheel"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/mbroton_chatgpt-api/Dockerfile.test",
+    "dockerfile_target": "instances/mbroton_chatgpt-api/Dockerfile.py313",
+    "benchmark_md": "instances/mbroton_chatgpt-api/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "metachris_logzero",
+   "repo": "metachris/logzero",
+   "repo_url": "https://github.com/metachris/logzero",
+   "commit": "bc19173105561650bfdd0ae22d1bb0d9dcb1be99",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 25,
+    "n_baseline_pass": 25
+   },
+   "failure_modes": [
+    "stdlib_removed"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/metachris_logzero/Dockerfile.test",
+    "dockerfile_target": "instances/metachris_logzero/Dockerfile.py313",
+    "benchmark_md": "instances/metachris_logzero/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "microsoft_AdaMix",
+   "repo": "microsoft/AdaMix",
+   "repo_url": "",
+   "commit": "d361e9d6a24cb44d6d6169337128a0cf6feb6e1d",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 1766,
+    "n_baseline_pass": 1542
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/microsoft_AdaMix/Dockerfile.test",
+    "dockerfile_target": "instances/microsoft_AdaMix/Dockerfile.py313",
+    "benchmark_md": "instances/microsoft_AdaMix/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "microsoft_mysqltoolsservice",
+   "repo": "microsoft/mysqltoolsservice",
+   "repo_url": "",
+   "commit": "",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 592,
+    "n_baseline_pass": 443
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/microsoft_mysqltoolsservice/Dockerfile.test",
+    "dockerfile_target": "instances/microsoft_mysqltoolsservice/Dockerfile.py313",
+    "benchmark_md": "instances/microsoft_mysqltoolsservice/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "missing"
+   }
+  },
+  {
+   "instance_id": "mopidy_mopidy-gmusic",
+   "repo": "mopidy/mopidy-gmusic",
+   "repo_url": "https://github.com/mopidy/mopidy-gmusic",
+   "commit": "7d3df06e0d3be21a8581e26c2144c44db62084dd",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 78,
+    "n_baseline_pass": 78
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/mopidy_mopidy-gmusic/Dockerfile.test",
+    "dockerfile_target": "instances/mopidy_mopidy-gmusic/Dockerfile.py313",
+    "benchmark_md": "instances/mopidy_mopidy-gmusic/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "moshi4_GBKviz",
+   "repo": "moshi4/GBKviz",
+   "repo_url": "",
+   "commit": "c6ca1b99c27dc4966a45536d462aa98a514ea70c",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 13,
+    "n_baseline_pass": 10
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/moshi4_GBKviz/Dockerfile.test",
+    "dockerfile_target": "instances/moshi4_GBKviz/Dockerfile.py313",
+    "benchmark_md": "instances/moshi4_GBKviz/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "multimeric_PandasSchema",
+   "repo": "multimeric/PandasSchema",
+   "repo_url": "",
+   "commit": "a38895ccd5b4e6d5c0279ca20389387128cdca4d",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 69,
+    "n_baseline_pass": 66
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/multimeric_PandasSchema/Dockerfile.test",
+    "dockerfile_target": "instances/multimeric_PandasSchema/Dockerfile.py313",
+    "benchmark_md": "instances/multimeric_PandasSchema/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "missing"
+   }
+  },
+  {
+   "instance_id": "natelandau_obsidian-metadata",
+   "repo": "natelandau/obsidian-metadata",
+   "repo_url": "https://github.com/natelandau/obsidian-metadata",
+   "commit": "42083f3dc3f07d812c9cd499174f410ba83d057b",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 0,
+    "n_baseline_pass": 0
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/natelandau_obsidian-metadata/Dockerfile.test",
+    "dockerfile_target": "instances/natelandau_obsidian-metadata/Dockerfile.py313",
+    "benchmark_md": "instances/natelandau_obsidian-metadata/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "skip_passing"
+   }
+  },
+  {
+   "instance_id": "NCAR_PyReshaper",
+   "repo": "NCAR/PyReshaper",
+   "repo_url": "",
+   "commit": "913bc93a07420dadd5ce80d345e39cbe288dddf5",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 106,
+    "n_baseline_pass": 106
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/NCAR_PyReshaper/Dockerfile.test",
+    "dockerfile_target": "instances/NCAR_PyReshaper/Dockerfile.py313",
+    "benchmark_md": "instances/NCAR_PyReshaper/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "NimbleBoxAI_ChainFury",
+   "repo": "NimbleBoxAI/ChainFury",
+   "repo_url": "",
+   "commit": "866bfb03bba723c4f885a5e59ff08a739c5461c3",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 14,
+    "n_baseline_pass": 14
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/NimbleBoxAI_ChainFury/Dockerfile.test",
+    "dockerfile_target": "instances/NimbleBoxAI_ChainFury/Dockerfile.py313",
+    "benchmark_md": "instances/NimbleBoxAI_ChainFury/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "nums-project_nums",
+   "repo": "nums-project/nums",
+   "repo_url": "",
+   "commit": "f22b157c98c90e2794b7ff53917668d6db4dd448",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 173,
+    "n_baseline_pass": 158
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/nums-project_nums/Dockerfile.test",
+    "dockerfile_target": "instances/nums-project_nums/Dockerfile.py313",
+    "benchmark_md": "instances/nums-project_nums/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "openedx-unsupported_bok-choy",
+   "repo": "openedx-unsupported/bok-choy",
+   "repo_url": "",
+   "commit": "8de7fd12ae290dce1b2638b4b470e80a90a88499",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 19,
+    "n_baseline_pass": 19
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/openedx-unsupported_bok-choy/Dockerfile.test",
+    "dockerfile_target": "instances/openedx-unsupported_bok-choy/Dockerfile.py313",
+    "benchmark_md": "instances/openedx-unsupported_bok-choy/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "openedx-unsupported_xblock-utils",
+   "repo": "openedx-unsupported/xblock-utils",
+   "repo_url": "",
+   "commit": "7a88cb9b5cc56ff6b23f6ffcb320667b1ea27e92",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 86,
+    "n_baseline_pass": 62
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/openedx-unsupported_xblock-utils/Dockerfile.test",
+    "dockerfile_target": "instances/openedx-unsupported_xblock-utils/Dockerfile.py313",
+    "benchmark_md": "instances/openedx-unsupported_xblock-utils/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "openredact_nerwhal",
+   "repo": "openredact/nerwhal",
+   "repo_url": "",
+   "commit": "7e3f297eca0928ecfcc189496081dd78cec0ac07",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 82,
+    "n_baseline_pass": 75
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/openredact_nerwhal/Dockerfile.test",
+    "dockerfile_target": "instances/openredact_nerwhal/Dockerfile.py313",
+    "benchmark_md": "instances/openredact_nerwhal/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "openwisp_django-ipam",
+   "repo": "openwisp/django-ipam",
+   "repo_url": "https://github.com/openwisp/django-ipam",
+   "commit": "4c739f16b52f7ff282201fa1585e7e42284f08e5",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 69,
+    "n_baseline_pass": 69
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/openwisp_django-ipam/Dockerfile.test",
+    "dockerfile_target": "instances/openwisp_django-ipam/Dockerfile.py313",
+    "benchmark_md": "instances/openwisp_django-ipam/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "openwisp_django-netjsongraph",
+   "repo": "openwisp/django-netjsongraph",
+   "repo_url": "https://github.com/openwisp/django-netjsongraph",
+   "commit": "1f6f5a90dd82892d301c29e5bdcc05bcce4ffbcd",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 82,
+    "n_baseline_pass": 82
+   },
+   "failure_modes": [
+    "no_wheel"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/openwisp_django-netjsongraph/Dockerfile.test",
+    "dockerfile_target": "instances/openwisp_django-netjsongraph/Dockerfile.py313",
+    "benchmark_md": "instances/openwisp_django-netjsongraph/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "OpenXbox_xbox-smartglass-core-python",
+   "repo": "OpenXbox/xbox-smartglass-core-python",
+   "repo_url": "https://github.com/OpenXbox/xbox-smartglass-core-python",
+   "commit": "96e1e0a45db347f66101c3df5eec3f7cb92d1236",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 122,
+    "n_baseline_pass": 122
+   },
+   "failure_modes": [
+    "stdlib_removed"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/OpenXbox_xbox-smartglass-core-python/Dockerfile.test",
+    "dockerfile_target": "instances/OpenXbox_xbox-smartglass-core-python/Dockerfile.py313",
+    "benchmark_md": "instances/OpenXbox_xbox-smartglass-core-python/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "Orange-OpenSource_pyDcop",
+   "repo": "Orange-OpenSource/pyDcop",
+   "repo_url": "",
+   "commit": "a51cc3f7d8ef9ee1f863beeca4ad60490862d2ed",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 769,
+    "n_baseline_pass": 769
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/Orange-OpenSource_pyDcop/Dockerfile.test",
+    "dockerfile_target": "instances/Orange-OpenSource_pyDcop/Dockerfile.py313",
+    "benchmark_md": "instances/Orange-OpenSource_pyDcop/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "platers_unitunes",
+   "repo": "platers/unitunes",
+   "repo_url": "https://github.com/platers/unitunes",
+   "commit": "c51139a96f1b7836c6bbcab5a4190b3b342da38c",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 11,
+    "n_baseline_pass": 11
+   },
+   "failure_modes": [
+    "no_wheel"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/platers_unitunes/Dockerfile.test",
+    "dockerfile_target": "instances/platers_unitunes/Dockerfile.py313",
+    "benchmark_md": "instances/platers_unitunes/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "poliastro_poliastro",
+   "repo": "poliastro/poliastro",
+   "repo_url": "",
+   "commit": "21fd7719e89a7d22b4eac63141a60a7f1b01768c",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 1020,
+    "n_baseline_pass": 1006
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/poliastro_poliastro/Dockerfile.test",
+    "dockerfile_target": "instances/poliastro_poliastro/Dockerfile.py313",
+    "benchmark_md": "instances/poliastro_poliastro/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "Protean-Labs_subgrounds",
+   "repo": "Protean-Labs/subgrounds",
+   "repo_url": "",
+   "commit": "d22cfd74ccb10b54352544d82febd9bdbce289c4",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 0,
+    "n_baseline_pass": 0
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/Protean-Labs_subgrounds/Dockerfile.test",
+    "dockerfile_target": "instances/Protean-Labs_subgrounds/Dockerfile.py313",
+    "benchmark_md": "instances/Protean-Labs_subgrounds/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "python-acoustics_python-acoustics",
+   "repo": "python-acoustics/python-acoustics",
+   "repo_url": "https://github.com/python-acoustics/python-acoustics",
+   "commit": "99d79206159b822ea2f4e9d27c8b2fbfeb704d38",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 381,
+    "n_baseline_pass": 381
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/python-acoustics_python-acoustics/Dockerfile.test",
+    "dockerfile_target": "instances/python-acoustics_python-acoustics/Dockerfile.py313",
+    "benchmark_md": "instances/python-acoustics_python-acoustics/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "skip_passing"
+   }
+  },
+  {
+   "instance_id": "python-consul_python-consul",
+   "repo": "python-consul/python-consul",
+   "repo_url": "",
+   "commit": "a91daae20c72625e764c10b5a98010df6b442238",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 0,
+    "n_baseline_pass": 0
+   },
+   "failure_modes": [
+    "setuptools_legacy",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/python-consul_python-consul/Dockerfile.test",
+    "dockerfile_target": "instances/python-consul_python-consul/Dockerfile.py313",
+    "benchmark_md": "instances/python-consul_python-consul/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "missing"
+   }
+  },
+  {
+   "instance_id": "rhasspy_gruut",
+   "repo": "rhasspy/gruut",
+   "repo_url": "",
+   "commit": "a2187f9dfe472e4aafffcf043bd1a220c057ee9d",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 92,
+    "n_baseline_pass": 92
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/rhasspy_gruut/Dockerfile.test",
+    "dockerfile_target": "instances/rhasspy_gruut/Dockerfile.py313",
+    "benchmark_md": "instances/rhasspy_gruut/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "rhasspy_gruut-ipa",
+   "repo": "rhasspy/gruut-ipa",
+   "repo_url": "",
+   "commit": "ec9ae6ce7cca0103d9a563fcde3352f805a8e27e",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 28,
+    "n_baseline_pass": 28
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/rhasspy_gruut-ipa/Dockerfile.test",
+    "dockerfile_target": "instances/rhasspy_gruut-ipa/Dockerfile.py313",
+    "benchmark_md": "instances/rhasspy_gruut-ipa/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "rjagerman_shoelace",
+   "repo": "rjagerman/shoelace",
+   "repo_url": "https://github.com/rjagerman/shoelace",
+   "commit": "96480ab16a7bd396b77dac8a323865ac0a192637",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 33,
+    "n_baseline_pass": 33
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/rjagerman_shoelace/Dockerfile.test",
+    "dockerfile_target": "instances/rjagerman_shoelace/Dockerfile.py313",
+    "benchmark_md": "instances/rjagerman_shoelace/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "roniemartinez_dude",
+   "repo": "roniemartinez/dude",
+   "repo_url": "",
+   "commit": "85a5fddbe0b55df9e6d6d2376094b46e3fea54f4",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 32,
+    "n_baseline_pass": 32
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/roniemartinez_dude/Dockerfile.test",
+    "dockerfile_target": "instances/roniemartinez_dude/Dockerfile.py313",
+    "benchmark_md": "instances/roniemartinez_dude/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "sassoftware_epdb",
+   "repo": "sassoftware/epdb",
+   "repo_url": "https://github.com/sassoftware/epdb",
+   "commit": "903fc31cd5944d6f7c5ca57ea2aef5367c51309d",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 15,
+    "n_baseline_pass": 15
+   },
+   "failure_modes": [
+    "stdlib_removed",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/sassoftware_epdb/Dockerfile.test",
+    "dockerfile_target": "instances/sassoftware_epdb/Dockerfile.py313",
+    "benchmark_md": "instances/sassoftware_epdb/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "skip_passing"
+   }
+  },
+  {
+   "instance_id": "seandstewart_typical",
+   "repo": "seandstewart/typical",
+   "repo_url": "https://github.com/seandstewart/typical",
+   "commit": "25873c57a2ae05c825b57fface21d05305480d85",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 841,
+    "n_baseline_pass": 841
+   },
+   "failure_modes": [
+    "no_wheel"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/seandstewart_typical/Dockerfile.test",
+    "dockerfile_target": "instances/seandstewart_typical/Dockerfile.py313",
+    "benchmark_md": "instances/seandstewart_typical/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "SebRut_pygrocy",
+   "repo": "SebRut/pygrocy",
+   "repo_url": "https://github.com/SebRut/pygrocy",
+   "commit": "9db6f6186f6484f989f0533e01f474976953232e",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 125,
+    "n_baseline_pass": 125
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/SebRut_pygrocy/Dockerfile.test",
+    "dockerfile_target": "instances/SebRut_pygrocy/Dockerfile.py313",
+    "benchmark_md": "instances/SebRut_pygrocy/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "skip_passing"
+   }
+  },
+  {
+   "instance_id": "snok_drf-openapi-tester",
+   "repo": "snok/drf-openapi-tester",
+   "repo_url": "",
+   "commit": "8cc933c54620142ef3fadae003d7adba5645fc1e",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 177,
+    "n_baseline_pass": 177
+   },
+   "failure_modes": [
+    "c_extension",
+    "stdlib_removed",
+    "no_wheel"
+   ],
+   "n_interactions": 3,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/snok_drf-openapi-tester/Dockerfile.test",
+    "dockerfile_target": "instances/snok_drf-openapi-tester/Dockerfile.py313",
+    "benchmark_md": "instances/snok_drf-openapi-tester/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "missing"
+   }
+  },
+  {
+   "instance_id": "socialpoint-labs_sqlbucket",
+   "repo": "socialpoint-labs/sqlbucket",
+   "repo_url": "",
+   "commit": "72aa1d8eb627d8822e629aeed531367b5ae41ca0",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 57,
+    "n_baseline_pass": 57
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/socialpoint-labs_sqlbucket/Dockerfile.test",
+    "dockerfile_target": "instances/socialpoint-labs_sqlbucket/Dockerfile.py313",
+    "benchmark_md": "instances/socialpoint-labs_sqlbucket/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "missing"
+   }
+  },
+  {
+   "instance_id": "SpikeInterface_spikeextractors",
+   "repo": "SpikeInterface/spikeextractors",
+   "repo_url": "",
+   "commit": "d24335cc2fa6e407469b790dc8fea2fdadb2b2a3",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 45,
+    "n_baseline_pass": 14
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/SpikeInterface_spikeextractors/Dockerfile.test",
+    "dockerfile_target": "instances/SpikeInterface_spikeextractors/Dockerfile.py313",
+    "benchmark_md": "instances/SpikeInterface_spikeextractors/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "spotify_cassandra-medusa",
+   "repo": "spotify/cassandra-medusa",
+   "repo_url": "https://github.com/spotify/cassandra-medusa",
+   "commit": "d286ec420bde09f05d4f0c14b2968ff482067604",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 37,
+    "n_baseline_pass": 37
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/spotify_cassandra-medusa/Dockerfile.test",
+    "dockerfile_target": "instances/spotify_cassandra-medusa/Dockerfile.py313",
+    "benchmark_md": "instances/spotify_cassandra-medusa/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "staticdev_irpf-cei",
+   "repo": "staticdev/irpf-cei",
+   "repo_url": "https://github.com/staticdev/irpf-cei",
+   "commit": "e2f3f793b2866f743207321eb73cc6f3a0a652a0",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.8",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 47,
+    "n_baseline_pass": 47
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/staticdev_irpf-cei/Dockerfile.test",
+    "dockerfile_target": "instances/staticdev_irpf-cei/Dockerfile.py313",
+    "benchmark_md": "instances/staticdev_irpf-cei/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "subdownloader_subdownloader",
+   "repo": "subdownloader/subdownloader",
+   "repo_url": "https://github.com/subdownloader/subdownloader",
+   "commit": "a1b5f7827ebbcad8581377a1f0c263966ec859f3",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.7",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 27,
+    "n_baseline_pass": 27
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/subdownloader_subdownloader/Dockerfile.test",
+    "dockerfile_target": "instances/subdownloader_subdownloader/Dockerfile.py313",
+    "benchmark_md": "instances/subdownloader_subdownloader/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "swimlane_pyews",
+   "repo": "swimlane/pyews",
+   "repo_url": "https://github.com/swimlane/pyews",
+   "commit": "3492ee4e8db4d61cd949c551752276902c053d7f",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 8,
+    "n_baseline_pass": 8
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/swimlane_pyews/Dockerfile.test",
+    "dockerfile_target": "instances/swimlane_pyews/Dockerfile.py313",
+    "benchmark_md": "instances/swimlane_pyews/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "target_matrixprofile-ts",
+   "repo": "target/matrixprofile-ts",
+   "repo_url": "",
+   "commit": "6a6f62b72d351f958118a127e81b20469f13b0e7",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 96,
+    "n_baseline_pass": 96
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/target_matrixprofile-ts/Dockerfile.test",
+    "dockerfile_target": "instances/target_matrixprofile-ts/Dockerfile.py313",
+    "benchmark_md": "instances/target_matrixprofile-ts/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "thanethomson_statik",
+   "repo": "thanethomson/statik",
+   "repo_url": "",
+   "commit": "5d30c646b0190fa6ce13c739739a3c2b94e85775",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 48,
+    "n_baseline_pass": 48
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/thanethomson_statik/Dockerfile.test",
+    "dockerfile_target": "instances/thanethomson_statik/Dockerfile.py313",
+    "benchmark_md": "instances/thanethomson_statik/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "thiagokokada_i3pyblocks",
+   "repo": "thiagokokada/i3pyblocks",
+   "repo_url": "https://github.com/thiagokokada/i3pyblocks",
+   "commit": "f91c3972c015dbe59aff1495c8ad1dafa51b79a3",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 63,
+    "n_baseline_pass": 63
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/thiagokokada_i3pyblocks/Dockerfile.test",
+    "dockerfile_target": "instances/thiagokokada_i3pyblocks/Dockerfile.py313",
+    "benchmark_md": "instances/thiagokokada_i3pyblocks/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "thomasgermain_pymultiMATIC",
+   "repo": "thomasgermain/pymultiMATIC",
+   "repo_url": "https://github.com/thomasgermain/pymultiMATIC",
+   "commit": "b9afe9dbc8d0e22ee2b48952ea52975ac79b6d12",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.10",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 259,
+    "n_baseline_pass": 259
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/thomasgermain_pymultiMATIC/Dockerfile.test",
+    "dockerfile_target": "instances/thomasgermain_pymultiMATIC/Dockerfile.py313",
+    "benchmark_md": "instances/thomasgermain_pymultiMATIC/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "thriftrw_thriftrw-python",
+   "repo": "thriftrw/thriftrw-python",
+   "repo_url": "",
+   "commit": "7afc446a3f474912e79bd1679b6440640c8d4dcf",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 321,
+    "n_baseline_pass": 313
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/thriftrw_thriftrw-python/Dockerfile.test",
+    "dockerfile_target": "instances/thriftrw_thriftrw-python/Dockerfile.py313",
+    "benchmark_md": "instances/thriftrw_thriftrw-python/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "tiangolo_typer-cli",
+   "repo": "tiangolo/typer-cli",
+   "repo_url": "https://github.com/tiangolo/typer-cli",
+   "commit": "36a49a4ec532bc3d6ad138aa46d7e6ac8c092940",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 41,
+    "n_baseline_pass": 41
+   },
+   "failure_modes": [
+    "stdlib_removed"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/tiangolo_typer-cli/Dockerfile.test",
+    "dockerfile_target": "instances/tiangolo_typer-cli/Dockerfile.py313",
+    "benchmark_md": "instances/tiangolo_typer-cli/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "tox-dev_tox-travis",
+   "repo": "tox-dev/tox-travis",
+   "repo_url": "",
+   "commit": "fd98366ef28b44e2001f4b491573290f1908be91",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 55,
+    "n_baseline_pass": 55
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/tox-dev_tox-travis/Dockerfile.test",
+    "dockerfile_target": "instances/tox-dev_tox-travis/Dockerfile.py313",
+    "benchmark_md": "instances/tox-dev_tox-travis/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "transferwise_pipelinewise-tap-postgres",
+   "repo": "transferwise/pipelinewise-tap-postgres",
+   "repo_url": "https://github.com/transferwise/pipelinewise-tap-postgres",
+   "commit": "fa3b75bfb1add98f7c7905e6bcff9ac0b4f779a1",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 112,
+    "n_baseline_pass": 112
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/transferwise_pipelinewise-tap-postgres/Dockerfile.test",
+    "dockerfile_target": "instances/transferwise_pipelinewise-tap-postgres/Dockerfile.py313",
+    "benchmark_md": "instances/transferwise_pipelinewise-tap-postgres/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "treethought_flask-assistant",
+   "repo": "treethought/flask-assistant",
+   "repo_url": "https://github.com/treethought/flask-assistant",
+   "commit": "0cb4f20ca60f04e57b36d6eb127b10b403772c78",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 17,
+    "n_baseline_pass": 17
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/treethought_flask-assistant/Dockerfile.test",
+    "dockerfile_target": "instances/treethought_flask-assistant/Dockerfile.py313",
+    "benchmark_md": "instances/treethought_flask-assistant/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "tudorelu_pyjuque",
+   "repo": "tudorelu/pyjuque",
+   "repo_url": "",
+   "commit": "100fb4fdbdac7d0e9ce9284de877714595a8b119",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 11,
+    "n_baseline_pass": 10
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/tudorelu_pyjuque/Dockerfile.test",
+    "dockerfile_target": "instances/tudorelu_pyjuque/Dockerfile.py313",
+    "benchmark_md": "instances/tudorelu_pyjuque/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "uvacw_osd2f",
+   "repo": "uvacw/osd2f",
+   "repo_url": "https://github.com/uvacw/osd2f",
+   "commit": "90fc2882bb386a9d00fd4dfc802aeaabb6371148",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "3.9",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 55,
+    "n_baseline_pass": 55
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": true,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/uvacw_osd2f/Dockerfile.test",
+    "dockerfile_target": "instances/uvacw_osd2f/Dockerfile.py313",
+    "benchmark_md": "instances/uvacw_osd2f/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "fp"
+   }
+  },
+  {
+   "instance_id": "verilab_veripress",
+   "repo": "verilab/veripress",
+   "repo_url": "",
+   "commit": "5cb555c037904855e0c9a94fce0eaf867c2e4639",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 52,
+    "n_baseline_pass": 19
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/verilab_veripress/Dockerfile.test",
+    "dockerfile_target": "instances/verilab_veripress/Dockerfile.py313",
+    "benchmark_md": "instances/verilab_veripress/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "vicariousinc_PGMax",
+   "repo": "vicariousinc/PGMax",
+   "repo_url": "",
+   "commit": "78a498f619e6294859f765a2b5d79a67ab86e74a",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 22,
+    "n_baseline_pass": 21
+   },
+   "failure_modes": [
+    "dependency_api"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/vicariousinc_PGMax/Dockerfile.test",
+    "dockerfile_target": "instances/vicariousinc_PGMax/Dockerfile.py313",
+    "benchmark_md": "instances/vicariousinc_PGMax/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "what-studio_profiling",
+   "repo": "what-studio/profiling",
+   "repo_url": "",
+   "commit": "824ae554b35909ecbb8aead8853429573e70aeee",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 35,
+    "n_baseline_pass": 30
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/what-studio_profiling/Dockerfile.test",
+    "dockerfile_target": "instances/what-studio_profiling/Dockerfile.py313",
+    "benchmark_md": "instances/what-studio_profiling/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "wkeeling_selenium-wire",
+   "repo": "wkeeling/selenium-wire",
+   "repo_url": "",
+   "commit": "da1b675fe2cc6dae2e3bb959c1ce95eb1c41830b",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "pytest",
+    "command": "pytest",
+    "n_total": 264,
+    "n_baseline_pass": 264
+   },
+   "failure_modes": [
+    "c_extension",
+    "dependency_api"
+   ],
+   "n_interactions": 2,
+   "complexity": {},
+   "fp": false,
+   "vs": true,
+   "vs_evidence": "confirmed fix (indexed record)",
+   "artifacts": {
+    "dockerfile_test": "instances/wkeeling_selenium-wire/Dockerfile.test",
+    "dockerfile_target": "instances/wkeeling_selenium-wire/Dockerfile.py313",
+    "benchmark_md": "instances/wkeeling_selenium-wire/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "YelpArchive_clusterman",
+   "repo": "YelpArchive/clusterman",
+   "repo_url": "",
+   "commit": "55d0831d80d809b1b1d1a9120712fa6c076cac50",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 489,
+    "n_baseline_pass": 489
+   },
+   "failure_modes": [
+    "c_extension"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/YelpArchive_clusterman/Dockerfile.test",
+    "dockerfile_target": "instances/YelpArchive_clusterman/Dockerfile.py313",
+    "benchmark_md": "instances/YelpArchive_clusterman/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "YelpArchive_send_nsca",
+   "repo": "YelpArchive/send_nsca",
+   "repo_url": "",
+   "commit": "8ad96b069c2bc200ca38dcc6fad0c7a8b3e47475",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "unittest",
+    "command": "python -m unittest",
+    "n_total": 15,
+    "n_baseline_pass": 15
+   },
+   "failure_modes": [
+    "setuptools_legacy"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/YelpArchive_send_nsca/Dockerfile.test",
+    "dockerfile_target": "instances/YelpArchive_send_nsca/Dockerfile.py313",
+    "benchmark_md": "instances/YelpArchive_send_nsca/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  },
+  {
+   "instance_id": "zmievsa_autograder",
+   "repo": "zmievsa/autograder",
+   "repo_url": "",
+   "commit": "5936028ec5012f6c760eb45d3da2e46d695c5179",
+   "license": "",
+   "selection_cell": "",
+   "breakage_prior": null,
+   "from_env": {
+    "python": "",
+    "resolution": "manifest_pins"
+   },
+   "to_env": {
+    "python": "3.15",
+    "resolution": "manifest_pins"
+   },
+   "manifests": [],
+   "tests": {
+    "framework": "other",
+    "command": "python -m unittest",
+    "n_total": 15,
+    "n_baseline_pass": 13
+   },
+   "failure_modes": [
+    "other"
+   ],
+   "n_interactions": 1,
+   "complexity": {},
+   "fp": false,
+   "vs": false,
+   "vs_evidence": "",
+   "artifacts": {
+    "dockerfile_test": "instances/zmievsa_autograder/Dockerfile.test",
+    "dockerfile_target": "instances/zmievsa_autograder/Dockerfile.py313",
+    "benchmark_md": "instances/zmievsa_autograder/BENCHMARK.md"
+   },
+   "provenance": {
+    "created_at": "",
+    "base_image_digest": "",
+    "resolved_deps_hash": "",
+    "interventions": [],
+    "rebuild_outcome": "valid_case"
+   }
+  }
+ ]
+}
